@@ -1,0 +1,17 @@
+{
+  "name": "PinSave HD - Pinterest Video & Image Downloader",
+  "short_name": "PinSave HD",
+  "description": "Download Pinterest videos, Idea Pins, and HD images free without watermark.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0a0e1a",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
