@@ -4,20 +4,41 @@ import {
   CheckCircle2,
   ClipboardPaste,
   Download,
-  ExternalLink,
   Loader2,
-  Video,
-  Image as ImageIcon,
+  SlidersHorizontal,
 } from 'lucide-react';
+import { useSpecularPointer } from '@/components/LiquidGlass';
+import SegmentedControl, { type SegmentOption } from '@/components/SegmentedControl';
+import ResultSheet from '@/components/ResultSheet';
 
 type Status = 'idle' | 'loading' | 'success' | 'error';
+type PinMode = 'video' | 'idea' | 'short';
+
+const MODE_OPTIONS: SegmentOption<PinMode>[] = [
+  { value: 'video', label: 'Video Pin' },
+  { value: 'idea', label: 'Idea Pin' },
+  { value: 'short', label: 'pin.it Link' },
+];
+
+const PLACEHOLDERS: Record<PinMode, string> = {
+  video: 'https://pinterest.com/pin/...',
+  idea: 'https://pinterest.com/pin/... (Idea Pin video)',
+  short: 'https://pin.it/...',
+};
+
+const SMARTLINK_URL = 'https://jackal.jackalwep2.workers.dev';
 
 export default function Downloader() {
+  const [mode, setMode] = useState<PinMode>('video');
   const [url, setUrl] = useState('');
   const [status, setStatus] = useState<Status>('idle');
   const [mediaUrl, setMediaUrl] = useState('');
   const [mediaType, setMediaType] = useState<'video' | 'image'>('video');
+  const [sheetOpen, setSheetOpen] = useState(false);
 
+  const { ref: cardRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLFormElement>();
+
+  // Preserved URL validation logic
   const isValidPinterestUrl = (value: string) => {
     try {
       const u = new URL(value);
@@ -30,12 +51,16 @@ export default function Downloader() {
   const handlePaste = async () => {
     try {
       const text = await navigator.clipboard.readText();
-      if (text) setUrl(text);
+      if (text) {
+        setUrl(text);
+        if (status === 'error') setStatus('idle');
+      }
     } catch {
       // clipboard permission denied; user can paste manually
     }
   };
 
+  // Preserved API call & download extraction logic
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     const trimmed = url.trim();
@@ -56,6 +81,7 @@ export default function Downloader() {
         setMediaUrl(data.url);
         setMediaType(data.filename?.endsWith('.mp3') ? 'image' : 'video');
         setStatus('success');
+        setSheetOpen(true);
       } else {
         setStatus('error');
       }
@@ -64,6 +90,7 @@ export default function Downloader() {
     }
   };
 
+  // Preserved download + Smartlink trigger strictly on final Download click
   const handleDownload = () => {
     const a = document.createElement('a');
     a.href = mediaUrl;
@@ -72,22 +99,37 @@ export default function Downloader() {
     document.body.appendChild(a);
     a.click();
     a.remove();
+
+    window.open(SMARTLINK_URL, '_blank');
   };
 
   return (
-    <div className="animate-fade-up">
+    <div id="downloader" className="w-full">
+      <div className="mb-4 flex justify-center">
+        <SegmentedControl
+          ariaLabel="Pinterest pin link type"
+          options={MODE_OPTIONS}
+          value={mode}
+          onChange={setMode}
+        />
+      </div>
+
       <form
+        ref={cardRef}
         onSubmit={handleSubmit}
-        className="glass rounded-3xl p-6 sm:p-8 card-hover"
+        onPointerMove={onPointerMove}
+        onPointerLeave={onPointerLeave}
+        className="liquid-glass liquid-specular liquid-glass-refract glass-hover-lift rounded-4xl p-5 sm:p-8"
       >
         <label
           htmlFor="pin-url"
-          className="mb-3 block text-sm font-semibold text-slate-700 dark:text-slate-200"
+          className="mb-3 block text-xs font-semibold tracking-wide text-ink-muted"
         >
-          Pinterest pin link
+          Paste Pinterest video link
         </label>
+
         <div className="flex flex-col gap-3 sm:flex-row">
-          <div className="relative flex-1">
+          <div className="relative flex-1 min-w-0">
             <input
               id="pin-url"
               type="url"
@@ -96,82 +138,130 @@ export default function Downloader() {
                 setUrl(e.target.value);
                 if (status === 'error') setStatus('idle');
               }}
-              placeholder="https://pinterest.com/pin/..."
-              className="w-full rounded-2xl border border-slate-200/80 dark:border-white/10 bg-white/70 dark:bg-white/5 px-5 py-3.5 pr-24 text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500 outline-none backdrop-blur transition-all duration-300 focus:border-indigo-400 focus:ring-4 focus:ring-indigo-500/15"
+              placeholder={PLACEHOLDERS[mode]}
+              aria-label="Pinterest video URL"
+              className="w-full min-h-[48px] rounded-full border border-black/10 dark:border-white/15 bg-surface/85 dark:bg-surface-elevated/80 px-5 py-3 pr-24 text-sm sm:text-base text-ink placeholder:text-ink-muted/70 outline-none backdrop-blur-md transition-all duration-200 focus:border-brand focus:ring-4 focus:ring-brand-soft/30"
             />
             <button
               type="button"
               onClick={handlePaste}
-              className="absolute right-2 top-1/2 flex -translate-y-1/2 items-center gap-1.5 rounded-xl px-3 py-2 text-xs font-semibold text-indigo-600 dark:text-indigo-400 transition-colors hover:bg-indigo-50 dark:hover:bg-indigo-500/10"
+              aria-label="Paste Pinterest link"
+              className="glass-pill-btn absolute right-1 top-1/2 -translate-y-1/2 min-h-[40px] px-3 text-xs font-semibold text-ink"
             >
-              <ClipboardPaste className="h-4 w-4" />
-              Paste
+              <ClipboardPaste className="h-3.5 w-3.5 text-brand dark:text-brand-soft" />
+              <span>Paste</span>
             </button>
           </div>
-          <button type="submit" disabled={status === 'loading'} className="btn-primary">
+
+          <button
+            type="submit"
+            disabled={status === 'loading'}
+            className="btn-pin-primary px-7 text-sm sm:text-base whitespace-nowrap shrink-0 disabled:opacity-60 disabled:pointer-events-none"
+          >
             {status === 'loading' ? (
               <>
                 <Loader2 className="h-4 w-4 animate-spin" />
-                Fetching...
+                <span>Fetching...</span>
               </>
             ) : (
               <>
                 <Download className="h-4 w-4" />
-                Download
+                <span>Download</span>
               </>
             )}
           </button>
         </div>
 
-        {status === 'error' && (
-          <p className="mt-4 flex items-center gap-2 rounded-2xl border border-rose-200/70 dark:border-rose-500/20 bg-rose-50 dark:bg-rose-500/10 px-4 py-3 text-sm text-rose-600 dark:text-rose-400 animate-fade-up">
-            <AlertCircle className="h-4 w-4 shrink-0" />
-            Could not fetch that pin. Make sure it is a valid Pinterest URL and try again.
-          </p>
-        )}
-
-        {status === 'success' && (
-          <div className="mt-5 rounded-2xl border border-emerald-200/70 dark:border-emerald-500/20 bg-emerald-50/80 dark:bg-emerald-500/10 p-5 animate-fade-up">
-            <div className="flex items-start gap-3">
-              <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-500" />
-              <div className="min-w-0 flex-1">
-                <p className="font-semibold text-emerald-700 dark:text-emerald-400">
-                  Your media is ready
-                </p>
-                <p className="mt-1 flex items-center gap-1.5 text-xs text-emerald-600/80 dark:text-emerald-400/70">
-                  {mediaType === 'video' ? (
-                    <>
-                      <Video className="h-3.5 w-3.5" /> HD video, original quality
-                    </>
-                  ) : (
-                    <>
-                      <ImageIcon className="h-3.5 w-3.5" /> High-resolution image
-                    </>
-                  )}
-                </p>
-                <div className="mt-4 flex flex-col gap-2.5 sm:flex-row">
-                  <button
-                    onClick={handleDownload}
-                    className="btn-primary flex-1 !py-3 text-sm"
-                  >
-                    <Download className="h-4 w-4" />
-                    Save to device
-                  </button>
-                  <a
-                    href={mediaUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex flex-1 items-center justify-center gap-2 rounded-full border border-emerald-300/60 dark:border-emerald-500/30 px-6 py-3 text-sm font-semibold text-emerald-700 dark:text-emerald-400 transition-all duration-300 hover:bg-emerald-100 dark:hover:bg-emerald-500/10"
-                  >
-                    <ExternalLink className="h-4 w-4" />
-                    Open in new tab
-                  </a>
-                </div>
+        {/* Skeleton Loading State */}
+        {status === 'loading' && (
+          <div
+            aria-live="polite"
+            className="mt-5 rounded-3xl border border-black/10 dark:border-white/10 bg-black/[0.03] dark:bg-white/[0.04] p-4 sm:p-5"
+          >
+            <div className="flex items-center gap-3">
+              <div className="skeleton-shimmer h-11 w-11 shrink-0 rounded-2xl bg-black/10 dark:bg-white/10" />
+              <div className="flex-1 space-y-2">
+                <div className="skeleton-shimmer h-3.5 w-36 rounded-full bg-black/10 dark:bg-white/10" />
+                <div className="skeleton-shimmer h-2.5 w-52 max-w-full rounded-full bg-black/10 dark:bg-white/10" />
               </div>
             </div>
           </div>
         )}
+
+        {/* Clear Error State (distinct semantic color + explicit AlertCircle icon + text) */}
+        {status === 'error' && (
+          <p
+            role="alert"
+            className="status-error-box mt-4 flex items-center gap-2.5 rounded-2xl px-4 py-3 text-sm font-medium"
+          >
+            <AlertCircle className="h-4 w-4 shrink-0" aria-hidden="true" />
+            <span>
+              Error: Could not fetch that Pinterest video. Verify the link is public and try again.
+            </span>
+          </p>
+        )}
+
+        {/* Clear Inline Success State (green semantic status + icon + text; pairs with ResultSheet) */}
+        {status === 'success' && (
+          <div className="mt-5 flex flex-col gap-3 rounded-3xl border border-black/10 dark:border-white/15 bg-black/[0.03] dark:bg-white/[0.04] p-4 sm:flex-row sm:items-center sm:justify-between">
+            <div className="flex items-center gap-3 min-w-0">
+              <span className="status-success-badge flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl">
+                <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
+              </span>
+              <div className="min-w-0">
+                <p className="truncate text-sm font-bold text-ink">
+                  Ready: Pinterest video extracted
+                </p>
+                <p className="truncate text-xs text-ink-muted">
+                  Original HD / 4K MP4 · Watermark-free
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-2 shrink-0">
+              <button
+                type="button"
+                onClick={handleDownload}
+                className="btn-pin-primary px-5 text-xs sm:text-sm whitespace-nowrap"
+              >
+                <Download className="h-4 w-4" />
+                Save Video
+              </button>
+              <button
+                type="button"
+                onClick={() => setSheetOpen(true)}
+                aria-label="Open download options sheet"
+                className="glass-pill-btn px-3.5 text-xs font-semibold text-ink"
+              >
+                <SlidersHorizontal className="h-4 w-4" />
+                <span className="hidden sm:inline">Options</span>
+              </button>
+            </div>
+          </div>
+        )}
       </form>
+
+      {/* Preserved In-Content Ad Slot */}
+      <aside
+        aria-label="Sponsored content"
+        className="mx-auto mt-6 w-full max-w-[728px] rounded-2xl border border-black/10 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.03] px-4 py-3 text-center"
+      >
+        <span className="mb-1.5 block text-[11px] font-medium text-ink-muted">
+          Sponsored
+        </span>
+        <div
+          className="min-h-[60px] flex items-center justify-center"
+          dangerouslySetInnerHTML={{ __html: '\n<!-- PASTE_IN_CONTENT_AD_CODE_HERE -->\n' }}
+        />
+      </aside>
+
+      <ResultSheet
+        open={sheetOpen}
+        mediaUrl={mediaUrl}
+        mediaType={mediaType}
+        onClose={() => setSheetOpen(false)}
+        onDownload={handleDownload}
+      />
     </div>
   );
 }

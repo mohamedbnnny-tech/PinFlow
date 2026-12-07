@@ -1,79 +1,75 @@
-import { Download, Sparkles } from 'lucide-react';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Downloader from '@/components/Downloader';
 import Features from '@/components/Features';
-import { HeaderInstallButton, FloatingInstallButton } from '@/components/InstallPrompts';
+import HowItWorks from '@/components/HowItWorks';
+import FaqSection from '@/components/FaqSection';
+import GuidesSection from '@/components/GuidesSection';
+import LivingBackground from '@/components/LivingBackground';
+import CinematicIntro from '@/components/CinematicIntro';
+import MobileTabBar from '@/components/MobileTabBar';
+import { PinFlowWordmarkLockup } from '@/components/PinFlowLogo';
+import { ChromiumRefractionFilter } from '@/components/LiquidGlass';
+import { HeaderInstallButton, InstallAppBanner, InstallGuideDialog } from '@/components/InstallPrompts';
 
 export default function App() {
   return (
-    <div className="relative flex min-h-screen flex-col overflow-x-clip">
-      <BackgroundDecor />
+    <div id="top" className="relative flex min-h-screen flex-col overflow-x-clip">
+      <ChromiumRefractionFilter />
+      <LivingBackground />
+      <CinematicIntro />
+
       <Header installSlot={<HeaderInstallButton />} />
 
       <main className="relative z-10 flex-1">
-        <section className="mx-auto max-w-6xl px-5 pt-14 pb-4 text-center sm:pt-20">
-          <div className="animate-fade-up">
-            <span className="inline-flex items-center gap-2 rounded-full glass px-4 py-1.5 text-xs font-semibold text-indigo-600 dark:text-indigo-300">
-              <Sparkles className="h-3.5 w-3.5" />
-              Free · No watermark · No sign-up
-            </span>
+        {/* Cinematic Hero Section */}
+        <section className="mx-auto max-w-4xl px-4 pt-10 pb-6 text-center sm:px-6 sm:pt-16 sm:pb-8">
+          {/* Large brush-script wordmark lockup ("PinFlow — TO SAVE ALL") in the hero where it has room */}
+          <div className="relative mx-auto mb-5 flex justify-center">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute top-1/2 left-1/2 h-40 w-56 -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl opacity-45"
+              style={{
+                background:
+                  'radial-gradient(circle, rgba(var(--color-brand-primary-rgb), 0.45) 0%, transparent 72%)',
+              }}
+            />
+            <PinFlowWordmarkLockup
+              className="relative h-36 sm:h-44 w-auto drop-shadow-[0_10px_26px_rgba(var(--color-brand-primary-rgb),0.22)]"
+              priority
+            />
           </div>
-          <h1
-            className="mx-auto mt-6 max-w-3xl text-4xl font-extrabold leading-[1.15] tracking-tight text-slate-900 dark:text-white sm:text-6xl animate-fade-up"
-            style={{ animationDelay: '80ms' }}
-          >
-            Download Pinterest media in{' '}
-            <span className="text-gradient">stunning HD</span>
+
+          <p className="text-xs font-semibold tracking-widest text-brand dark:text-brand-soft uppercase">
+            Pinterest Video Downloader · To Save All
+          </p>
+
+          <h1 className="mx-auto mt-3 max-w-3xl text-balance text-3xl font-extrabold leading-[1.08] tracking-tightest text-ink sm:text-6xl">
+            Download Pinterest videos in{' '}
+            <span className="text-brand dark:text-brand-soft">pure HD &amp; 4K</span>
           </h1>
-          <p
-            className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-slate-500 dark:text-slate-400 sm:text-lg animate-fade-up"
-            style={{ animationDelay: '160ms' }}
-          >
-            Save videos, Idea Pins, GIFs and high-resolution images from Pinterest —
-            fast, free, and in original quality.
+
+          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
+            Paste any Pinterest video or Idea Pin link below to save clean, watermark-free MP4 files directly to your device.
           </p>
         </section>
 
-        <section className="mx-auto max-w-2xl px-5 pt-8">
+        {/* Primary Action: URL Input + Download Button */}
+        <section className="mx-auto max-w-3xl px-4 sm:px-6">
           <Downloader />
         </section>
 
-        <section className="mx-auto mt-14 max-w-2xl px-5">
-          <div className="glass card-hover rounded-3xl p-7 sm:p-9 text-left animate-fade-up">
-            <h2 className="text-xl font-bold text-slate-900 dark:text-white sm:text-2xl">
-              Save Pinterest videos & Idea Pins the easy way
-            </h2>
-            <div className="mt-4 space-y-3 text-sm leading-relaxed text-slate-500 dark:text-slate-400 sm:text-base">
-              <p>
-                PinSave HD is the quickest way to keep your favorite Pinterest content.
-                Copy any pin link, paste it above, and press download — your media arrives
-                in seconds at full original quality, with no watermarks and no limits.
-              </p>
-              <p>
-                It works right in your browser on any phone, tablet, or computer. No app
-                store, no account, no fuss — just paste, tap, and enjoy offline.
-              </p>
-            </div>
-          </div>
-        </section>
+        <InstallAppBanner />
 
         <Features />
+        <HowItWorks />
+        <FaqSection />
+        <GuidesSection />
       </main>
 
       <Footer />
-      <FloatingInstallButton />
-    </div>
-  );
-}
-
-function BackgroundDecor() {
-  return (
-    <div aria-hidden className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-[#eef1f8] via-[#f6f4fb] to-[#eef6f3] dark:from-[#0a0e1a] dark:via-[#0d1122] dark:to-[#0a141a]" />
-      <div className="absolute -top-32 -left-24 h-[28rem] w-[28rem] rounded-full bg-indigo-400/25 dark:bg-indigo-600/20 blur-3xl animate-blob" />
-      <div className="absolute top-1/3 -right-32 h-[26rem] w-[26rem] rounded-full bg-violet-400/25 dark:bg-violet-600/15 blur-3xl animate-blob-slow" />
-      <div className="absolute -bottom-40 left-1/4 h-[24rem] w-[24rem] rounded-full bg-emerald-400/25 dark:bg-emerald-600/15 blur-3xl animate-blob" />
+      <MobileTabBar />
+      <InstallGuideDialog />
     </div>
   );
 }

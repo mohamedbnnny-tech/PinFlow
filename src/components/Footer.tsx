@@ -1,23 +1,47 @@
-import { Download, Heart } from 'lucide-react';
+import { PinFlowBrushWord, PinFlowIcon } from '@/components/PinFlowLogo';
+
+declare const __BUILD_VERSION__: string;
 
 export default function Footer() {
+  const buildVersion = typeof __BUILD_VERSION__ !== 'undefined' ? __BUILD_VERSION__ : 'v1.0.0';
+
   return (
-    <footer className="relative mt-20 border-t border-slate-200/60 dark:border-white/5">
-      <div className="mx-auto max-w-6xl px-5 py-10">
+    <footer className="relative z-10 mt-24 border-t border-black/10 dark:border-white/10 pb-24 md:pb-10">
+      <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6">
         <div className="flex flex-col items-center gap-6 sm:flex-row sm:justify-between">
           <div className="flex items-center gap-2.5">
-            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600">
-              <Download className="h-4 w-4 text-white" strokeWidth={2.4} />
+            <span className="liquid-glass flex h-8 w-8 items-center justify-center rounded-xl p-1">
+              <PinFlowIcon className="h-full w-full" />
             </span>
-            <span className="font-bold text-slate-900 dark:text-white">PinSave HD</span>
+            <PinFlowBrushWord size="sm" />
           </div>
-          <p className="flex items-center gap-1.5 text-sm text-slate-500 dark:text-slate-400">
-            Crafted with <Heart className="h-3.5 w-3.5 fill-rose-500 text-rose-500" /> for pinners everywhere
-          </p>
+
+          <nav
+            aria-label="Footer navigation"
+            className="flex flex-wrap items-center justify-center gap-6 text-xs font-medium text-ink-muted"
+          >
+            <a href="#downloader" className="hover:text-ink transition-colors">
+              Downloader
+            </a>
+            <a href="#how-it-works" className="hover:text-ink transition-colors">
+              How It Works
+            </a>
+            <a href="#faq" className="hover:text-ink transition-colors">
+              FAQ
+            </a>
+            <a href="#guides" className="hover:text-ink transition-colors">
+              Guides
+            </a>
+            <a href="/sitemap.xml" className="hover:text-ink transition-colors">
+              Sitemap
+            </a>
+          </nav>
         </div>
-        <p className="mt-6 text-center text-xs text-slate-400 dark:text-slate-500 sm:text-left">
-          &copy; {new Date().getFullYear()} PinSave Media Tools. All rights reserved. Not affiliated with Pinterest.
-        </p>
+
+        <div className="mt-6 flex flex-col items-center justify-between gap-2 border-t border-black/5 dark:border-white/5 pt-6 text-xs text-ink-muted sm:flex-row">
+          <p>&copy; {new Date().getFullYear()} PinFlow · To Save All. Not affiliated with Pinterest.</p>
+          <p className="tabular-nums">Build {buildVersion}</p>
+        </div>
       </div>
     </footer>
   );

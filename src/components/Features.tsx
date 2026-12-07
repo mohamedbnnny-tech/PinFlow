@@ -1,50 +1,66 @@
-import { Clapperboard, Image as ImageIcon, ShieldCheck, Zap } from 'lucide-react';
+import { Ban, Film, ShieldCheck, Smartphone } from 'lucide-react';
+import { useSpecularPointer } from '@/components/LiquidGlass';
 
 const FEATURES = [
   {
-    icon: Clapperboard,
-    title: 'HD Videos & Idea Pins',
-    desc: 'Save Pinterest videos and Idea Pins in full original quality, ready for offline viewing.',
-    gradient: 'from-indigo-500 to-violet-600',
+    icon: Film,
+    title: 'Original HD & 4K MP4',
+    desc: 'PinFlow extracts the native Pinterest video stream directly so motion, audio, and frame rates stay crisp.',
   },
   {
-    icon: ImageIcon,
-    title: 'High-Res Images',
-    desc: 'Grab photos at their sharpest resolution — no compression, no watermarks, ever.',
-    gradient: 'from-violet-500 to-fuchsia-500',
+    icon: Ban,
+    title: 'Zero Watermarks',
+    desc: 'Save clean Pinterest videos and Idea Pins ready for offline viewing, moodboards, or studio reference.',
   },
   {
-    icon: Zap,
-    title: 'Fast & Free',
-    desc: 'Paste a link and get your media in seconds. Unlimited downloads, no sign-up needed.',
-    gradient: 'from-emerald-500 to-teal-600',
+    icon: Smartphone,
+    title: 'iPhone, Android & Desktop',
+    desc: 'Works smoothly inside Safari, Chrome, and Edge with no app store installs or browser extensions.',
   },
   {
     icon: ShieldCheck,
-    title: 'Private & Safe',
-    desc: 'We never store your links or files. Everything is processed instantly and forgotten.',
-    gradient: 'from-sky-500 to-indigo-600',
+    title: 'Private & Stateless',
+    desc: 'No accounts, no download logs, and no tracking. Paste any public Pinterest video link and save instantly.',
   },
 ];
 
+function FeatureCard({ icon: Icon, title, desc }: (typeof FEATURES)[number]) {
+  const { ref, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLDivElement>();
+  return (
+    <div
+      ref={ref}
+      onPointerMove={onPointerMove}
+      onPointerLeave={onPointerLeave}
+      className="liquid-glass liquid-specular liquid-glass-refract glass-hover-lift rounded-3xl p-6 sm:p-7"
+    >
+      <span className="mb-4 flex h-11 w-11 items-center justify-center rounded-2xl bg-brand/15 text-brand dark:bg-brand/25 dark:text-brand-soft">
+        <Icon className="h-5 w-5" strokeWidth={2.1} />
+      </span>
+      <h3 className="text-base font-bold tracking-tight text-ink">
+        {title}
+      </h3>
+      <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+        {desc}
+      </p>
+    </div>
+  );
+}
+
 export default function Features() {
   return (
-    <section className="mx-auto mt-16 max-w-6xl px-5">
-      <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {FEATURES.map(({ icon: Icon, title, desc, gradient }, i) => (
-          <div
-            key={title}
-            className="glass card-hover group rounded-3xl p-6 animate-fade-up"
-            style={{ animationDelay: `${i * 90}ms` }}
-          >
-            <span
-              className={`mb-4 flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br ${gradient} shadow-lg transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6`}
-            >
-              <Icon className="h-5 w-5 text-white" strokeWidth={2.2} />
-            </span>
-            <h3 className="mb-2 font-bold text-slate-900 dark:text-white">{title}</h3>
-            <p className="text-sm leading-relaxed text-slate-500 dark:text-slate-400">{desc}</p>
-          </div>
+    <section id="features" className="mx-auto mt-20 max-w-6xl px-4 sm:px-6">
+      <div className="max-w-xl">
+        <h2 className="text-2xl font-extrabold tracking-tighter text-ink sm:text-3xl">
+          Built for clean Pinterest video saves
+        </h2>
+        <p className="mt-2 text-sm leading-relaxed text-ink-muted sm:text-base">
+          Minimal workflow, maximum fidelity—every Pinterest video arrives untouched in original quality.
+        </p>
+      </div>
+
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        {FEATURES.map((item) => (
+          <FeatureCard key={item.title} {...item} />
         ))}
       </div>
     </section>

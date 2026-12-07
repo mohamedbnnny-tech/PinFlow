@@ -1,6 +1,14 @@
 @tailwind base;
 @tailwind components;
-@tailwind utilities;
+
+@font-face {
+  font-family: 'PinFlowBrush';
+  src: url('/fonts/pinflow-script.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0046, U+0050, U+0069, U+006C, U+006E-006F, U+0077;
+}
 
 @layer base {
   html {
@@ -8,42 +16,276 @@
   }
 
   body {
-    @apply font-sans antialiased bg-[#f4f6fb] text-slate-700 dark:bg-[#0a0e1a] dark:text-slate-300;
-    transition: background-color 0.4s ease, color 0.4s ease;
+    font-family: 'Inter', 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-base);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
   }
 
   ::selection {
-    @apply bg-indigo-500/30;
-  }
-
-  ::-webkit-scrollbar {
-    width: 10px;
-  }
-  ::-webkit-scrollbar-track {
-    @apply bg-transparent;
-  }
-  ::-webkit-scrollbar-thumb {
-    @apply rounded-full bg-slate-400/40;
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    @apply bg-slate-400/60;
+    background: rgba(var(--color-brand-primary-rgb), 0.32);
+    color: var(--text-primary);
   }
 }
 
-@layer utilities {
-  .glass {
-    @apply bg-white/65 dark:bg-white/[0.06] backdrop-blur-xl border border-white/60 dark:border-white/10 shadow-glass dark:shadow-glass-dark;
+@layer components {
+  .font-brush {
+    font-family: 'PinFlowBrush', cursive, sans-serif;
   }
 
-  .text-gradient {
-    @apply bg-gradient-to-r from-indigo-600 via-violet-600 to-emerald-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-violet-400 dark:to-emerald-400;
+  /* iOS Liquid Glass Material */
+  .liquid-glass {
+    position: relative;
+    background: var(--glass-fill);
+    backdrop-filter: blur(22px) saturate(185%);
+    -webkit-backdrop-filter: blur(22px) saturate(185%);
+    border: 1px solid var(--glass-rim-outer);
+    box-shadow: var(--glass-inner-shadow), var(--glass-outer-shadow);
+    overflow: hidden;
   }
 
-  .btn-primary {
-    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-indigo-600 via-violet-600 to-indigo-600 bg-[length:200%_100%] px-7 py-3.5 font-semibold text-white shadow-lg shadow-indigo-500/30 transition-all duration-300 hover:bg-right hover:shadow-xl hover:shadow-indigo-500/40 hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-900 disabled:opacity-60 disabled:pointer-events-none;
+  .liquid-glass::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(
+      145deg,
+      var(--glass-rim) 0%,
+      rgba(var(--text-primary-rgb), 0.03) 45%,
+      rgba(var(--color-brand-primary-rgb), 0.16) 100%
+    );
+    -webkit-mask: linear-gradient(white 0 0) content-box, linear-gradient(white 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
   }
 
-  .card-hover {
-    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-indigo-500/10 dark:hover:shadow-indigo-400/10;
+  /* Pointer-following specular highlight */
+  .liquid-specular::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: radial-gradient(
+      320px circle at var(--mx, 50%) var(--my, 0%),
+      var(--specular-color),
+      transparent 65%
+    );
+    opacity: var(--specular-opacity, 0.45);
+    transition: opacity 0.25s ease;
+    pointer-events: none;
   }
+
+  /* Pill-shaped Liquid Glass Buttons with Jelly Press Animation */
+  .glass-pill-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-height: 44px;
+    border-radius: 9999px;
+    background: var(--glass-fill);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    border: 1px solid var(--glass-rim-outer);
+    box-shadow: var(--glass-inner-shadow), 0 6px 20px rgba(0, 0, 0, 0.14);
+    transition: transform 0.34s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s ease;
+    will-change: transform;
+  }
+
+  .glass-pill-btn:hover {
+    transform: translateY(-1px) scale(1.015);
+  }
+
+  .glass-pill-btn:active {
+    transform: scale(0.94, 0.92);
+    transition-duration: 0.1s;
+  }
+
+  /* Primary Raspberry Liquid Glass CTA */
+  .btn-pin-primary {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 48px;
+    border-radius: 9999px;
+    color: var(--color-on-brand);
+    font-weight: 700;
+    background: linear-gradient(
+      180deg,
+      var(--color-brand-hover) 0%,
+      var(--color-brand-primary) 50%,
+      var(--color-brand-deep) 100%
+    );
+    border: 1px solid rgba(var(--color-brand-soft-rgb), 0.42);
+    box-shadow:
+      inset 0 1px 0 rgba(var(--color-on-brand-rgb), 0.38),
+      inset 0 -2px 5px rgba(var(--color-brand-deep-rgb), 0.55),
+      0 10px 28px rgba(var(--color-brand-primary-rgb), 0.4),
+      0 0 0 0 rgba(var(--color-brand-hover-rgb), 0.25);
+    transition: transform 0.36s cubic-bezier(0.34, 1.56, 0.64, 1);
+    will-change: transform;
+  }
+
+  .btn-pin-primary:hover {
+    transform: translateY(-1.5px) scale(1.015);
+    box-shadow:
+      inset 0 1px 0 rgba(var(--color-on-brand-rgb), 0.48),
+      inset 0 -2px 5px rgba(var(--color-brand-deep-rgb), 0.55),
+      0 14px 36px rgba(var(--color-brand-hover-rgb), 0.5),
+      0 0 24px rgba(var(--color-brand-soft-rgb), 0.28);
+  }
+
+  .btn-pin-primary:active {
+    transform: scale(0.94, 0.91);
+    transition-duration: 0.09s;
+  }
+
+  .btn-pin-primary:focus-visible,
+  .glass-pill-btn:focus-visible {
+    outline: 2px solid var(--color-brand-soft);
+    outline-offset: 2px;
+  }
+
+  /* Semantic Status Surfaces (distinct from brand raspberry) */
+  .status-error-box {
+    color: var(--color-error);
+    background: var(--color-error-bg);
+    border: 1px solid var(--color-error-border);
+  }
+
+  .status-success-badge {
+    color: var(--color-success);
+    background: var(--color-success-bg);
+    border: 1px solid var(--color-success-border);
+  }
+
+  .status-warning-badge {
+    color: var(--color-warning);
+    background: var(--color-warning-bg);
+    border: 1px solid var(--color-warning-border);
+  }
+
+  .pb-safe {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+
+  .skeleton-shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .skeleton-shimmer::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, rgba(var(--text-primary-rgb), 0.08), transparent);
+    animation: skeletonShimmer 1.3s infinite;
+  }
+}
+
+@tailwind utilities;
+
+/* View Transitions API Circular Reveal (driven via Web Animations API on ::view-transition-new(root)) */
+html.theme-vt::view-transition-old(root),
+html.theme-vt::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+html.theme-vt::view-transition-old(root) {
+  z-index: 1;
+}
+
+html.theme-vt::view-transition-new(root) {
+  z-index: 9999;
+}
+
+/* Avoid animating heavy backdrop-filter/filter/box-shadow during theme switch on iOS & fallback */
+html.theme-vt *,
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  transition: none !important;
+}
+
+html.theme-switching *,
+html.theme-switching *::before,
+html.theme-switching *::after {
+  animation-play-state: paused !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Chromium-only subtle SVG displacement refraction layer (never active on iOS/WebKit) */
+html.is-chromium .liquid-glass-refract {
+  backdrop-filter: url(#pinflow-liquid-refract) blur(20px) saturate(185%);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .liquid-glass {
+    background: var(--bg-elevated);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .glass-hover-lift {
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .glass-hover-lift:hover {
+    transform: translateY(-4px) perspective(900px) rotateX(1.2deg);
+  }
+}
+
+@keyframes skeletonShimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes introFogReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.92);
+    filter: blur(12px);
+  }
+  45% {
+    opacity: 1;
+    transform: scale(1);
+    filter: blur(0px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.02);
+    filter: blur(0px);
+  }
+}
+
+.intro-logo-emerge {
+  animation: introFogReveal 1.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.text-balance {
+  text-wrap: balance;
 }

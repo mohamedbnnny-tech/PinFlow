@@ -5,38 +5,37 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        sans: ['"Inter"', '"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', '-apple-system', 'sans-serif'],
       },
-      animation: {
-        blob: 'blob 16s ease-in-out infinite',
-        'blob-slow': 'blob 24s ease-in-out infinite reverse',
-        'fade-up': 'fadeUp 0.6s ease-out both',
-        float: 'float 6s ease-in-out infinite',
-        shimmer: 'shimmer 2.5s linear infinite',
-      },
-      keyframes: {
-        blob: {
-          '0%, 100%': { transform: 'translate(0, 0) scale(1)' },
-          '33%': { transform: 'translate(40px, -60px) scale(1.15)' },
-          '66%': { transform: 'translate(-30px, 30px) scale(0.9)' },
+      colors: {
+        brand: {
+          DEFAULT: 'rgba(var(--color-brand-primary-rgb), <alpha-value>)',
+          hover: 'rgba(var(--color-brand-hover-rgb), <alpha-value>)',
+          soft: 'rgba(var(--color-brand-soft-rgb), <alpha-value>)',
+          deep: 'rgba(var(--color-brand-deep-rgb), <alpha-value>)',
+          on: 'rgba(var(--color-on-brand-rgb), <alpha-value>)',
         },
-        fadeUp: {
-          '0%': { opacity: '0', transform: 'translateY(16px)' },
-          '100%': { opacity: '1', transform: 'translateY(0)' },
+        canvas: 'rgba(var(--bg-base-rgb), <alpha-value>)',
+        surface: {
+          DEFAULT: 'rgba(var(--bg-surface-rgb), <alpha-value>)',
+          elevated: 'rgba(var(--bg-elevated-rgb), <alpha-value>)',
         },
-        float: {
-          '0%, 100%': { transform: 'translateY(0)' },
-          '50%': { transform: 'translateY(-10px)' },
+        ink: {
+          DEFAULT: 'rgba(var(--text-primary-rgb), <alpha-value>)',
+          muted: 'rgba(var(--text-muted-rgb), <alpha-value>)',
         },
-        shimmer: {
-          '0%': { backgroundPosition: '-200% 0' },
-          '100%': { backgroundPosition: '200% 0' },
+        status: {
+          success: 'rgba(var(--color-success-rgb), <alpha-value>)',
+          warning: 'rgba(var(--color-warning-rgb), <alpha-value>)',
+          error: 'rgba(var(--color-error-rgb), <alpha-value>)',
         },
       },
-      boxShadow: {
-        glass: '0 8px 32px rgba(15, 23, 42, 0.08)',
-        'glass-dark': '0 8px 32px rgba(0, 0, 0, 0.35)',
-        glow: '0 0 40px rgba(99, 102, 241, 0.35)',
+      letterSpacing: {
+        tightest: '-0.04em',
+        tighter: '-0.03em',
+      },
+      borderRadius: {
+        '4xl': '2rem',
       },
     },
   },

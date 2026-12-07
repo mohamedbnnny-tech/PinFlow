@@ -1,0 +1,121 @@
+/*
+ * PinFlow Design Tokens – Single Source of Truth
+ * All brand, surface, text, glass, and semantic status colors are defined here.
+ */
+
+:root {
+  /* PinFlow Raspberry / Crimson Brand Palette */
+  --color-brand-primary: #B0173F;
+  --color-brand-primary-rgb: 176, 23, 63;
+
+  --color-brand-hover: #D81E4F;
+  --color-brand-hover-rgb: 216, 30, 79;
+
+  --color-brand-soft: #FF6B8B;
+  --color-brand-soft-rgb: 255, 107, 139;
+
+  --color-brand-deep: #5A0B20;
+  --color-brand-deep-rgb: 90, 11, 32;
+
+  --color-on-brand: #FFFFFF;
+  --color-on-brand-rgb: 255, 255, 255;
+
+  /* Pushpin Needle Metal */
+  --color-pin-needle: #94A3B8;
+  --color-pin-needle-rgb: 148, 163, 184;
+
+  /* Light Mode Surfaces & Typography */
+  --bg-base: #FAFAFA;
+  --bg-base-rgb: 250, 250, 250;
+  --bg-surface: #FFFFFF;
+  --bg-surface-rgb: 255, 255, 255;
+  --bg-elevated: #F4F4F5;
+  --bg-elevated-rgb: 244, 244, 245;
+
+  --text-primary: #18181B;
+  --text-primary-rgb: 24, 24, 27;
+  --text-muted: #52525B;
+  --text-muted-rgb: 82, 82, 91;
+
+  --border-subtle: rgba(24, 24, 27, 0.1);
+  --border-strong: rgba(24, 24, 27, 0.18);
+
+  /* Light Mode Liquid Glass Material */
+  --glass-fill: rgba(255, 255, 255, 0.74);
+  --glass-fill-elevated: rgba(255, 255, 255, 0.9);
+  --glass-rim: rgba(255, 255, 255, 0.92);
+  --glass-rim-outer: rgba(24, 24, 27, 0.09);
+  --glass-inner-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.96), inset 0 -1px 0 rgba(24, 24, 27, 0.04);
+  --glass-outer-shadow: 0 12px 36px rgba(24, 24, 27, 0.08), 0 2px 8px rgba(24, 24, 27, 0.04);
+  --specular-color: rgba(255, 255, 255, 0.6);
+
+  /* Semantic Status Tokens (distinct from brand raspberry) */
+  --color-success: #15803D;
+  --color-success-rgb: 21, 128, 61;
+  --color-success-bg: rgba(21, 128, 61, 0.1);
+  --color-success-border: rgba(21, 128, 61, 0.28);
+
+  --color-warning: #B45309;
+  --color-warning-rgb: 180, 83, 9;
+  --color-warning-bg: rgba(180, 83, 9, 0.1);
+  --color-warning-border: rgba(180, 83, 9, 0.28);
+
+  --color-error: #C2410C;
+  --color-error-rgb: 194, 65, 12;
+  --color-error-bg: rgba(234, 88, 12, 0.1);
+  --color-error-border: rgba(234, 88, 12, 0.32);
+
+  /* Theme-color tokens read dynamically by ThemeProvider */
+  --theme-meta-light: #FAFAFA;
+  --theme-meta-dark: #0B0B0D;
+
+  color-scheme: light;
+}
+
+html.dark {
+  --color-pin-needle: #D4D4D8;
+  --color-pin-needle-rgb: 212, 212, 216;
+
+  /* Dark Mode Surfaces & Typography */
+  --bg-base: #0B0B0D;
+  --bg-base-rgb: 11, 11, 13;
+  --bg-surface: #141417;
+  --bg-surface-rgb: 20, 20, 23;
+  --bg-elevated: #1C1C20;
+  --bg-elevated-rgb: 28, 28, 32;
+
+  --text-primary: #F4F4F5;
+  --text-primary-rgb: 244, 244, 245;
+  --text-muted: #A1A1AA;
+  --text-muted-rgb: 161, 161, 170;
+
+  --border-subtle: rgba(244, 244, 245, 0.1);
+  --border-strong: rgba(244, 244, 245, 0.18);
+
+  /* Dark Mode Liquid Glass Material */
+  --glass-fill: rgba(20, 20, 23, 0.68);
+  --glass-fill-elevated: rgba(28, 28, 32, 0.84);
+  --glass-rim: rgba(255, 255, 255, 0.18);
+  --glass-rim-outer: rgba(255, 255, 255, 0.1);
+  --glass-inner-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 -1px 0 rgba(0, 0, 0, 0.4);
+  --glass-outer-shadow: 0 20px 50px rgba(0, 0, 0, 0.58), 0 4px 16px rgba(0, 0, 0, 0.36);
+  --specular-color: rgba(255, 255, 255, 0.14);
+
+  /* Semantic Status Tokens (Dark Mode) */
+  --color-success: #4ADE80;
+  --color-success-rgb: 74, 222, 128;
+  --color-success-bg: rgba(34, 197, 94, 0.14);
+  --color-success-border: rgba(74, 222, 128, 0.3);
+
+  --color-warning: #FBBF24;
+  --color-warning-rgb: 251, 191, 36;
+  --color-warning-bg: rgba(245, 158, 11, 0.14);
+  --color-warning-border: rgba(251, 191, 36, 0.3);
+
+  --color-error: #FDBA74;
+  --color-error-rgb: 253, 186, 116;
+  --color-error-bg: rgba(234, 88, 12, 0.16);
+  --color-error-border: rgba(251, 146, 60, 0.36);
+
+  color-scheme: dark;
+}

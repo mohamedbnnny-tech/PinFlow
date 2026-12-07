@@ -1,36 +1,122 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>PinSave HD - Download Pinterest Videos, Idea Pins & Images Free</title>
-    <meta name="description" content="Download Pinterest videos, Idea Pins, GIFs, and high-resolution images online in MP4 & JPG format for free without watermark." />
-    <link rel="manifest" href="manifest.json" />
-    <meta name="theme-color" content="#eef1f8" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0a0e1a" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <title>PinFlow – Pinterest Video Downloader in HD &amp; 4K</title>
+    <meta
+      name="description"
+      content="PinFlow – To Save All. Download Pinterest videos in crisp HD &amp; 4K MP4. Fast, watermark-free Pinterest video downloader with iOS Liquid Glass design."
+    />
+    <link
+      rel="canonical"
+      href="https://ais-pre-lis4eg6kroofk426npfnod-312695271624.europe-west2.run.app/"
+    />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0B0B0D" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="PinFlow" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PinFlow" />
+    <meta property="og:title" content="PinFlow – Pinterest Video Downloader in HD &amp; 4K" />
+    <meta
+      property="og:description"
+      content="Download Pinterest videos in crisp HD &amp; 4K MP4 with PinFlow. Fast, watermark-free, and built for mobile and desktop."
+    />
+    <meta
+      property="og:url"
+      content="https://ais-pre-lis4eg6kroofk426npfnod-312695271624.europe-west2.run.app/"
+    />
+    <meta property="og:image" content="/pwa-512x512.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PinFlow – Pinterest Video Downloader in HD &amp; 4K" />
+    <meta
+      name="twitter:description"
+      content="Download Pinterest videos in crisp HD &amp; 4K MP4 with PinFlow. Fast, watermark-free, and zero sign-up."
+    />
+    <meta name="twitter:image" content="/pwa-512x512.png" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/pinflow-script.woff2"
+      crossorigin
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "PinFlow",
+        "url": "https://ais-pre-lis4eg6kroofk426npfnod-312695271624.europe-west2.run.app/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "All",
+        "description": "PinFlow – To Save All. Download Pinterest videos in HD & 4K MP4, fast, watermark-free, and private.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
     <script>
       (function () {
         try {
-          var t = localStorage.getItem('pinsave-theme');
-          if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-            document.documentElement.classList.add('dark');
-          }
+          var saved = localStorage.getItem('pinflow-theme');
+          var systemDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var isDark = saved === 'dark' ? true : saved === 'light' ? false : systemDark;
+          document.documentElement.classList.toggle('dark', isDark);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', isDark ? '#0B0B0D' : '#FAFAFA');
         } catch (e) {}
       })();
     </script>
-    <meta property="og:image" content="https://bolt.new/static/og_default.png">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <nav aria-label="Popular Guides and Tutorials">
+        <h2>Popular Guides &amp; Tutorials</h2>
+        <ul>
+          <li><a href="/guides/download-pinterest-video-without-watermark.html">Download Pinterest Videos Without Watermark</a></li>
+          <li><a href="/guides/download-pinterest-video-1080p-hd-mp4.html">Download Pinterest Videos in 1080p Full HD MP4</a></li>
+          <li><a href="/guides/save-pinterest-idea-pins-to-mp4.html">Save Pinterest Idea Pins to MP4</a></li>
+          <li><a href="/guides/download-pinterest-videos-on-iphone-ios.html">Download Pinterest Videos on iPhone &amp; iOS</a></li>
+          <li><a href="/guides/download-pinterest-videos-on-android.html">Download Pinterest Videos on Android</a></li>
+          <li><a href="/guides/extract-mp3-audio-from-pinterest-video.html">Extract MP3 Audio from Pinterest Videos</a></li>
+          <li><a href="/guides/download-high-resolution-pinterest-images-jpg.html">Download High-Resolution Pinterest Images in JPG</a></li>
+          <li><a href="/guides/save-pinterest-gifs-and-animated-pins.html">Save Pinterest GIFs and Animated Pins</a></li>
+          <li><a href="/guides/download-pinterest-videos-on-pc-windows-mac.html">Download Pinterest Videos on PC, Windows &amp; Mac</a></li>
+          <li><a href="/guides/convert-pinterest-pin-it-short-links.html">Download from pin.it Short Links</a></li>
+          <li><a href="/guides/save-pinterest-video-stories-and-reels.html">Save Pinterest Video Stories and Reels</a></li>
+          <li><a href="/guides/download-pinterest-diy-recipe-videos-offline.html">Save Pinterest DIY &amp; Recipe Videos Offline</a></li>
+          <li><a href="/guides/best-free-pinterest-downloader-no-signup.html">Best Free Pinterest Downloader Without Sign-Up</a></li>
+          <li><a href="/guides/download-pinterest-workout-fashion-videos-hd.html">Download Pinterest Fashion &amp; Fitness Videos in HD</a></li>
+          <li><a href="/guides/save-pinterest-carousel-and-multi-page-pins.html">Save Multi-Page Idea Pins &amp; Carousels</a></li>
+          <li><a href="/guides/download-pinterest-videos-safari-browser.html">Download Pinterest Videos in Safari</a></li>
+          <li><a href="/guides/download-pinterest-videos-google-chrome.html">Download Pinterest Videos in Google Chrome</a></li>
+          <li><a href="/guides/fix-pinterest-video-not-downloading-issues.html">Fix Pinterest Video Download Errors</a></li>
+          <li><a href="/guides/download-pinterest-board-inspiration-media.html">Save Media from Pinterest Boards</a></li>
+          <li><a href="/guides/pinterest-mp4-vs-jpg-format-guide.html">Pinterest MP4 vs JPG Format Guide</a></li>
+          <li><a href="/guides/download-pinterest-wallpapers-4k-vertical.html">Download 4K &amp; Vertical Wallpapers from Pinterest</a></li>
+          <li><a href="/guides/save-pinterest-videos-private-no-tracking.html">Save Pinterest Videos Privately Without Tracking</a></li>
+          <li><a href="/guides/install-pinsave-hd-pwa-home-screen.html">Install PinFlow on Your Home Screen</a></li>
+          <li><a href="/guides/download-pinterest-art-design-reference-videos.html">Save Pinterest Art &amp; Design Reference Clips</a></li>
+          <li><a href="/guides/copy-pinterest-pin-link-mobile-desktop.html">How to Copy a Pinterest Pin Link</a></li>
+        </ul>
+      </nav>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- PASTE_FLOATING_AD_SCRIPT_HERE -->
   </body>
 </html>
