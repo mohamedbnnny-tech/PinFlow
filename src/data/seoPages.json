@@ -42,5 +42,49 @@
       }
     ],
     "createdAt": "2026-12-07T22:47:52.167Z"
+  },
+  {
+    "slug": "save-pinterest-videos-pc-mac",
+    "title": "Save Pinterest Videos on PC & Mac Free | PinFlow",
+    "h1": "Download Pinterest Videos, GIFs, and Images on Desktop",
+    "description": "Easily save Pinterest videos, Story Pins, and high-res images directly to your PC or Mac for free using PinFlow. No software installation required.",
+    "steps": [
+      "Copy the Pinterest video, Story, or image link.",
+      "Paste the URL into the PinFlow downloader box.",
+      "Click Download and save the media to your computer."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow free to use on Windows and Mac?",
+        "a": "Yes, PinFlow is 100% free and works directly in any desktop web browser without requiring downloads or extensions."
+      },
+      {
+        "q": "Can I download high-definition images and GIFs?",
+        "a": "Absolutely! PinFlow supports downloading high-definition images, animated GIFs, and videos in their original quality."
+      }
+    ],
+    "createdAt": "2026-12-07T23:16:57.422Z"
+  },
+  {
+    "slug": "pinterest-gif-image-downloader",
+    "title": "Download Pinterest GIFs & Images Free | PinFlow",
+    "h1": "Free Pinterest GIF and HD Image Downloader",
+    "description": "Quickly extract and download your favorite GIFs and HD images from Pinterest in seconds with PinFlow. Fast, secure, and completely free.",
+    "steps": [
+      "Find the Pinterest GIF or image you want to save.",
+      "Copy its link from your browser or the Pinterest app.",
+      "Paste it into PinFlow and click download to save."
+    ],
+    "faq": [
+      {
+        "q": "What formats can I download with PinFlow?",
+        "a": "You can download standard image formats like JPG and PNG, animated GIFs, and MP4 video files."
+      },
+      {
+        "q": "Do I need an account to use PinFlow?",
+        "a": "No registration or account is needed. Just visit the site, paste your link, and download your media instantly."
+      }
+    ],
+    "createdAt": "2026-12-07T23:16:57.422Z"
   }
 ]
