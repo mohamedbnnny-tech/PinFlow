@@ -262,5 +262,49 @@
       }
     ],
     "createdAt": "2026-12-08T02:07:22.238Z"
+  },
+  {
+    "slug": "download-pinterest-videos-in-bulk",
+    "title": "Download Pinterest Videos in Bulk Fast with PinFlow",
+    "h1": "Batch Download Pinterest Videos & Pins Instantly",
+    "description": "Save multiple Pinterest videos and images effortlessly using PinFlow. Free, fast, and high-quality online media downloader with no software required.",
+    "steps": [
+      "Copy your favorite Pinterest media links.",
+      "Paste the URLs into the PinFlow dashboard.",
+      "Click download to save your files instantly."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow completely free to use?",
+        "a": "Yes, PinFlow is 100% free with no hidden fees or subscription requirements."
+      },
+      {
+        "q": "Can I download multiple Pinterest videos at once?",
+        "a": "Yes, PinFlow is designed to help you grab and save your favorite media quickly and efficiently."
+      }
+    ],
+    "createdAt": "2026-12-08T03:24:55.040Z"
+  },
+  {
+    "slug": "pinterest-reels-and-video-saver",
+    "title": "Pinterest Reels & Video Saver Online Free | PinFlow",
+    "h1": "Save Pinterest Reels and Videos in HD Quality",
+    "description": "Download Pinterest reels, idea pins, and videos directly to your device with PinFlow. Fast, secure, and compatible with all modern browsers.",
+    "steps": [
+      "Open the Pinterest app or website and copy the reel link.",
+      "Paste the link into the PinFlow search box.",
+      "Hit download and enjoy your video offline."
+    ],
+    "faq": [
+      {
+        "q": "What video formats does PinFlow support?",
+        "a": "PinFlow primarily saves videos in MP4 format for universal playback across devices."
+      },
+      {
+        "q": "Do I need to install any app to use PinFlow?",
+        "a": "No installation is needed. PinFlow works entirely online through your web browser."
+      }
+    ],
+    "createdAt": "2026-12-08T03:24:55.040Z"
   }
 ]
