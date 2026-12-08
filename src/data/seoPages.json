@@ -658,5 +658,49 @@
       }
     ],
     "createdAt": "2026-12-08T12:49:28.691Z"
+  },
+  {
+    "slug": "pinterest-idea-pin-mp4-saver",
+    "title": "Save Pinterest Idea Pins as MP4 Free with PinFlow",
+    "h1": "Download Pinterest Idea Pins and Videos in MP4 Format",
+    "description": "Easily save Pinterest Idea Pins, videos, and multi-slide content to your device in high-definition MP4 format for free using PinFlow.",
+    "steps": [
+      "Copy the link of the Pinterest Idea Pin or video.",
+      "Paste the URL into the PinFlow downloader box.",
+      "Click download to save your MP4 file instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download Idea Pins with audio?",
+        "a": "Yes, PinFlow preserves the original audio and high-definition quality when you save Pinterest Idea Pins."
+      },
+      {
+        "q": "Is this Pinterest downloader free to use?",
+        "a": "Completely free with no registration or software installation required."
+      }
+    ],
+    "createdAt": "2026-12-08T14:01:45.934Z"
+  },
+  {
+    "slug": "high-res-pinterest-photo-extractor",
+    "title": "Download HD Pinterest Images & Photos Free | PinFlow",
+    "h1": "Extract High-Resolution Pinterest Photos and Images",
+    "description": "Quickly grab and save gorgeous HD images, aesthetics, and photography from Pinterest directly to your device with PinFlow.",
+    "steps": [
+      "Copy the link to the Pinterest image or pin.",
+      "Paste the URL into the PinFlow search field.",
+      "Hit download to get the highest resolution photo."
+    ],
+    "faq": [
+      {
+        "q": "Do I get the original image quality?",
+        "a": "Yes, PinFlow extracts the maximum resolution available directly from the Pinterest source."
+      },
+      {
+        "q": "Does this work on mobile phones?",
+        "a": "Yes, PinFlow runs entirely in your mobile or desktop browser without needing an app."
+      }
+    ],
+    "createdAt": "2026-12-08T14:01:45.934Z"
   }
 ]
