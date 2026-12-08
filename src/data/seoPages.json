@@ -702,5 +702,49 @@
       }
     ],
     "createdAt": "2026-12-08T14:01:45.934Z"
+  },
+  {
+    "slug": "download-pinterest-story-pins-web",
+    "title": "Download Pinterest Story Pins Free | PinFlow",
+    "h1": "Save Pinterest Story Pins Instantly Online",
+    "description": "Easily download Pinterest Story Pins and videos in high quality with PinFlow. Free, fast, and no registration required to save your favorite ideas.",
+    "steps": [
+      "Copy the link of the Pinterest Story Pin you want to save.",
+      "Paste the URL into the search box on PinFlow.",
+      "Click the download button to save your file instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I use PinFlow to save Story Pins on mobile?",
+        "a": "Yes, PinFlow is fully compatible with mobile browsers on Android and iOS devices."
+      },
+      {
+        "q": "Is it free to download Story Pins?",
+        "a": "Completely free with unlimited downloads and no hidden fees."
+      }
+    ],
+    "createdAt": "2026-12-08T15:27:16.429Z"
+  },
+  {
+    "slug": "pinterest-hd-image-extractor-tool",
+    "title": "Extract HD Pinterest Images Free | PinFlow",
+    "h1": "Download High-Resolution Pinterest Photos",
+    "description": "Get high-definition Pinterest images and photos straight to your device using PinFlow. Fast, secure, and 100% free web-based downloader tool.",
+    "steps": [
+      "Find the Pinterest image you wish to keep and copy its link.",
+      "Paste the copied link into the PinFlow downloader field.",
+      "Hit download to get the original HD image file immediately."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install any software to get HD images?",
+        "a": "No installation is needed. PinFlow works entirely online through your web browser."
+      },
+      {
+        "q": "What image formats are supported?",
+        "a": "PinFlow saves images in standard formats like JPG and PNG in original resolution."
+      }
+    ],
+    "createdAt": "2026-12-08T15:27:16.429Z"
   }
 ]
