@@ -438,5 +438,49 @@
       }
     ],
     "createdAt": "2026-12-08T06:46:09.522Z"
+  },
+  {
+    "slug": "pinterest-video-and-image-downloader",
+    "title": "PinFlow - Free Pinterest Video & Image Downloader",
+    "h1": "Download Pinterest Videos and Images Instantly",
+    "description": "Use PinFlow to easily download high-definition Pinterest videos, GIFs, and images for free. No registration or software installation required.",
+    "steps": [
+      "Copy the URL of the Pinterest video or image.",
+      "Paste the link into the PinFlow search box.",
+      "Click download and save the file to your device."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow completely free to use?",
+        "a": "Yes, PinFlow is 100% free with no hidden charges or limits."
+      },
+      {
+        "q": "What file formats are supported?",
+        "a": "PinFlow supports MP4 for videos, JPG/PNG for images, and GIF formats."
+      }
+    ],
+    "createdAt": "2026-12-08T08:12:13.185Z"
+  },
+  {
+    "slug": "save-pinterest-media-online-free",
+    "title": "Save Pinterest Media Online Free with PinFlow",
+    "h1": "Free Online Pinterest Media Saver",
+    "description": "Quickly save your favorite Pinterest inspiration, idea pins, and media directly to your phone or computer using PinFlow.",
+    "steps": [
+      "Find the Pinterest media you want to save.",
+      "Copy its shareable link from the app or browser.",
+      "Paste into PinFlow and tap the download button."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install an app?",
+        "a": "No, PinFlow works entirely online in your web browser."
+      },
+      {
+        "q": "Can I use PinFlow on mobile devices?",
+        "a": "Yes, PinFlow works smoothly on Android, iOS, tablets, and desktop PCs."
+      }
+    ],
+    "createdAt": "2026-12-08T08:12:13.185Z"
   }
 ]
