@@ -350,5 +350,49 @@
       }
     ],
     "createdAt": "2026-12-08T04:33:48.756Z"
+  },
+  {
+    "slug": "pinterest-media-downloader-android-ios",
+    "title": "PinFlow: Mobile Pinterest Video & Photo Downloader",
+    "h1": "Download Pinterest Media Directly on Mobile with PinFlow",
+    "description": "Save Pinterest videos, GIFs, and HD photos directly to your smartphone browser instantly using PinFlow. 100% free with no app installation required.",
+    "steps": [
+      "Copy the URL of the Pinterest video, Story, or image.",
+      "Paste the copied link into the PinFlow search box.",
+      "Tap the download button to save media to your phone."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow work on both iPhone and Android?",
+        "a": "Yes, PinFlow is a web-based tool that works seamlessly on Safari for iOS and Chrome for Android."
+      },
+      {
+        "q": "Do I need to download an app to use PinFlow?",
+        "a": "No app installation is necessary; you can access PinFlow directly from any mobile web browser."
+      }
+    ],
+    "createdAt": "2026-12-08T05:42:25.164Z"
+  },
+  {
+    "slug": "save-pinterest-inspiration-boards-offline",
+    "title": "PinFlow: Save Pinterest Inspiration Boards Offline",
+    "h1": "Keep Your Favorite Pinterest Inspiration Offline with PinFlow",
+    "description": "Easily download high-definition images and idea pins from Pinterest boards to view offline anytime using PinFlow. Fast, free, and secure.",
+    "steps": [
+      "Open your Pinterest board and copy the link of the pin.",
+      "Paste the link into the PinFlow downloader tool.",
+      "Click download to store the high-res file on your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download entire boards at once with PinFlow?",
+        "a": "Currently, PinFlow allows you to download individual pins quickly by pasting their specific links."
+      },
+      {
+        "q": "Is it completely free to use PinFlow for saving media?",
+        "a": "Yes, PinFlow is a 100% free online utility with no hidden costs or subscription fees."
+      }
+    ],
+    "createdAt": "2026-12-08T05:42:25.164Z"
   }
 ]
