@@ -394,5 +394,49 @@
       }
     ],
     "createdAt": "2026-12-08T05:42:25.164Z"
+  },
+  {
+    "slug": "pinterest-idea-pin-video-extractor",
+    "title": "Download Pinterest Idea Pins & Videos Free | PinFlow",
+    "h1": "Extract and Save Pinterest Idea Pins Instantly",
+    "description": "Use PinFlow to easily download Pinterest Idea Pins, multi-page stories, and embedded videos in top quality for offline viewing. 100% free.",
+    "steps": [
+      "Copy the link of the Pinterest Idea Pin.",
+      "Paste the URL into the PinFlow input box.",
+      "Click download to save the video directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download multi-page Idea Pins?",
+        "a": "Yes, PinFlow lets you extract the video components from Pinterest Idea Pins effortlessly."
+      },
+      {
+        "q": "Is this tool free to use?",
+        "a": "PinFlow is completely free with no hidden subscription fees."
+      }
+    ],
+    "createdAt": "2026-12-08T06:46:09.522Z"
+  },
+  {
+    "slug": "pinterest-carousel-pin-media-downloader",
+    "title": "Save Pinterest Carousel Media & Photos | PinFlow",
+    "h1": "Download Carousel Pins and High-Res Images",
+    "description": "Quickly extract and download multi-image carousel pins and HD graphics from Pinterest using PinFlow's fast online downloader tool.",
+    "steps": [
+      "Copy the link to the carousel or image pin.",
+      "Paste the copied link into PinFlow.",
+      "Hit download to get your high-resolution media files."
+    ],
+    "faq": [
+      {
+        "q": "Can I download multiple images from a single pin?",
+        "a": "Yes, PinFlow helps you extract media assets from Pinterest posts quickly."
+      },
+      {
+        "q": "Do I need to install any software?",
+        "a": "No, PinFlow works entirely in your web browser without any downloads or extensions."
+      }
+    ],
+    "createdAt": "2026-12-08T06:46:09.522Z"
   }
 ]
