@@ -482,5 +482,49 @@
       }
     ],
     "createdAt": "2026-12-08T08:12:13.185Z"
+  },
+  {
+    "slug": "pinterest-idea-pins-downloader-online",
+    "title": "Download Pinterest Idea Pins Free | PinFlow",
+    "h1": "Save Pinterest Idea Pins & Multi-Page Stories Instantly",
+    "description": "Easily download Pinterest Idea Pins and multi-page visual stories in high definition for free with PinFlow. No software installation needed.",
+    "steps": [
+      "Copy the URL of the Pinterest Idea Pin you want to save.",
+      "Paste the link into the PinFlow downloader box above.",
+      "Click the download button to save the video or images to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download multi-page Idea Pins?",
+        "a": "Yes, PinFlow allows you to save all slides and media content from Pinterest Idea Pins effortlessly."
+      },
+      {
+        "q": "Is this Idea Pin downloader free to use?",
+        "a": "Completely free with unlimited downloads and no hidden subscription fees required."
+      }
+    ],
+    "createdAt": "2026-12-08T09:37:55.673Z"
+  },
+  {
+    "slug": "pinterest-video-downloader-for-tablet",
+    "title": "Pinterest Video Downloader for Tablet & iPad | PinFlow",
+    "h1": "Save Pinterest Videos Directly on Your Tablet",
+    "description": "Download HD Pinterest videos and GIFs straight to your tablet or iPad using PinFlow's fast, free online browser tool. No app required.",
+    "steps": [
+      "Copy the link of the Pinterest video from your tablet browser or app.",
+      "Navigate to PinFlow and paste the copied URL into the search field.",
+      "Tap the download icon to save the video file directly to your gallery."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow work on iPad and Android tablets?",
+        "a": "Yes, PinFlow is fully web-based and compatible with Safari, Chrome, and all major tablet browsers."
+      },
+      {
+        "q": "Where do downloaded videos go on my tablet?",
+        "a": "Downloaded files typically save to your default Downloads folder or your photo gallery app."
+      }
+    ],
+    "createdAt": "2026-12-08T09:37:55.673Z"
   }
 ]
