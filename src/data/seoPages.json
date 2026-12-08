@@ -882,5 +882,49 @@
       }
     ],
     "createdAt": "2026-12-08T18:39:09.133Z"
+  },
+  {
+    "slug": "download-pinterest-videos-desktop-chrome",
+    "title": "Download Pinterest Videos on Desktop | PinFlow",
+    "h1": "Save Pinterest Videos Directly on Desktop Browsers",
+    "description": "Use PinFlow to easily download high-definition Pinterest videos and media directly on your desktop Chrome or Firefox browser for free.",
+    "steps": [
+      "Copy the URL of the Pinterest video or image.",
+      "Paste the link into the PinFlow search box.",
+      "Click download to save the media to your computer."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow work on all desktop browsers?",
+        "a": "Yes, PinFlow is a web-based tool that works seamlessly on Google Chrome, Mozilla Firefox, Microsoft Edge, and Safari."
+      },
+      {
+        "q": "Is it completely free to download Pinterest videos?",
+        "a": "Yes, PinFlow is 100% free with no hidden fees, subscriptions, or software installations required."
+      }
+    ],
+    "createdAt": "2026-12-08T19:51:12.114Z"
+  },
+  {
+    "slug": "save-pinterest-inspiration-media-browser",
+    "title": "Save Pinterest Inspiration Media Online | PinFlow",
+    "h1": "Quickly Extract and Save Pinterest Inspiration Media",
+    "description": "Collect and store your favorite creative inspiration from Pinterest using PinFlow, the fast online downloader for photos and videos.",
+    "steps": [
+      "Find the inspiring pin you want to keep.",
+      "Copy the pin link from your browser or app.",
+      "Paste into PinFlow and download instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save Idea Pins and Story content?",
+        "a": "Yes, PinFlow supports downloading standard videos, Story Pins, GIFs, and HD images."
+      },
+      {
+        "q": "Do I need to create an account to use PinFlow?",
+        "a": "No registration or login is required to start saving your favorite Pinterest media."
+      }
+    ],
+    "createdAt": "2026-12-08T19:51:12.114Z"
   }
 ]
