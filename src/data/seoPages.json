@@ -794,5 +794,49 @@
       }
     ],
     "createdAt": "2026-12-08T16:48:49.353Z"
+  },
+  {
+    "slug": "download-pinterest-videos-and-gifs-instantly",
+    "title": "Download Pinterest Videos & GIFs Fast | PinFlow",
+    "h1": "Quickly Save Pinterest Videos and Animated GIFs",
+    "description": "Use PinFlow to easily download your favorite Pinterest videos and animated GIFs in high quality. 100% free and no software installation required.",
+    "steps": [
+      "Copy the URL of the Pinterest video or GIF.",
+      "Paste the link into the PinFlow input box.",
+      "Click download to save the media to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download animated GIFs with PinFlow?",
+        "a": "Yes, PinFlow fully supports downloading animated GIFs as well as standard MP4 videos from Pinterest."
+      },
+      {
+        "q": "Is this Pinterest media downloader really free?",
+        "a": "Absolutely! PinFlow is completely free to use with no hidden fees or subscription requirements."
+      }
+    ],
+    "createdAt": "2026-12-08T17:43:07.629Z"
+  },
+  {
+    "slug": "save-pinterest-story-pins-and-photos",
+    "title": "Save Pinterest Story Pins & Photos | PinFlow",
+    "h1": "Download Pinterest Story Pins and HD Images",
+    "description": "Capture inspiration offline with PinFlow. Easily download Pinterest Story Pins, Idea Pins, and high-definition photos directly to your device.",
+    "steps": [
+      "Find the Pinterest Story Pin or photo you want to keep.",
+      "Copy the Pin link from your browser or app.",
+      "Paste it into PinFlow and download instantly."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow support saving Pinterest Story Pins?",
+        "a": "Yes, you can easily extract and download multi-page Story Pins and Idea Pins using our tool."
+      },
+      {
+        "q": "What image quality can I expect from downloaded photos?",
+        "a": "PinFlow always retrieves the highest resolution image available directly from Pinterest."
+      }
+    ],
+    "createdAt": "2026-12-08T17:43:07.630Z"
   }
 ]
