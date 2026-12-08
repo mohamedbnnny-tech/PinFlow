@@ -174,5 +174,49 @@
       }
     ],
     "createdAt": "2026-12-07T23:41:53.483Z"
+  },
+  {
+    "slug": "pinterest-board-video-extractor",
+    "title": "PinFlow - Pinterest Board Video Extractor Online Free",
+    "h1": "Extract and Save Pinterest Videos in Bulk with PinFlow",
+    "description": "Quickly extract and download high-definition videos from any Pinterest board using PinFlow. Fast, free, and no registration required.",
+    "steps": [
+      "Copy the URL of the Pinterest board or specific video pin.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click download to save your favorite media instantly."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow free to use for extracting videos?",
+        "a": "Yes, PinFlow is 100% free with no hidden fees or subscription requirements."
+      },
+      {
+        "q": "Can I use PinFlow on mobile devices?",
+        "a": "Absolutely! PinFlow works seamlessly on smartphones, tablets, and desktop computers."
+      }
+    ],
+    "createdAt": "2026-12-08T00:39:08.941Z"
+  },
+  {
+    "slug": "fast-pinterest-media-grabber",
+    "title": "PinFlow - Fast Pinterest Media Grabber & Saver",
+    "h1": "Grab Pinterest Media Instantly with PinFlow",
+    "description": "Download HD images, GIFs, and videos from Pinterest in seconds with PinFlow. The ultimate free online media grabber.",
+    "steps": [
+      "Find the Pinterest image, GIF, or video you want to keep.",
+      "Copy the pin link from your browser or app.",
+      "Paste into PinFlow and download your file instantly."
+    ],
+    "faq": [
+      {
+        "q": "What formats does PinFlow support?",
+        "a": "PinFlow supports downloading MP4 videos, animated GIFs, and high-resolution images."
+      },
+      {
+        "q": "Do I need to install any software?",
+        "a": "No installation is needed. PinFlow runs entirely in your web browser for ultimate convenience."
+      }
+    ],
+    "createdAt": "2026-12-08T00:39:08.942Z"
   }
 ]
