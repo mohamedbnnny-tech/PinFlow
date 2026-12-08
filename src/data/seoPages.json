@@ -526,5 +526,49 @@
       }
     ],
     "createdAt": "2026-12-08T09:37:55.673Z"
+  },
+  {
+    "slug": "pinterest-mp4-video-downloader-web",
+    "title": "Download Pinterest MP4 Videos Online Free | PinFlow",
+    "h1": "Convert and Download Pinterest MP4 Videos Instantly",
+    "description": "Save your favorite Pinterest videos as high-quality MP4 files directly from your browser. Completely free, fast, and no registration required with PinFlow.",
+    "steps": [
+      "Copy the link of the Pinterest video you want to save.",
+      "Paste the URL into the search box on PinFlow.",
+      "Click download and save the MP4 file to your device."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow free to use for downloading MP4 videos?",
+        "a": "Yes, PinFlow is 100% free with no hidden fees or subscription requirements."
+      },
+      {
+        "q": "Do I need to install any software to convert videos?",
+        "a": "No installation is required. PinFlow works entirely online through your web browser."
+      }
+    ],
+    "createdAt": "2026-12-08T10:42:33.785Z"
+  },
+  {
+    "slug": "save-pinterest-pins-high-resolution",
+    "title": "Save High-Resolution Pinterest Pins Free | PinFlow",
+    "h1": "Download HD Pinterest Pins and Photos in Seconds",
+    "description": "Easily grab original quality images, infographics, and photos from Pinterest. Use PinFlow to archive your favorite design inspiration offline.",
+    "steps": [
+      "Find the Pinterest image or pin you want to keep.",
+      "Copy the share link of the pin from the app or site.",
+      "Paste it into PinFlow to download the high-res file."
+    ],
+    "faq": [
+      {
+        "q": "Can I download images in their original full resolution?",
+        "a": "Yes, PinFlow retrieves the highest available resolution for every pin."
+      },
+      {
+        "q": "Is it safe to use PinFlow on my mobile phone?",
+        "a": "Absolutely. PinFlow is mobile-friendly and works smoothly on smartphones and tablets."
+      }
+    ],
+    "createdAt": "2026-12-08T10:42:33.785Z"
   }
 ]
