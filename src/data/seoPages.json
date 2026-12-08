@@ -1014,5 +1014,49 @@
       }
     ],
     "createdAt": "2026-12-08T21:37:55.719Z"
+  },
+  {
+    "slug": "download-pinterest-videos-and-clips-free",
+    "title": "Download Pinterest Videos Free | PinFlow",
+    "h1": "Free Online Pinterest Video Downloader",
+    "description": "Download your favorite Pinterest clips and videos instantly for free with PinFlow. Fast, secure, and no registration required.",
+    "steps": [
+      "Copy the URL of the Pinterest video you want to save.",
+      "Paste the copied link into the PinFlow input bar.",
+      "Click the download button to save the video file."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow free to use?",
+        "a": "Yes, PinFlow is completely free with no hidden fees or limits."
+      },
+      {
+        "q": "What video formats are supported?",
+        "a": "PinFlow saves videos in standard MP4 format for maximum device compatibility."
+      }
+    ],
+    "createdAt": "2026-12-08T22:41:03.713Z"
+  },
+  {
+    "slug": "save-pinterest-media-files-securely",
+    "title": "Save Pinterest Media Securely | PinFlow",
+    "h1": "Secure Pinterest Media Saver Online",
+    "description": "Quickly save Pinterest photos, GIFs, and videos directly to your device with PinFlow's fast web-based tool.",
+    "steps": [
+      "Find the Pinterest image, GIF, or video you like.",
+      "Copy the media link from your browser or app.",
+      "Paste into PinFlow and download instantly."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install any software?",
+        "a": "No installation is required. PinFlow works entirely online in your web browser."
+      },
+      {
+        "q": "Can I download animated GIFs?",
+        "a": "Yes, PinFlow supports downloading high-quality animated GIFs from Pinterest."
+      }
+    ],
+    "createdAt": "2026-12-08T22:41:03.713Z"
   }
 ]
