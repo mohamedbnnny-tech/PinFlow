@@ -926,5 +926,49 @@
       }
     ],
     "createdAt": "2026-12-08T19:51:12.114Z"
+  },
+  {
+    "slug": "download-pinterest-recipe-and-craft-videos",
+    "title": "PinFlow: Save Pinterest Recipe & Craft Videos",
+    "h1": "Download Pinterest Recipe & Craft Videos Online",
+    "description": "Easily save viral Pinterest cooking tutorials, craft ideas, and DIY videos in full HD with PinFlow. Fast, 100% free, and no registration required.",
+    "steps": [
+      "Copy the link of your favorite Pinterest recipe or craft video.",
+      "Paste the link into PinFlow's input bar at the top of the page.",
+      "Click Download to save the MP4 file directly to your device storage."
+    ],
+    "faq": [
+      {
+        "q": "Can I save Pinterest craft and cooking videos on mobile?",
+        "a": "Yes, PinFlow operates seamlessly on all mobile web browsers across iOS and Android devices without needing any app installations."
+      },
+      {
+        "q": "Does PinFlow preserve the original video sound?",
+        "a": "Yes, PinFlow downloads the full MP4 file with the original background audio and voiceover tracks intact."
+      }
+    ],
+    "createdAt": "2026-12-08T20:47:08.336Z"
+  },
+  {
+    "slug": "download-pinterest-videos-without-watermark",
+    "title": "PinFlow - Download Pinterest Videos No Watermark",
+    "h1": "Download Pinterest Videos Without Watermark",
+    "description": "Save original quality Pinterest clips, Story Pins, and videos without watermarks using PinFlow. Fast, secure, and completely free in your web browser.",
+    "steps": [
+      "Copy the URL of the Pinterest video or Story Pin you want to save.",
+      "Paste the copied Pinterest link into PinFlow's search box.",
+      "Choose your preferred resolution and tap Download to save your clean video."
+    ],
+    "faq": [
+      {
+        "q": "Will the downloaded Pinterest video have a watermark?",
+        "a": "No, PinFlow fetches the direct original source file from Pinterest, ensuring your saved video is completely watermark-free."
+      },
+      {
+        "q": "Are there limits on how many videos I can download with PinFlow?",
+        "a": "No, PinFlow offers unlimited free downloads with no restrictions, subscriptions, or hidden fees."
+      }
+    ],
+    "createdAt": "2026-12-08T20:47:08.337Z"
   }
 ]
