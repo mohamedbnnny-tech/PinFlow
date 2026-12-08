@@ -151,9 +151,47 @@
   }
 
   .btn-pin-primary:focus-visible,
-  .glass-pill-btn:focus-visible {
+  .glass-pill-btn:focus-visible,
+  .btn-vip-gold:focus-visible {
     outline: 2px solid var(--color-brand-soft);
     outline-offset: 2px;
+  }
+
+  /* Gold VIP 4K Unlock CTA */
+  .btn-vip-gold {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 46px;
+    border-radius: 9999px;
+    color: var(--color-vip-text);
+    font-weight: 700;
+    background: linear-gradient(
+      180deg,
+      var(--color-vip-start) 0%,
+      var(--color-vip-mid) 55%,
+      var(--color-vip-end) 100%
+    );
+    border: 1px solid rgba(var(--color-vip-rgb), 0.55);
+    box-shadow:
+      inset 0 1px 0 rgba(var(--color-on-brand-rgb), 0.65),
+      0 8px 24px rgba(var(--color-vip-rgb), 0.28);
+    transition: transform 0.34s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.24s ease;
+    will-change: transform;
+  }
+
+  .btn-vip-gold:hover {
+    transform: translateY(-1.5px) scale(1.012);
+    box-shadow:
+      inset 0 1px 0 rgba(var(--color-on-brand-rgb), 0.78),
+      0 12px 30px rgba(var(--color-vip-rgb), 0.4);
+  }
+
+  .btn-vip-gold:active {
+    transform: scale(0.95, 0.92);
+    transition-duration: 0.09s;
   }
 
   /* Semantic Status Surfaces (distinct from brand raspberry) */

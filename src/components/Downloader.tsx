@@ -10,6 +10,7 @@ import {
 import { useSpecularPointer } from '@/components/LiquidGlass';
 import SegmentedControl, { type SegmentOption } from '@/components/SegmentedControl';
 import ResultSheet from '@/components/ResultSheet';
+import { GoldVipUnlockButton } from '@/components/MonetizationSlots';
 
 type Status = 'idle' | 'loading' | 'success' | 'error';
 type PinMode = 'video' | 'idea' | 'short';
@@ -239,21 +240,14 @@ export default function Downloader() {
             </div>
           </div>
         )}
-      </form>
 
-      {/* Preserved In-Content Ad Slot */}
-      <aside
-        aria-label="Sponsored content"
-        className="mx-auto mt-6 w-full max-w-[728px] rounded-2xl border border-black/10 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.03] px-4 py-3 text-center"
-      >
-        <span className="mb-1.5 block text-[11px] font-medium text-ink-muted">
-          Sponsored
-        </span>
-        <div
-          className="min-h-[60px] flex items-center justify-center"
-          dangerouslySetInnerHTML={{ __html: '\n<!-- PASTE_IN_CONTENT_AD_CODE_HERE -->\n' }}
-        />
-      </aside>
+        <div className="mt-4 flex flex-col items-center justify-between gap-2.5 border-t border-black/5 dark:border-white/10 pt-4 sm:flex-row">
+          <p className="text-xs text-ink-muted">
+            Need lossless 4K bitrate &amp; priority queue?
+          </p>
+          <GoldVipUnlockButton className="w-full sm:w-auto" />
+        </div>
+      </form>
 
       <ResultSheet
         open={sheetOpen}

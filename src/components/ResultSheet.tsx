@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type TouchEvent, type PointerEvent } from 'react';
 import { Check, CheckCircle2, Copy, Download, ExternalLink, X } from 'lucide-react';
 import { useSpecularPointer } from '@/components/LiquidGlass';
+import { GoldVipUnlockButton } from '@/components/MonetizationSlots';
 
 interface ResultSheetProps {
   open: boolean;
@@ -162,6 +163,8 @@ export default function ResultSheet({
             <Download className="h-4 w-4" />
             Download Pinterest Video
           </button>
+
+          <GoldVipUnlockButton className="w-full" />
 
           <div className="grid grid-cols-2 gap-3">
             <a

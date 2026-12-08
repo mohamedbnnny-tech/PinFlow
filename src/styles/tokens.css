@@ -65,6 +65,13 @@
   --color-error-bg: rgba(234, 88, 12, 0.1);
   --color-error-border: rgba(234, 88, 12, 0.32);
 
+  /* Gold VIP 4K Unlock Accent Tokens */
+  --color-vip-start: #FDE68A;
+  --color-vip-mid: #F59E0B;
+  --color-vip-end: #D97706;
+  --color-vip-rgb: 245, 158, 11;
+  --color-vip-text: #18181B;
+
   /* Theme-color tokens read dynamically by ThemeProvider */
   --theme-meta-light: #FAFAFA;
   --theme-meta-dark: #0B0B0D;

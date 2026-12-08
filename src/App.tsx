@@ -11,6 +11,7 @@ import MobileTabBar from '@/components/MobileTabBar';
 import { PinFlowWordmarkLockup } from '@/components/PinFlowLogo';
 import { ChromiumRefractionFilter } from '@/components/LiquidGlass';
 import { HeaderInstallButton, InstallAppBanner, InstallGuideDialog } from '@/components/InstallPrompts';
+import { AdsterraDisplayBanner, AdsterraNativeBanner, SystemeAffiliateCard } from '@/components/MonetizationSlots';
 
 export default function App() {
   return (
@@ -59,12 +60,18 @@ export default function App() {
           <Downloader />
         </section>
 
+        <div className="mx-auto max-w-4xl px-4 sm:px-6">
+          <AdsterraDisplayBanner />
+        </div>
+
         <InstallAppBanner />
 
         <Features />
         <HowItWorks />
+        <AdsterraNativeBanner />
         <FaqSection />
         <GuidesSection />
+        <SystemeAffiliateCard />
       </main>
 
       <Footer />
