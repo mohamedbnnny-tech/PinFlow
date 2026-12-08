@@ -970,5 +970,49 @@
       }
     ],
     "createdAt": "2026-12-08T20:47:08.337Z"
+  },
+  {
+    "slug": "free-pinterest-video-and-image-saver-pinflow",
+    "title": "Free Pinterest Video & Image Saver | PinFlow",
+    "h1": "Download Pinterest Videos and Images for Free",
+    "description": "Save your favorite Pinterest videos, GIFs, and HD photos instantly with PinFlow. Fast, free, and no registration required. Try it now!",
+    "steps": [
+      "Copy the link of the Pinterest video or image.",
+      "Paste the URL into the PinFlow input box.",
+      "Click download to save the media to your device."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow completely free to use?",
+        "a": "Yes, PinFlow is 100% free with no hidden charges or subscription limits."
+      },
+      {
+        "q": "What file formats are supported?",
+        "a": "PinFlow supports downloading MP4 videos, animated GIFs, and high-resolution JPG/PNG images."
+      }
+    ],
+    "createdAt": "2026-12-08T21:37:55.719Z"
+  },
+  {
+    "slug": "pinterest-story-and-video-downloader-pinflow",
+    "title": "Pinterest Story & Video Downloader | PinFlow",
+    "h1": "Extract Pinterest Stories and Videos Online",
+    "description": "Easily download Pinterest Story Pins, videos, and creative ideas with PinFlow. Fast web-based tool for all your offline inspiration needs.",
+    "steps": [
+      "Find the Pinterest Story or video you want to keep.",
+      "Copy its direct share link from the app or browser.",
+      "Paste into PinFlow and download your file instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download Pinterest Story Pins?",
+        "a": "Yes, PinFlow lets you save Story Pins and video content directly to your device."
+      },
+      {
+        "q": "Do I need to install any software?",
+        "a": "No, PinFlow works entirely online through your web browser without any extensions."
+      }
+    ],
+    "createdAt": "2026-12-08T21:37:55.719Z"
   }
 ]
