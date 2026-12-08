@@ -746,5 +746,53 @@
       }
     ],
     "createdAt": "2026-12-08T15:27:16.429Z"
+  },
+  {
+    "slug": "download-pinterest-story-pins-and-gifs-free",
+    "title": "Download Pinterest Story Pins & GIFs Free | PinFlow",
+    "h1": "Save Pinterest Story Pins and Animated GIFs Instantly",
+    "description": "Quickly extract and save your favorite Pinterest Story Pins, loops, and GIFs in original quality with PinFlow. Free, fast, and no sign-up required.",
+    "steps": [
+      "Copy the link of the Pinterest Story Pin or GIF.",
+      "Paste the URL into the PinFlow downloader box.",
+      "Click download and save the file directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download animated GIFs using PinFlow?",
+        "q_alt": "Can I download animated GIFs using PinFlow?",
+        "a": "Yes! PinFlow fully supports downloading animated GIFs and Story Pins from Pinterest in their native formats."
+      },
+      {
+        "q": "Is this tool completely free to use?",
+        "q_alt": "Is this tool completely free to use?",
+        "a": "Yes, PinFlow is 100% free with no hidden fees, subscriptions, or app installations required."
+      }
+    ],
+    "createdAt": "2026-12-08T16:48:49.353Z"
+  },
+  {
+    "slug": "hd-pinterest-photo-and-video-saver",
+    "title": "HD Pinterest Photo & Video Saver Online | PinFlow",
+    "h1": "Download High-Definition Pinterest Photos and Videos",
+    "description": "Grab crystal-clear HD images and MP4 videos from Pinterest pins effortlessly. Use PinFlow's fast web tool to save your inspiration offline today.",
+    "steps": [
+      "Find the Pinterest image or video you want to keep.",
+      "Copy the specific pin link from your browser or app.",
+      "Paste it into PinFlow to instantly download the HD file."
+    ],
+    "faq": [
+      {
+        "q": "Are the downloaded images in high definition?",
+        "q_alt": "Are the downloaded images in high definition?",
+        "a": "Absolutely. PinFlow fetches the highest resolution available directly from the source Pinterest pin."
+      },
+      {
+        "q": "Does PinFlow work on mobile devices?",
+        "q_alt": "Does PinFlow work on mobile devices?",
+        "a": "Yes, PinFlow is mobile-friendly and works smoothly on smartphones, tablets, and desktop browsers."
+      }
+    ],
+    "createdAt": "2026-12-08T16:48:49.353Z"
   }
 ]
