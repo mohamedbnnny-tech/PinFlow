@@ -1058,5 +1058,49 @@
       }
     ],
     "createdAt": "2026-12-08T22:41:03.713Z"
+  },
+  {
+    "slug": "free-pinterest-video-and-story-pin-downloader",
+    "title": "Free Pinterest Video & Story Pin Downloader | PinFlow",
+    "h1": "Download Pinterest Videos and Story Pins Free Online",
+    "description": "Save Pinterest videos, Story Pins, and GIFs in high definition instantly with PinFlow. Free, fast, and no registration required.",
+    "steps": [
+      "Copy the URL of the Pinterest video or Story Pin.",
+      "Paste the link into the search box on PinFlow.",
+      "Click download to save the media file to your device."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow completely free to use?",
+        "a": "Yes, PinFlow is a 100% free online tool with no hidden fees or subscription requirements."
+      },
+      {
+        "q": "Can I download Pinterest Story Pins with audio?",
+        "a": "Yes, PinFlow allows you to save Story Pins and video content with original audio intact."
+      }
+    ],
+    "createdAt": "2026-12-08T23:43:56.331Z"
+  },
+  {
+    "slug": "save-pinterest-gifs-and-hd-images-online",
+    "title": "Save Pinterest GIFs & HD Images Online | PinFlow",
+    "h1": "Download Pinterest Animated GIFs and HD Photos",
+    "description": "Extract and download high-resolution Pinterest images and animated GIFs quickly using PinFlow. The ultimate free media downloader.",
+    "steps": [
+      "Find the Pinterest image or GIF you want to save.",
+      "Copy the pin link from your browser or app.",
+      "Paste it into PinFlow to download the high-res file."
+    ],
+    "faq": [
+      {
+        "q": "What image formats are supported on PinFlow?",
+        "a": "PinFlow supports standard image formats like JPEG and PNG, as well as animated GIFs."
+      },
+      {
+        "q": "Do I need to install an app to use PinFlow?",
+        "a": "No installation is needed. PinFlow works directly in your web browser on any device."
+      }
+    ],
+    "createdAt": "2026-12-08T23:43:56.331Z"
   }
 ]
