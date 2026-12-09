@@ -1696,5 +1696,27 @@
       }
     ],
     "createdAt": "2026-12-09T21:57:43.849Z"
+  },
+  {
+    "slug": "save-pinterest-hd-photos-and-stories",
+    "title": "Save Pinterest HD Photos & Stories | PinFlow",
+    "h1": "Download Pinterest HD Images and Story Pins",
+    "description": "Quickly extract and save high-definition Pinterest photos and multi-page Story Pins to your gallery using PinFlow. Fast, secure, and completely free.",
+    "steps": [
+      "Find the Pinterest image or Story Pin you want.",
+      "Copy the link from your browser or the Pinterest app.",
+      "Paste it into PinFlow to download the HD file."
+    ],
+    "faq": [
+      {
+        "q": "Are the downloaded images in high definition?",
+        "a": "Yes, PinFlow retrieves the highest available resolution for all Pinterest photos."
+      },
+      {
+        "q": "Do I need to install an app?",
+        "a": "No, PinFlow works entirely in your web browser across all devices."
+      }
+    ],
+    "createdAt": "2026-12-09T23:04:39.757Z"
   }
 ]
