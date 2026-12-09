@@ -1278,5 +1278,49 @@
       }
     ],
     "createdAt": "2026-12-09T05:11:22.951Z"
+  },
+  {
+    "slug": "free-pinterest-video-downloader-online-pinflow",
+    "title": "Free Pinterest Video Downloader Online | PinFlow",
+    "h1": "Download Pinterest Videos Instantly with PinFlow",
+    "description": "Save your favorite Pinterest videos, GIFs, and HD images for free using PinFlow. Fast, secure, and no registration required.",
+    "steps": [
+      "Copy the URL of the Pinterest video or image.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click download to save the media directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow completely free to use?",
+        "a": "Yes, PinFlow is a 100% free online tool with no hidden fees or subscription requirements."
+      },
+      {
+        "q": "What types of files can I download?",
+        "a": "You can download MP4 videos, animated GIFs, Story Pins, and high-resolution images."
+      }
+    ],
+    "createdAt": "2026-12-09T07:02:09.941Z"
+  },
+  {
+    "slug": "save-pinterest-media-hd-quality-pinflow",
+    "title": "Save Pinterest Media in HD Quality | PinFlow",
+    "h1": "Grab High-Definition Pinterest Media with PinFlow",
+    "description": "Easily extract HD images, video clips, and Story Pins from Pinterest. Fast downloads directly in your browser with PinFlow.",
+    "steps": [
+      "Find the Pinterest post you want to save and copy its link.",
+      "Open PinFlow and paste the link into the input field.",
+      "Hit the download button to grab your media in top quality."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install any software?",
+        "a": "No, PinFlow works entirely online in your web browser across mobile and desktop devices."
+      },
+      {
+        "q": "Are there download limits?",
+        "a": "No limits! You can download as many Pinterest videos and images as you need for free."
+      }
+    ],
+    "createdAt": "2026-12-09T07:02:09.942Z"
   }
 ]
