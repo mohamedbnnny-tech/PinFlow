@@ -1344,5 +1344,49 @@
       }
     ],
     "createdAt": "2026-12-09T09:25:43.240Z"
+  },
+  {
+    "slug": "download-pinterest-videos-safari-ios",
+    "title": "Download Pinterest Videos on iOS Safari | PinFlow",
+    "h1": "Save Pinterest Videos Directly on iOS Safari",
+    "description": "Quickly download Pinterest videos and GIFs straight to your iPhone or iPad using Safari and PinFlow. 100% free with no extra apps required.",
+    "steps": [
+      "Open the Pinterest app and copy the video pin link.",
+      "Launch Safari and paste the link into PinFlow.",
+      "Tap the download button to save the video to your device."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install an app on my iPhone to use PinFlow?",
+        "a": "No, PinFlow works entirely within your mobile browser like Safari, so no app installation is necessary."
+      },
+      {
+        "q": "Where do downloaded Pinterest videos go on iOS?",
+        "a": "Videos are typically saved to your Safari Downloads folder, from where you can move them to your Photos app."
+      }
+    ],
+    "createdAt": "2026-12-09T11:27:07.614Z"
+  },
+  {
+    "slug": "pinterest-diy-video-and-image-grabber",
+    "title": "Save Pinterest DIY & Craft Videos | PinFlow",
+    "h1": "Download Pinterest DIY Tutorials & Reference Images",
+    "description": "Never lose a creative project again. Use PinFlow to save DIY tutorial videos, craft ideas, and HD images from Pinterest for offline viewing.",
+    "steps": [
+      "Find your favorite DIY or craft pin on Pinterest.",
+      "Copy the pin URL and paste it into the PinFlow tool.",
+      "Select your preferred media format and click download."
+    ],
+    "faq": [
+      {
+        "q": "Can I download multi-image DIY carousel posts?",
+        "a": "Yes, PinFlow lets you extract and save individual high-definition photos from multi-image idea pins easily."
+      },
+      {
+        "q": "Is PinFlow completely free for saving craft videos?",
+        "a": "Yes, PinFlow is a 100% free online tool with no hidden subscription fees or download limits."
+      }
+    ],
+    "createdAt": "2026-12-09T11:27:07.614Z"
   }
 ]
