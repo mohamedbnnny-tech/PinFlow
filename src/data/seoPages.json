@@ -1476,5 +1476,49 @@
       }
     ],
     "createdAt": "2026-12-09T15:12:19.445Z"
+  },
+  {
+    "slug": "save-pinterest-workout-and-fitness-videos",
+    "title": "Save Pinterest Workout Videos Online | PinFlow",
+    "h1": "Download Pinterest Workout & Fitness Videos Free",
+    "description": "Save fitness routines, exercise clips, and workout videos from Pinterest in high definition using PinFlow. Fast, free, and no registration required.",
+    "steps": [
+      "Copy the link of your favorite Pinterest workout video.",
+      "Paste the URL into PinFlow's search bar.",
+      "Select your preferred MP4 quality and click Download."
+    ],
+    "faq": [
+      {
+        "q": "Can I download Pinterest fitness videos on my mobile device?",
+        "a": "Yes, PinFlow runs smoothly in any mobile browser on iOS and Android with no app install needed."
+      },
+      {
+        "q": "Are the downloaded fitness clips in HD resolution?",
+        "a": "Yes, PinFlow preserves the highest original video resolution available on Pinterest, up to 1080p."
+      }
+    ],
+    "createdAt": "2026-12-09T17:05:26.042Z"
+  },
+  {
+    "slug": "download-pinterest-home-decor-videos",
+    "title": "Download Pinterest Home Decor Videos | PinFlow",
+    "h1": "Save Pinterest Interior Design & Decor Videos",
+    "description": "Download aesthetic home decor, interior styling, and DIY room videos from Pinterest with PinFlow. Save full HD MP4 clips instantly to your device.",
+    "steps": [
+      "Find the Pinterest home decor video and copy its URL.",
+      "Paste the link into the PinFlow input field.",
+      "Click the download button to save the MP4 video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow add watermarks to home decor videos?",
+        "a": "No, PinFlow downloads your Pinterest videos completely watermark-free in original quality."
+      },
+      {
+        "q": "Is there any limit to how many decor videos I can save?",
+        "a": "No, PinFlow is 100% free with unlimited downloads for all your design and styling clips."
+      }
+    ],
+    "createdAt": "2026-12-09T17:05:26.042Z"
   }
 ]
