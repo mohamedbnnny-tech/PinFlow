@@ -1652,5 +1652,49 @@
       }
     ],
     "createdAt": "2026-12-09T20:53:42.308Z"
+  },
+  {
+    "slug": "download-pinterest-recipe-videos-offline",
+    "title": "Download Pinterest Recipe Videos Free | PinFlow",
+    "h1": "Save Cooking & Recipe Videos From Pinterest Easily",
+    "description": "Never lose a great recipe again. Use PinFlow to download and save Pinterest cooking tutorials, food videos, and HD photos instantly for offline access.",
+    "steps": [
+      "Copy the link of your favorite Pinterest recipe video or photo.",
+      "Paste the copied URL into the PinFlow search input box.",
+      "Click the download button to save your recipe media instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save long cooking tutorials from Pinterest?",
+        "a": "Yes, PinFlow supports downloading high-definition video clips of any length quickly and for free."
+      },
+      {
+        "q": "Do I need an account to save recipe videos?",
+        "a": "No registration or software installation is required to use PinFlow."
+      }
+    ],
+    "createdAt": "2026-12-09T21:57:43.849Z"
+  },
+  {
+    "slug": "download-pinterest-wedding-and-event-ideas",
+    "title": "Save Pinterest Wedding Inspiration Media | PinFlow",
+    "h1": "Download Pinterest Wedding & Event Planning Pins",
+    "description": "Planning a wedding or event? Use PinFlow to save Pinterest aesthetic photos, decor videos, and styling ideas directly to your device in HD.",
+    "steps": [
+      "Find the wedding or event planning pin you wish to keep.",
+      "Copy the direct URL link of the Pinterest media item.",
+      "Paste it into PinFlow to download the high-resolution file."
+    ],
+    "faq": [
+      {
+        "q": "Can I download multiple wedding photos at once?",
+        "a": "You can process individual image and video links rapidly using our free online tool."
+      },
+      {
+        "q": "Are the downloaded Pinterest photos in full HD?",
+        "a": "PinFlow always attempts to retrieve the highest original resolution available for every image and video."
+      }
+    ],
+    "createdAt": "2026-12-09T21:57:43.849Z"
   }
 ]
