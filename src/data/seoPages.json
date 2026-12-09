@@ -1146,5 +1146,49 @@
       }
     ],
     "createdAt": "2026-12-09T00:43:21.373Z"
+  },
+  {
+    "slug": "download-pinterest-videos-and-gifs-on-mobile",
+    "title": "Download Pinterest Videos & GIFs on Mobile | PinFlow",
+    "h1": "Save Pinterest Videos and GIFs to Your Phone Instantly",
+    "description": "Download Pinterest videos, Story Pins, and animated GIFs directly to your mobile device for free using PinFlow. Fast, secure, and no sign-up needed.",
+    "steps": [
+      "Copy the link of the Pinterest video or GIF you want to save.",
+      "Paste the copied URL into the search box on PinFlow.",
+      "Tap the download button to save the media file to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I use PinFlow on my smartphone?",
+        "a": "Yes, PinFlow is fully optimized for mobile browsers on both Android and iOS devices."
+      },
+      {
+        "q": "Is it completely free to download animated GIFs?",
+        "a": "Yes, PinFlow is 100% free with no hidden charges or subscription requirements."
+      }
+    ],
+    "createdAt": "2026-12-09T02:07:00.834Z"
+  },
+  {
+    "slug": "free-pinterest-hd-image-and-video-saver",
+    "title": "Free Pinterest HD Image & Video Saver | PinFlow",
+    "h1": "Extract High-Definition Images and Videos from Pinterest",
+    "description": "Easily download high-resolution Pinterest photos, video clips, and Story Pins in their original quality using PinFlow's free web tool.",
+    "steps": [
+      "Open Pinterest and copy the link to the HD image or video.",
+      "Navigate to PinFlow and paste the link into the designated field.",
+      "Click download to instantly save the file in maximum resolution."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow preserve the original image quality?",
+        "a": "Yes, PinFlow extracts the highest resolution available for all Pinterest photos and videos."
+      },
+      {
+        "q": "Do I need to install any software or apps?",
+        "a": "No installation is required. PinFlow runs entirely in your web browser for quick and easy access."
+      }
+    ],
+    "createdAt": "2026-12-09T02:07:00.834Z"
   }
 ]
