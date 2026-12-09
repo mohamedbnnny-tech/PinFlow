@@ -1102,5 +1102,49 @@
       }
     ],
     "createdAt": "2026-12-08T23:43:56.331Z"
+  },
+  {
+    "slug": "download-pinterest-videos-and-gifs-free-pinflow",
+    "title": "PinFlow | Free Pinterest Video & GIF Downloader",
+    "h1": "Download Pinterest Videos and GIFs for Free",
+    "description": "Easily save your favorite Pinterest videos, animated GIFs, and high-definition images directly to your device using PinFlow. Fast and 100% free.",
+    "steps": [
+      "Copy the link of the Pinterest video or GIF.",
+      "Paste the URL into the search box on PinFlow.",
+      "Click the download button to save your media instantly."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow completely free to use?",
+        "a": "Yes, PinFlow is a 100% free online tool with no hidden fees or subscription requirements."
+      },
+      {
+        "q": "Can I download animated GIFs with PinFlow?",
+        "a": "Absolutely! PinFlow supports downloading high-quality animated GIFs alongside standard videos and images."
+      }
+    ],
+    "createdAt": "2026-12-09T00:43:21.373Z"
+  },
+  {
+    "slug": "save-pinterest-story-pins-and-hd-photos-pinflow",
+    "title": "PinFlow | Save Pinterest Story Pins & HD Photos",
+    "h1": "Save Pinterest Story Pins and HD Photos Online",
+    "description": "Capture inspiration effortlessly. Use PinFlow to download Pinterest Story Pins and stunning HD photographs in seconds without installing software.",
+    "steps": [
+      "Find the Pinterest Story Pin or HD photo you want to keep.",
+      "Copy its direct link from your browser or app.",
+      "Paste into PinFlow and download your file instantly."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install any apps to use PinFlow?",
+        "a": "No installation is required. PinFlow works directly in your web browser across all devices."
+      },
+      {
+        "q": "Are the downloaded photos in high definition?",
+        "a": "Yes, PinFlow extracts the highest possible resolution available for every Pinterest photo and Story Pin."
+      }
+    ],
+    "createdAt": "2026-12-09T00:43:21.373Z"
   }
 ]
