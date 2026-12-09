@@ -1388,5 +1388,49 @@
       }
     ],
     "createdAt": "2026-12-09T11:27:07.614Z"
+  },
+  {
+    "slug": "free-pinterest-video-and-story-saver-online",
+    "title": "Free Pinterest Video & Story Saver | PinFlow",
+    "h1": "Download Pinterest Videos and Story Pins Free with PinFlow",
+    "description": "Quickly save Pinterest videos, Story Pins, and HD images for offline viewing. 100% free online downloader with no registration required.",
+    "steps": [
+      "Copy the link to your favorite Pinterest video or Story Pin.",
+      "Paste the URL into the PinFlow input box above.",
+      "Click download and save the file directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow completely free to use?",
+        "a": "Yes, PinFlow is a 100% free online tool with no hidden fees or subscription requirements."
+      },
+      {
+        "q": "Can I save Story Pins and GIFs?",
+        "a": "Absolutely! PinFlow supports downloading standard videos, Story Pins, animated GIFs, and HD images."
+      }
+    ],
+    "createdAt": "2026-12-09T13:10:32.746Z"
+  },
+  {
+    "slug": "online-pinterest-media-downloader-pinflow",
+    "title": "Online Pinterest Media Downloader | PinFlow",
+    "h1": "Save Pinterest Videos, GIFs, and HD Photos Instantly",
+    "description": "Use PinFlow to grab Pinterest content in highest quality. Fast, secure, and compatible with all mobile and desktop browsers.",
+    "steps": [
+      "Find the Pinterest image, video, or GIF you wish to keep.",
+      "Copy the post link from the Pinterest app or browser.",
+      "Paste into PinFlow to instantly process and download your media."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install any software?",
+        "a": "No installation is needed. PinFlow works entirely online through your web browser."
+      },
+      {
+        "q": "What devices are supported?",
+        "a": "PinFlow works seamlessly on Windows, Mac, iOS, Android, and all modern mobile devices."
+      }
+    ],
+    "createdAt": "2026-12-09T13:10:32.746Z"
   }
 ]
