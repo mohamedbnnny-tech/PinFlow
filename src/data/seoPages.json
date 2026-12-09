@@ -1520,5 +1520,49 @@
       }
     ],
     "createdAt": "2026-12-09T17:05:26.042Z"
+  },
+  {
+    "slug": "download-pinterest-travel-videos-hd",
+    "title": "Download Pinterest Travel Videos in HD - PinFlow",
+    "h1": "Save Pinterest Travel & Nature Videos in HD",
+    "description": "Download Pinterest travel clips, vacation guides, and scenic videos in high resolution with PinFlow. 100% free with no login needed.",
+    "steps": [
+      "Copy the URL of the Pinterest travel pin you want to keep.",
+      "Paste the link into the PinFlow search box.",
+      "Click Download to save the MP4 video directly to your storage."
+    ],
+    "faq": [
+      {
+        "q": "Can I download 1080p Pinterest travel videos?",
+        "a": "Yes, PinFlow fetches the highest resolution available directly from the Pinterest source, including full HD 1080p."
+      },
+      {
+        "q": "Do I need to install any app to download travel clips?",
+        "a": "No, PinFlow is a browser-based web tool that functions seamlessly on iOS, Android, macOS, and Windows without software installations."
+      }
+    ],
+    "createdAt": "2026-12-09T18:22:25.563Z"
+  },
+  {
+    "slug": "download-pinterest-fashion-and-outfit-videos",
+    "title": "Pinterest Fashion Video Downloader - PinFlow",
+    "h1": "Download Pinterest Fashion & Outfit Videos Free",
+    "description": "Save Pinterest style guides, lookbook reels, and aesthetic fashion videos in MP4 format with PinFlow. Fast, free, and watermark-free downloads.",
+    "steps": [
+      "Find your favorite fashion or outfit pin and copy its web link.",
+      "Paste the URL into the input field on PinFlow.",
+      "Select your preferred resolution and download your video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow add watermarks to downloaded fashion videos?",
+        "a": "No, PinFlow downloads the original Pinterest media file without any added watermarks or logos."
+      },
+      {
+        "q": "Can I save fashion Story Pins or Carousel videos?",
+        "a": "Yes, PinFlow supports standard video pins, Story Pins, and dynamic multi-slide video posts."
+      }
+    ],
+    "createdAt": "2026-12-09T18:22:25.563Z"
   }
 ]
