@@ -1806,5 +1806,49 @@
       }
     ],
     "createdAt": "2026-12-10T02:37:01.574Z"
+  },
+  {
+    "slug": "download-pinterest-craft-and-hobby-videos",
+    "title": "Download Pinterest Craft Videos Free | PinFlow",
+    "h1": "Save Pinterest Craft and DIY Project Videos Instantly",
+    "description": "Use PinFlow to easily download step-by-step craft tutorials, hobby guides, and DIY project videos from Pinterest in high definition for offline viewing.",
+    "steps": [
+      "Copy the URL of the Pinterest craft or DIY pin.",
+      "Paste the link into the PinFlow input box above.",
+      "Click download to save the MP4 video directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download long DIY craft tutorials from Pinterest?",
+        "a": "Yes, PinFlow supports downloading video pins of various lengths in standard MP4 format."
+      },
+      {
+        "q": "Is this Pinterest craft video saver completely free?",
+        "a": "Absolutely! PinFlow is 100% free to use with no hidden fees or subscription requirements."
+      }
+    ],
+    "createdAt": "2026-12-10T04:28:26.466Z"
+  },
+  {
+    "slug": "save-pinterest-gardening-and-plant-tips",
+    "title": "Save Pinterest Gardening Videos & Photos | PinFlow",
+    "h1": "Download Pinterest Gardening and Plant Care Media",
+    "description": "Quickly save your favorite Pinterest gardening tips, plant care guides, and landscaping videos with PinFlow's fast online downloader.",
+    "steps": [
+      "Find the gardening video, Story Pin, or image on Pinterest.",
+      "Copy the share link from the specific pin.",
+      "Paste it into PinFlow to instantly download the media file."
+    ],
+    "faq": [
+      {
+        "q": "Can I save plant care image galleries as well as videos?",
+        "a": "Yes, PinFlow lets you download both HD images and video content from Pinterest."
+      },
+      {
+        "q": "Do I need to install an app to save gardening pins?",
+        "a": "No installation is required. PinFlow works entirely online through your web browser."
+      }
+    ],
+    "createdAt": "2026-12-10T04:28:26.466Z"
   }
 ]
