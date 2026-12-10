@@ -2,21 +2,25 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowUpRight, Crown, Sparkles } from 'lucide-react';
 import { useSpecularPointer } from '@/components/LiquidGlass';
 import { buildCpaLockerUrl, monetizationConfig } from '@/lib/monetization';
+import { useConsent } from '@/lib/consent';
 
 const BANNER_WIDTH = 728;
 const BANNER_HEIGHT = 90;
 
 /**
  * Dedicated Liquid Glass "SPONSORED" display banner below the downloader box.
- * Always requests 728x90 in atOptions (never 320x50) and scales proportionally
- * inside an overflow-hidden wrapper for edge-to-edge mobile rendering.
+ * Always requests 728x90 in atOptions (never 320x50), scales proportionally
+ * inside an overflow-hidden wrapper for edge-to-edge mobile rendering, and
+ * loads third-party ad scripts only when advertising consent is granted.
  */
 export function AdsterraDisplayBanner() {
+  const { consent, openPreferences } = useConsent();
   const { ref: cardRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLElement>();
   const measureRef = useRef<HTMLDivElement>(null);
   const [containerWidth, setContainerWidth] = useState<number>(BANNER_WIDTH);
 
   const bannerKey = monetizationConfig.ADSTERRA_BANNER_KEY.trim();
+  const canLoadAds = consent.advertising && Boolean(bannerKey);
 
   useEffect(() => {
     const el = measureRef.current;
@@ -48,7 +52,7 @@ export function AdsterraDisplayBanner() {
   const scaledWidth = Math.min(BANNER_WIDTH, Math.max(1, Math.round(BANNER_WIDTH * scale)));
 
   const bannerSrcDoc = useMemo(() => {
-    if (!bannerKey) return '';
+    if (!canLoadAds) return '';
     const safeKey = bannerKey.replace(/[^a-zA-Z0-9_-]/g, '');
     return `<!doctype html>
 <html lang="en">
@@ -69,7 +73,7 @@ export function AdsterraDisplayBanner() {
     <script type="text/javascript" src="https://www.highperformanceformat.com/${safeKey}/invoke.js"></script>
   </body>
 </html>`;
-  }, [bannerKey]);
+  }, [bannerKey, canLoadAds]);
 
   return (
     <aside
@@ -99,7 +103,7 @@ export function AdsterraDisplayBanner() {
               transformOrigin: 'top left',
             }}
           >
-            {bannerKey ? (
+            {canLoadAds ? (
               <iframe
                 title="Sponsored Banner"
                 srcDoc={bannerSrcDoc}
@@ -110,8 +114,15 @@ export function AdsterraDisplayBanner() {
                 className="block h-[90px] w-[728px] border-0"
               />
             ) : (
-              <div className="flex h-[90px] w-[728px] items-center justify-center text-xs font-medium tracking-wide text-ink-muted">
-                728 &times; 90 Sponsored Slot
+              <div className="flex h-[90px] w-[728px] items-center justify-center gap-3 px-4 text-xs font-medium text-ink-muted">
+                <span>Sponsored 728 &times; 90 banner paused until advertising consent is enabled.</span>
+                <button
+                  type="button"
+                  onClick={openPreferences}
+                  className="font-semibold text-brand dark:text-brand-soft underline underline-offset-2"
+                >
+                  Manage Preferences
+                </button>
               </div>
             )}
           </div>
@@ -123,10 +134,14 @@ export function AdsterraDisplayBanner() {
 
 /**
  * Gold VIP 4K · Original Quality Unlock CTA wired to CPA_LOCKER_BASE_URL,
- * forwarding any ?ref= query parameter as &aff_sub4=.
+ * forwarding any ?ref= query parameter (or consented attribution) as &aff_sub4=.
  */
 export function GoldVipUnlockButton({ className = '' }: { className?: string }) {
-  const lockerUrl = useMemo(() => buildCpaLockerUrl(), []);
+  const { consent } = useConsent();
+  const lockerUrl = useMemo(
+    () => buildCpaLockerUrl(monetizationConfig.CPA_LOCKER_BASE_URL, consent.attribution),
+    [consent.attribution]
+  );
 
   const content = (
     <>
@@ -162,19 +177,20 @@ export function GoldVipUnlockButton({ className = '' }: { className?: string }) 
 
 /**
  * Adsterra Native Banner container (#container-${ADSTERRA_NATIVE_KEY})
- * rendered cleanly below the instructions section.
+ * rendered cleanly below the instructions section and gated by advertising consent.
  */
 export function AdsterraNativeBanner() {
+  const { consent, openPreferences } = useConsent();
   const { ref: cardRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLDivElement>();
   const hostRef = useRef<HTMLDivElement>(null);
 
   const nativeKey = monetizationConfig.ADSTERRA_NATIVE_KEY.trim();
-  const explicitScriptUrl = monetizationConfig.ADSTERRA_NATIVE_SCRIPT_URL?.trim() ?? '';
+  const canLoadAds = consent.advertising && Boolean(nativeKey);
   const containerId = nativeKey ? `container-${nativeKey}` : 'container-adsterra-native';
 
   useEffect(() => {
     const host = hostRef.current;
-    if (!host || !nativeKey) return;
+    if (!host || !canLoadAds) return;
 
     const existingScript = document.querySelector<HTMLScriptElement>(
       `script[data-pinflow-native="${nativeKey}"]`
@@ -185,16 +201,14 @@ export function AdsterraNativeBanner() {
     script.async = true;
     script.setAttribute('data-cfasync', 'false');
     script.setAttribute('data-pinflow-native', nativeKey);
-    script.src =
-      explicitScriptUrl ||
-      `https://www.profitabledisplaynetwork.com/${encodeURIComponent(nativeKey)}/invoke.js`;
+    script.src = `https://www.profitabledisplaynetwork.com/${encodeURIComponent(nativeKey)}/invoke.js`;
 
     host.appendChild(script);
 
     return () => {
       script.remove();
     };
-  }, [nativeKey, explicitScriptUrl]);
+  }, [nativeKey, canLoadAds]);
 
   return (
     <aside
@@ -210,8 +224,20 @@ export function AdsterraNativeBanner() {
         <span className="mb-3 block text-center text-[10px] font-bold tracking-[0.22em] text-ink-muted uppercase">
           SPONSORED
         </span>
-        <div ref={hostRef} className="min-h-[84px] w-full">
+        <div ref={hostRef} className="min-h-[68px] w-full">
           <div id={containerId} className="w-full" />
+          {!canLoadAds && (
+            <p className="py-4 text-center text-xs text-ink-muted">
+              Native sponsored recommendations are paused under your cookie settings.{' '}
+              <button
+                type="button"
+                onClick={openPreferences}
+                className="font-semibold text-brand dark:text-brand-soft underline underline-offset-2"
+              >
+                Cookie Preferences
+              </button>
+            </p>
+          )}
         </div>
       </div>
     </aside>
@@ -240,38 +266,26 @@ export function SystemeAffiliateCard() {
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/25 dark:border-brand-soft/30 bg-brand/10 dark:bg-brand/20 px-3 py-1 text-[11px] font-bold tracking-wide text-brand dark:text-brand-soft uppercase">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              Creator Partner · Free Plan
+              Partner Platform · Free Starter Plan
             </span>
             <h2 className="mt-3 text-xl font-extrabold tracking-tighter text-ink sm:text-2xl">
               Launch Your Own Automated Website &amp; Funnel for Free
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-              Turn Pinterest inspiration into automated landing pages, email sequences, and digital product checkouts with zero coding required.
+              Build standard landing pages, email workflows, and digital checkout pages on Systeme.io with a free starter tier.
             </p>
           </div>
 
           <div className="shrink-0">
-            {referralUrl ? (
-              <a
-                href={referralUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-pin-primary w-full px-6 text-sm whitespace-nowrap md:w-auto"
-              >
-                <span>Get Started Free</span>
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-              </a>
-            ) : (
-              <button
-                type="button"
-                disabled
-                aria-label="Launch Your Own Automated Website and Funnel for Free"
-                className="btn-pin-primary w-full px-6 text-sm whitespace-nowrap opacity-85 cursor-not-allowed md:w-auto"
-              >
-                <span>Get Started Free</span>
-                <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
-              </button>
-            )}
+            <a
+              href={referralUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-pin-primary w-full px-6 text-sm whitespace-nowrap md:w-auto"
+            >
+              <span>Visit Systeme.io</span>
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </a>
           </div>
         </div>
       </div>

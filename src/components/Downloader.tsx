@@ -122,12 +122,17 @@ export default function Downloader() {
         onPointerLeave={onPointerLeave}
         className="liquid-glass liquid-specular liquid-glass-refract glass-hover-lift rounded-4xl p-5 sm:p-8"
       >
-        <label
-          htmlFor="pin-url"
-          className="mb-3 block text-xs font-semibold tracking-wide text-ink-muted"
-        >
-          Paste Pinterest video link
-        </label>
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <label
+            htmlFor="pin-url"
+            className="text-xs font-semibold tracking-wide text-ink-muted"
+          >
+            Paste Pinterest video link
+          </label>
+          <span className="status-success-badge rounded-full px-2.5 py-0.5 text-[11px] font-semibold">
+            100% Free Forever
+          </span>
+        </div>
 
         <div className="flex flex-col gap-3 sm:flex-row">
           <div className="relative flex-1 min-w-0">
@@ -141,7 +146,7 @@ export default function Downloader() {
               }}
               placeholder={PLACEHOLDERS[mode]}
               aria-label="Pinterest video URL"
-              className="w-full min-h-[48px] rounded-full border border-black/10 dark:border-white/15 bg-surface/85 dark:bg-surface-elevated/80 px-5 py-3 pr-24 text-sm sm:text-base text-ink placeholder:text-ink-muted/70 outline-none backdrop-blur-md transition-all duration-200 focus:border-brand focus:ring-4 focus:ring-brand-soft/30"
+              className="w-full min-h-[48px] rounded-full border border-black/10 dark:border-white/15 bg-surface/85 dark:bg-surface-elevated/80 px-5 py-3 pr-24 text-sm sm:text-base text-ink placeholder:text-ink-muted outline-none backdrop-blur-md transition-all duration-200 focus:border-brand focus:ring-4 focus:ring-brand-soft/30"
             />
             <button
               type="button"
@@ -243,7 +248,7 @@ export default function Downloader() {
 
         <div className="mt-4 flex flex-col items-center justify-between gap-2.5 border-t border-black/5 dark:border-white/10 pt-4 sm:flex-row">
           <p className="text-xs text-ink-muted">
-            Need lossless 4K bitrate &amp; priority queue?
+            Optional partner offer · External 4K unlock link
           </p>
           <GoldVipUnlockButton className="w-full sm:w-auto" />
         </div>

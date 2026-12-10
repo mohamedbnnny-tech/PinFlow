@@ -12,6 +12,8 @@ import { PinFlowWordmarkLockup } from '@/components/PinFlowLogo';
 import { ChromiumRefractionFilter } from '@/components/LiquidGlass';
 import { HeaderInstallButton, InstallAppBanner, InstallGuideDialog } from '@/components/InstallPrompts';
 import { AdsterraDisplayBanner, AdsterraNativeBanner, SystemeAffiliateCard } from '@/components/MonetizationSlots';
+import CookieConsentBanner from '@/components/CookieConsentBanner';
+import LegalModalRouter from '@/components/LegalPages';
 
 export default function App() {
   return (
@@ -42,7 +44,7 @@ export default function App() {
           </div>
 
           <p className="text-xs font-semibold tracking-widest text-brand dark:text-brand-soft uppercase">
-            Pinterest Video Downloader · To Save All
+            Pinterest Video Downloader · 100% Free Forever
           </p>
 
           <h1 className="mx-auto mt-3 max-w-3xl text-balance text-3xl font-extrabold leading-[1.08] tracking-tightest text-ink sm:text-6xl">
@@ -51,7 +53,7 @@ export default function App() {
           </h1>
 
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
-            Paste any Pinterest video or Idea Pin link below to save clean, watermark-free MP4 files directly to your device.
+            Paste any public Pinterest video or Idea Pin link below to save clean, watermark-free MP4 files directly to your device.
           </p>
         </section>
 
@@ -77,6 +79,8 @@ export default function App() {
       <Footer />
       <MobileTabBar />
       <InstallGuideDialog />
+      <CookieConsentBanner />
+      <LegalModalRouter />
     </div>
   );
 }
