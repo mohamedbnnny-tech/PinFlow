@@ -2070,5 +2070,49 @@
       }
     ],
     "createdAt": "2026-12-10T14:18:55.385Z"
+  },
+  {
+    "slug": "download-pinterest-videos-android-phone",
+    "title": "Download Pinterest Videos on Android | PinFlow",
+    "h1": "Save Pinterest Videos Directly to Your Android Device",
+    "description": "Quickly download Pinterest MP4 videos and GIFs on your Android smartphone or tablet for free using PinFlow. No app installation required.",
+    "steps": [
+      "Copy the URL of the Pinterest video or GIF you want to save.",
+      "Paste the copied link into the PinFlow downloader input box.",
+      "Tap the download button to save the media straight to your phone."
+    ],
+    "faq": [
+      {
+        "q": "Do I need an app to download Pinterest videos on Android?",
+        "a": "No, PinFlow is a web-based tool that works directly in mobile browsers like Chrome or Firefox without downloading any extra apps."
+      },
+      {
+        "q": "Where do downloaded videos go on my Android device?",
+        "a": "Downloaded files are automatically saved to your default browser download folder, usually accessible via your Gallery or Files app."
+      }
+    ],
+    "createdAt": "2026-12-10T16:03:05.430Z"
+  },
+  {
+    "slug": "save-pinterest-diy-and-craft-clips",
+    "title": "Save Pinterest DIY & Craft Clips | PinFlow",
+    "h1": "Download Pinterest DIY Projects and Craft Videos",
+    "description": "Never lose a creative project again. Use PinFlow to download and save Pinterest DIY, craft, and hobby tutorial videos to watch offline anytime.",
+    "steps": [
+      "Find your favorite DIY or craft video pin and copy its link.",
+      "Paste the link into the secure PinFlow search bar.",
+      "Click download to store the tutorial video on your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I save long DIY tutorial videos from Pinterest?",
+        "a": "Yes, PinFlow supports downloading various video lengths, allowing you to keep complete step-by-step craft tutorials offline."
+      },
+      {
+        "q": "Is it free to use PinFlow for saving craft videos?",
+        "a": "Yes, PinFlow is 100% free with unlimited downloads for all your favorite Pinterest DIY and crafting inspiration."
+      }
+    ],
+    "createdAt": "2026-12-10T16:03:05.430Z"
   }
 ]
