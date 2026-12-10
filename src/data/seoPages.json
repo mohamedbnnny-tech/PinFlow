@@ -2026,5 +2026,49 @@
       }
     ],
     "createdAt": "2026-12-10T12:20:21.813Z"
+  },
+  {
+    "slug": "download-pinterest-videos-mobile-devices",
+    "title": "PinFlow: Download Pinterest Videos on Mobile Instantly",
+    "h1": "Save Pinterest Videos & Stories on Any Mobile Device",
+    "description": "Download Pinterest videos, Story Pins, and HD images directly to your iPhone or Android device for free with PinFlow. Fast, secure, and no app required.",
+    "steps": [
+      "Copy the link to your favorite Pinterest video or pin.",
+      "Paste the URL into the PinFlow input box on your mobile browser.",
+      "Tap the download button to save the media file to your phone."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow work on both iPhone and Android?",
+        "a": "Yes! PinFlow is a web-based tool that works seamlessly on all mobile browsers, including Safari and Chrome."
+      },
+      {
+        "q": "Do I need to install an app to use PinFlow?",
+        "a": "No installation is required. You can download Pinterest media directly through your web browser for free."
+      }
+    ],
+    "createdAt": "2026-12-10T14:18:55.385Z"
+  },
+  {
+    "slug": "free-pinterest-gif-and-story-downloader",
+    "title": "PinFlow: Free Pinterest GIF & Story Downloader Online",
+    "h1": "Download Pinterest GIFs and Stories in High Quality",
+    "description": "Easily save animated GIFs, looping videos, and Story Pins from Pinterest using PinFlow. Fast, free, and high-definition media downloads.",
+    "steps": [
+      "Copy the link of the Pinterest GIF or Story you want to save.",
+      "Paste the link into the PinFlow downloader tool.",
+      "Click download to save the file in its original quality."
+    ],
+    "faq": [
+      {
+        "q": "Can I download animated GIFs from Pinterest with PinFlow?",
+        "a": "Yes, PinFlow supports downloading animated GIFs and video loops directly from Pinterest."
+      },
+      {
+        "q": "Is it completely free to save Pinterest Stories?",
+        "a": "Yes, PinFlow is 100% free with no hidden charges or subscription limits."
+      }
+    ],
+    "createdAt": "2026-12-10T14:18:55.385Z"
   }
 ]
