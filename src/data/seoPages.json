@@ -1762,5 +1762,49 @@
       }
     ],
     "createdAt": "2026-12-10T00:29:08.222Z"
+  },
+  {
+    "slug": "pinterest-video-and-story-downloader-pinflow",
+    "title": "Pinterest Video & Story Downloader | PinFlow",
+    "h1": "Download Pinterest Videos and Stories Instantly with PinFlow",
+    "description": "Save your favorite Pinterest videos, Story Pins, and GIFs for offline viewing. Fast, free, and no registration required with PinFlow.",
+    "steps": [
+      "Copy the URL of the Pinterest video or Story Pin.",
+      "Paste the link into the search box on PinFlow.",
+      "Click download and save the file to your device."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow free to use?",
+        "a": "Yes, PinFlow is completely free with no hidden charges or subscriptions required."
+      },
+      {
+        "q": "Can I download Pinterest Stories?",
+        "a": "Yes, PinFlow supports downloading standard videos, Story Pins, and GIFs seamlessly."
+      }
+    ],
+    "createdAt": "2026-12-10T02:37:01.574Z"
+  },
+  {
+    "slug": "save-pinterest-hd-images-and-gifs-pinflow",
+    "title": "Save Pinterest HD Images & GIFs | PinFlow",
+    "h1": "Grab High-Definition Pinterest Photos and GIFs Online",
+    "description": "Download high-quality Pinterest images and animated GIFs in seconds. Enjoy a fast, safe, and entirely free media downloader with PinFlow.",
+    "steps": [
+      "Find the HD image or GIF on Pinterest and copy its link.",
+      "Paste the copied link directly into the PinFlow input field.",
+      "Hit the download button to save the full-resolution file."
+    ],
+    "faq": [
+      {
+        "q": "Are the images downloaded in original quality?",
+        "a": "PinFlow extracts the highest available resolution for all Pinterest photos and GIFs."
+      },
+      {
+        "q": "Do I need to install any software?",
+        "a": "No installation is needed. PinFlow works entirely online through your web browser."
+      }
+    ],
+    "createdAt": "2026-12-10T02:37:01.574Z"
   }
 ]
