@@ -1894,5 +1894,49 @@
       }
     ],
     "createdAt": "2026-12-10T06:32:47.137Z"
+  },
+  {
+    "slug": "download-pinterest-photography-moodboards-pinflow",
+    "title": "Download Pinterest Photography Moodboards | PinFlow",
+    "h1": "Save Pinterest Photography Moodboards Instantly",
+    "description": "Download high-resolution photography moodboards and reference images from Pinterest in seconds with PinFlow. 100% free online tool.",
+    "steps": [
+      "Copy the URL of the Pinterest photography pin or board.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click download to save your HD moodboard images instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download full Pinterest boards of photography?",
+        "a": "You can easily download individual high-definition images and visual pins one by one using their direct links."
+      },
+      {
+        "q": "Is this Pinterest photo downloader free to use?",
+        "a": "Yes, PinFlow is completely free with no hidden charges, subscriptions, or login requirements."
+      }
+    ],
+    "createdAt": "2026-12-10T08:58:56.639Z"
+  },
+  {
+    "slug": "save-pinterest-interior-design-clips-pinflow",
+    "title": "Save Pinterest Interior Design Clips | PinFlow",
+    "h1": "Download Interior Design Videos from Pinterest",
+    "description": "Easily save home styling clips and interior design video tours from Pinterest to your device with PinFlow's free online downloader.",
+    "steps": [
+      "Copy the link to your favorite Pinterest interior design video.",
+      "Paste the copied URL into the PinFlow input field.",
+      "Hit the download button to save the MP4 video to your device."
+    ],
+    "faq": [
+      {
+        "q": "What video formats are supported for download?",
+        "a": "PinFlow saves video content in standard MP4 format for maximum compatibility across all devices."
+      },
+      {
+        "q": "Do I need to install any software to use PinFlow?",
+        "a": "No installation is required. PinFlow works directly in your web browser on mobile, tablet, and desktop."
+      }
+    ],
+    "createdAt": "2026-12-10T08:58:56.639Z"
   }
 ]
