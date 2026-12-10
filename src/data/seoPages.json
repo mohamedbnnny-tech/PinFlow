@@ -2246,5 +2246,49 @@
       }
     ],
     "createdAt": "2026-12-10T20:44:53.762Z"
+  },
+  {
+    "slug": "download-pinterest-fashion-lookbook-videos",
+    "title": "Download Pinterest Fashion Videos & Outfits | PinFlow",
+    "h1": "Save Pinterest Fashion Lookbooks and Style Videos Instantly",
+    "description": "Use PinFlow to easily download Pinterest fashion lookbook videos, outfit reels, and style inspiration clips in high definition for free.",
+    "steps": [
+      "Copy the URL of the Pinterest fashion pin or lookbook video.",
+      "Paste the link into the PinFlow downloader input box.",
+      "Click download to save your favorite style clips to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download full Pinterest fashion lookbooks?",
+        "a": "Yes, you can save any public fashion video, Story Pin, or lookbook clip individually using its link."
+      },
+      {
+        "q": "Is this Pinterest fashion downloader free?",
+        "a": "PinFlow is 100% free with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-10T21:59:32.303Z"
+  },
+  {
+    "slug": "save-pinterest-digital-art-and-illustration-media",
+    "title": "Save Pinterest Art & Illustration Images | PinFlow",
+    "h1": "Download Pinterest Digital Art and Illustration Media in HD",
+    "description": "Quickly extract and save high-resolution digital art, character design, and illustration images from Pinterest boards with PinFlow.",
+    "steps": [
+      "Find the Pinterest illustration or art pin you want to keep.",
+      "Copy the direct link to the art post.",
+      "Paste it into PinFlow to download the high-definition image instantly."
+    ],
+    "faq": [
+      {
+        "q": "What image formats can I download from Pinterest?",
+        "a": "PinFlow supports saving Pinterest media in standard formats like JPG, PNG, and animated GIFs in top quality."
+      },
+      {
+        "q": "Do I need to install any software to save art?",
+        "a": "No, PinFlow works entirely online through your web browser without requiring extensions."
+      }
+    ],
+    "createdAt": "2026-12-10T21:59:32.303Z"
   }
 ]
