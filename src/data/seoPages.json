@@ -2158,5 +2158,49 @@
       }
     ],
     "createdAt": "2026-12-10T17:55:59.390Z"
+  },
+  {
+    "slug": "download-pinterest-workout-and-fitness-clips",
+    "title": "Download Pinterest Workout Clips Free | PinFlow",
+    "h1": "Save Pinterest Fitness and Workout Videos Instantly",
+    "description": "Download Pinterest fitness routines, workout tips, and exercise videos for offline training using PinFlow's free online downloader.",
+    "steps": [
+      "Copy the URL of the Pinterest workout video or routine.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click download to save your fitness clips in HD."
+    ],
+    "faq": [
+      {
+        "q": "Can I save workout videos to my phone?",
+        "a": "Yes, PinFlow works directly on mobile browsers so you can save fitness videos to your iPhone or Android device."
+      },
+      {
+        "q": "Is this Pinterest fitness downloader free?",
+        "a": "Completely free with no hidden fees, registration, or software installation required."
+      }
+    ],
+    "createdAt": "2026-12-10T19:05:02.552Z"
+  },
+  {
+    "slug": "download-pinterest-party-planning-media",
+    "title": "Download Pinterest Party Ideas & Media | PinFlow",
+    "h1": "Save Pinterest Party Planning Inspiration and Videos",
+    "description": "Easily download party decor videos, DIY celebration ideas, and event inspiration from Pinterest to your device with PinFlow.",
+    "steps": [
+      "Copy your favorite Pinterest party planning pin link.",
+      "Paste the URL into the PinFlow search field.",
+      "Hit the download button to save your event media instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download entire party idea boards?",
+        "a": "PinFlow downloads individual videos, stories, and high-resolution images quickly from your selected pins."
+      },
+      {
+        "q": "Do I need to create an account to use PinFlow?",
+        "a": "No registration or login is required. Just paste your link and download."
+      }
+    ],
+    "createdAt": "2026-12-10T19:05:02.553Z"
   }
 ]
