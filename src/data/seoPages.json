@@ -2290,5 +2290,49 @@
       }
     ],
     "createdAt": "2026-12-10T21:59:32.303Z"
+  },
+  {
+    "slug": "download-pinterest-videos-iphone-safari",
+    "title": "Download Pinterest Videos on iPhone Free | PinFlow",
+    "h1": "Save Pinterest Videos Directly to Your iPhone",
+    "description": "Easily download Pinterest videos, GIFs, and HD photos straight to your iPhone using Safari with PinFlow. Free, fast, and no app installation required.",
+    "steps": [
+      "Copy the link of the Pinterest video or media.",
+      "Open PinFlow in your iPhone Safari browser.",
+      "Paste the URL and tap download to save."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to download an app on my iPhone?",
+        "a": "No, PinFlow works entirely online through your mobile browser like Safari or Chrome."
+      },
+      {
+        "q": "Where do downloaded videos go on my iPhone?",
+        "a": "Videos are typically saved to your Files app or browser download manager, which you can easily move to your Photos."
+      }
+    ],
+    "createdAt": "2026-12-10T23:13:59.190Z"
+  },
+  {
+    "slug": "save-pinterest-quotes-and-typography-art",
+    "title": "Save Pinterest Quotes & Typography Art | PinFlow",
+    "h1": "Download Pinterest Quote Graphics and Typography in HD",
+    "description": "Collect and save inspiring Pinterest quote posts, typography art, and lettering images in high resolution instantly with PinFlow.",
+    "steps": [
+      "Copy the link to the Pinterest quote pin.",
+      "Visit PinFlow on any device.",
+      "Paste the link and hit download for HD image files."
+    ],
+    "faq": [
+      {
+        "q": "Can I download quote images in original quality?",
+        "a": "Yes, PinFlow fetches the highest available resolution for all saved images and graphics."
+      },
+      {
+        "q": "Is PinFlow completely free to use?",
+        "a": "Yes, there are no hidden fees, subscriptions, or limits on downloading images."
+      }
+    ],
+    "createdAt": "2026-12-10T23:13:59.190Z"
   }
 ]
