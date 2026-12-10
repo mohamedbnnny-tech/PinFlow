@@ -1718,5 +1718,49 @@
       }
     ],
     "createdAt": "2026-12-09T23:04:39.757Z"
+  },
+  {
+    "slug": "download-pinterest-cooking-and-baking-videos",
+    "title": "Download Pinterest Cooking & Baking Videos | PinFlow",
+    "h1": "Save Delicious Pinterest Recipe & Cooking Videos Instantly",
+    "description": "Easily download cooking tutorials, baking steps, and food reels from Pinterest to your device using PinFlow's free online media saver.",
+    "steps": [
+      "Copy the link of the cooking or recipe Pin.",
+      "Paste the URL into the PinFlow input bar.",
+      "Click download to save the video to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I save long-form cooking tutorials?",
+        "a": "Yes, PinFlow supports downloading Pinterest video pins of any length in high definition."
+      },
+      {
+        "q": "Is this recipe video downloader really free?",
+        "a": "Completely free with no hidden charges, subscriptions, or software installation required."
+      }
+    ],
+    "createdAt": "2026-12-10T00:29:08.221Z"
+  },
+  {
+    "slug": "download-pinterest-graphic-design-and-art-boards",
+    "title": "Download Pinterest Graphic Design & Art Boards | PinFlow",
+    "h1": "Save HD Art and Graphic Design Pins with PinFlow",
+    "description": "Quickly download high-resolution art, graphic design assets, and creative inspiration images from Pinterest using PinFlow.",
+    "steps": [
+      "Find your favorite design or artwork Pin and copy its link.",
+      "Navigate to PinFlow and paste the link into the search box.",
+      "Hit the download button to grab the HD image file."
+    ],
+    "faq": [
+      {
+        "q": "Will my downloaded design images retain original HD quality?",
+        "a": "Yes, PinFlow always extracts and saves images in their original, uncompressed HD resolution."
+      },
+      {
+        "q": "Do I need an account to download art pins?",
+        "a": "No registration or account is needed to use PinFlow's fast online downloader."
+      }
+    ],
+    "createdAt": "2026-12-10T00:29:08.222Z"
   }
 ]
