@@ -2466,5 +2466,49 @@
       }
     ],
     "createdAt": "2026-12-11T04:21:41.567Z"
+  },
+  {
+    "slug": "download-pinterest-cooking-and-baking-clips",
+    "title": "Download Pinterest Cooking Videos Free | PinFlow",
+    "h1": "Save Pinterest Cooking & Baking Videos Instantly",
+    "description": "Easily download cooking tutorials, baking recipes, and food clips from Pinterest to your device for offline kitchen inspiration with PinFlow.",
+    "steps": [
+      "Copy the link of your favorite Pinterest cooking video or recipe pin.",
+      "Paste the copied URL into the search input on PinFlow.",
+      "Click the download button to save your HD cooking clip instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download multi-step recipe story pins?",
+        "a": "Yes, PinFlow supports downloading both standard video pins and multi-frame Story Pins in high definition."
+      },
+      {
+        "q": "Is it free to save cooking clips?",
+        "a": "PinFlow is 100% free with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-11T06:00:37.785Z"
+  },
+  {
+    "slug": "download-pinterest-holiday-crafts-and-decor",
+    "title": "Download Pinterest Holiday Craft Ideas | PinFlow",
+    "h1": "Save Pinterest Holiday Crafts & Decor Videos",
+    "description": "Download step-by-step holiday craft tutorials, seasonal decor clips, and festive DIY ideas from Pinterest to your local storage using PinFlow.",
+    "steps": [
+      "Find the holiday craft or decor video pin you want to save.",
+      "Copy the pin URL from your Pinterest browser or app.",
+      "Paste the link into PinFlow and download your video instantly."
+    ],
+    "faq": [
+      {
+        "q": "What video formats are available for download?",
+        "a": "PinFlow typically saves videos in standard MP4 format for universal device compatibility."
+      },
+      {
+        "q": "Do I need to install any software?",
+        "a": "No installation is needed. PinFlow works directly in your web browser on any device."
+      }
+    ],
+    "createdAt": "2026-12-11T06:00:37.785Z"
   }
 ]
