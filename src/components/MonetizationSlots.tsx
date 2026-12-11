@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowUpRight, Crown, Sparkles } from 'lucide-react';
-import { useSpecularPointer } from '@/components/LiquidGlass';
+import { useSpecularPointer } from '@/hooks/useSpecularPointer';
 import { buildCpaLockerUrl, monetizationConfig } from '@/lib/monetization';
-import { useConsent } from '@/lib/consent';
+import { useConsent } from '@/hooks/useConsent';
+import { useI18n } from '@/hooks/useI18n';
 
 const BANNER_WIDTH = 728;
 const BANNER_HEIGHT = 90;
@@ -15,6 +16,7 @@ const BANNER_HEIGHT = 90;
  */
 export function AdsterraDisplayBanner() {
   const { consent, openPreferences } = useConsent();
+  const { t } = useI18n();
   const { ref: cardRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLElement>();
   const measureRef = useRef<HTMLDivElement>(null);
   const [containerWidth, setContainerWidth] = useState<number>(BANNER_WIDTH);
@@ -84,7 +86,7 @@ export function AdsterraDisplayBanner() {
       className="liquid-glass liquid-specular mx-auto mt-6 w-full max-w-[784px] rounded-3xl px-3 py-3 sm:px-6 sm:py-3.5 text-center"
     >
       <span className="mb-2 block text-[10px] font-bold tracking-[0.22em] text-ink-muted uppercase">
-        SPONSORED
+        {t.monetization.sponsored}
       </span>
 
       <div ref={measureRef} className="mx-auto w-full max-w-[728px]">
@@ -115,13 +117,13 @@ export function AdsterraDisplayBanner() {
               />
             ) : (
               <div className="flex h-[90px] w-[728px] items-center justify-center gap-3 px-4 text-xs font-medium text-ink-muted">
-                <span>Sponsored 728 &times; 90 banner paused until advertising consent is enabled.</span>
+                <span>{t.monetization.bannerPaused}</span>
                 <button
                   type="button"
                   onClick={openPreferences}
                   className="font-semibold text-brand dark:text-brand-soft underline underline-offset-2"
                 >
-                  Manage Preferences
+                  {t.monetization.managePrefs}
                 </button>
               </div>
             )}
@@ -138,6 +140,7 @@ export function AdsterraDisplayBanner() {
  */
 export function GoldVipUnlockButton({ className = '' }: { className?: string }) {
   const { consent } = useConsent();
+  const { t } = useI18n();
   const lockerUrl = useMemo(
     () => buildCpaLockerUrl(monetizationConfig.CPA_LOCKER_BASE_URL, consent.attribution),
     [consent.attribution]
@@ -146,7 +149,7 @@ export function GoldVipUnlockButton({ className = '' }: { className?: string }) 
   const content = (
     <>
       <Crown className="h-4 w-4 shrink-0" aria-hidden="true" />
-      <span>Gold VIP 4K · Original Quality Unlock</span>
+      <span>{t.downloader.vipButton}</span>
     </>
   );
 
@@ -155,7 +158,7 @@ export function GoldVipUnlockButton({ className = '' }: { className?: string }) 
       <button
         type="button"
         disabled
-        aria-label="Gold VIP 4K · Original Quality Unlock"
+        aria-label={t.downloader.vipButton}
         className={`btn-vip-gold px-5 text-xs sm:text-sm opacity-90 cursor-not-allowed ${className}`}
       >
         {content}
@@ -178,11 +181,14 @@ export function GoldVipUnlockButton({ className = '' }: { className?: string }) 
 /**
  * Adsterra Native Banner container (#container-${ADSTERRA_NATIVE_KEY})
  * rendered cleanly below the instructions section and gated by advertising consent.
+ * Clears previous DOM nodes on unmount/re-mount for React StrictMode safety.
  */
 export function AdsterraNativeBanner() {
   const { consent, openPreferences } = useConsent();
+  const { t } = useI18n();
   const { ref: cardRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLDivElement>();
   const hostRef = useRef<HTMLDivElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
 
   const nativeKey = monetizationConfig.ADSTERRA_NATIVE_KEY.trim();
   const canLoadAds = consent.advertising && Boolean(nativeKey);
@@ -190,12 +196,17 @@ export function AdsterraNativeBanner() {
 
   useEffect(() => {
     const host = hostRef.current;
-    if (!host || !canLoadAds) return;
+    const containerEl = containerRef.current;
+    if (!host || !containerEl) return;
 
-    const existingScript = document.querySelector<HTMLScriptElement>(
+    // StrictMode-safe cleanup of previous hydrated ad nodes before injecting script
+    containerEl.replaceChildren();
+    if (!canLoadAds) return;
+
+    const existingScripts = host.querySelectorAll<HTMLScriptElement>(
       `script[data-pinflow-native="${nativeKey}"]`
     );
-    if (existingScript) return;
+    existingScripts.forEach((s) => s.remove());
 
     const script = document.createElement('script');
     script.async = true;
@@ -207,6 +218,7 @@ export function AdsterraNativeBanner() {
 
     return () => {
       script.remove();
+      containerEl.replaceChildren();
     };
   }, [nativeKey, canLoadAds]);
 
@@ -222,19 +234,19 @@ export function AdsterraNativeBanner() {
         className="liquid-glass liquid-specular rounded-3xl p-4 sm:p-6"
       >
         <span className="mb-3 block text-center text-[10px] font-bold tracking-[0.22em] text-ink-muted uppercase">
-          SPONSORED
+          {t.monetization.sponsored}
         </span>
         <div ref={hostRef} className="min-h-[68px] w-full">
-          <div id={containerId} className="w-full" />
+          <div ref={containerRef} id={containerId} className="w-full" />
           {!canLoadAds && (
             <p className="py-4 text-center text-xs text-ink-muted">
-              Native sponsored recommendations are paused under your cookie settings.{' '}
+              {t.monetization.nativePaused}{' '}
               <button
                 type="button"
                 onClick={openPreferences}
                 className="font-semibold text-brand dark:text-brand-soft underline underline-offset-2"
               >
-                Cookie Preferences
+                {t.monetization.cookiePrefs}
               </button>
             </p>
           )}
@@ -248,6 +260,7 @@ export function AdsterraNativeBanner() {
  * Sleek bottom affiliate card linked to SYSTEME_REFERRAL_URL.
  */
 export function SystemeAffiliateCard() {
+  const { t } = useI18n();
   const { ref: cardRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLDivElement>();
   const referralUrl = monetizationConfig.SYSTEME_REFERRAL_URL.trim();
 
@@ -266,13 +279,13 @@ export function SystemeAffiliateCard() {
           <div className="max-w-2xl">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/25 dark:border-brand-soft/30 bg-brand/10 dark:bg-brand/20 px-3 py-1 text-[11px] font-bold tracking-wide text-brand dark:text-brand-soft uppercase">
               <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              Partner Platform · Free Starter Plan
+              {t.monetization.partnerBadge}
             </span>
             <h2 className="mt-3 text-xl font-extrabold tracking-tighter text-ink sm:text-2xl">
-              Launch Your Own Automated Website &amp; Funnel for Free
+              {t.monetization.systemeTitle}
             </h2>
             <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-              Build standard landing pages, email workflows, and digital checkout pages on Systeme.io with a free starter tier.
+              {t.monetization.systemeDesc}
             </p>
           </div>
 
@@ -283,7 +296,7 @@ export function SystemeAffiliateCard() {
               rel="noopener noreferrer"
               className="btn-pin-primary w-full px-6 text-sm whitespace-nowrap md:w-auto"
             >
-              <span>Visit Systeme.io</span>
+              <span>{t.monetization.systemeCta}</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>

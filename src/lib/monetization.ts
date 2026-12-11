@@ -12,7 +12,8 @@ export const monetizationConfig = {
   SYSTEME_REFERRAL_URL,
 } as const;
 
-export const REFERRAL_STORAGE_KEY = 'pinflow-referral';
+export const REFERRAL_STORAGE_KEY = 'saveall_ref_code';
+export const LEGACY_REFERRAL_STORAGE_KEY = 'pinflow-referral';
 const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
 
 interface StoredReferral {
@@ -32,11 +33,14 @@ function readUrlRef(): string {
 export function readStoredReferral(): string {
   if (typeof window === 'undefined') return '';
   try {
-    const raw = localStorage.getItem(REFERRAL_STORAGE_KEY);
+    const raw =
+      localStorage.getItem(REFERRAL_STORAGE_KEY) ||
+      localStorage.getItem(LEGACY_REFERRAL_STORAGE_KEY);
     if (!raw) return '';
     const parsed = JSON.parse(raw) as Partial<StoredReferral>;
     if (!parsed.ref || typeof parsed.expiresAt !== 'number' || Date.now() > parsed.expiresAt) {
       localStorage.removeItem(REFERRAL_STORAGE_KEY);
+      localStorage.removeItem(LEGACY_REFERRAL_STORAGE_KEY);
       return '';
     }
     return parsed.ref;
@@ -46,14 +50,15 @@ export function readStoredReferral(): string {
 }
 
 /**
- * Stores incoming ?ref= parameter in localStorage for 30 days ONLY when referral attribution
- * consent is granted; removes stored attribution if consent is withdrawn.
+ * Stores incoming ?ref= parameter in localStorage under saveall_ref_code for 30 days
+ * ONLY when referral attribution consent is granted; removes stored attribution otherwise.
  */
 export function syncReferralAttribution(allowed: boolean): void {
   if (typeof window === 'undefined') return;
   if (!allowed) {
     try {
       localStorage.removeItem(REFERRAL_STORAGE_KEY);
+      localStorage.removeItem(LEGACY_REFERRAL_STORAGE_KEY);
     } catch {
       // ignore storage errors
     }
@@ -69,6 +74,7 @@ export function syncReferralAttribution(allowed: boolean): void {
       expiresAt: Date.now() + THIRTY_DAYS_MS,
     };
     localStorage.setItem(REFERRAL_STORAGE_KEY, JSON.stringify(payload));
+    localStorage.removeItem(LEGACY_REFERRAL_STORAGE_KEY);
   } catch {
     // ignore storage errors
   }
@@ -76,7 +82,7 @@ export function syncReferralAttribution(allowed: boolean): void {
 
 /**
  * Builds the Gold VIP 4K CPA locker link, preserving incoming ?ref=
- * (or consented 30-day stored referral) as &aff_sub4=.
+ * (or consented 30-day saveall_ref_code) as &aff_sub4=.
  */
 export function buildCpaLockerUrl(
   baseUrl: string = monetizationConfig.CPA_LOCKER_BASE_URL,
@@ -95,5 +101,25 @@ export function buildCpaLockerUrl(
   } catch {
     const separator = trimmed.includes('?') ? '&' : '?';
     return `${trimmed}${separator}aff_sub4=${encodeURIComponent(ref)}`;
+  }
+}
+
+/**
+ * Preserves ?ref= across SaveAll Network cross-linked sibling tools.
+ */
+export function appendReferralParam(
+  targetUrl: string,
+  allowStoredAttribution = false
+): string {
+  const ref = readUrlRef() || (allowStoredAttribution ? readStoredReferral() : '');
+  if (!ref) return targetUrl;
+
+  try {
+    const parsed = new URL(targetUrl);
+    parsed.searchParams.set('ref', ref);
+    return parsed.toString();
+  } catch {
+    const separator = targetUrl.includes('?') ? '&' : '?';
+    return `${targetUrl}${separator}ref=${encodeURIComponent(ref)}`;
   }
 }

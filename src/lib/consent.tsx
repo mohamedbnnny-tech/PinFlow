@@ -1,34 +1,15 @@
-import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
-import { REFERRAL_STORAGE_KEY, syncReferralAttribution } from '@/lib/monetization';
-
-export const CONSENT_STORAGE_KEY = 'pinflow-cookie-consent';
-
-export interface ConsentState {
-  status: 'unset' | 'saved';
-  essential: true;
-  attribution: boolean;
-  advertising: boolean;
-  updatedAt?: string;
-}
-
-interface ConsentContextValue {
-  consent: ConsentState;
-  showBanner: boolean;
-  preferencesOpen: boolean;
-  openPreferences: () => void;
-  closePreferences: () => void;
-  acceptAll: () => void;
-  acceptEssentialOnly: () => void;
-  savePreferences: (prefs: { attribution: boolean; advertising: boolean }) => void;
-  purgeAllLocalData: () => void;
-}
-
-const DEFAULT_CONSENT: ConsentState = {
-  status: 'unset',
-  essential: true,
-  attribution: false,
-  advertising: false,
-};
+import { useCallback, useEffect, useState, type ReactNode } from 'react';
+import {
+  CONSENT_STORAGE_KEY,
+  ConsentContext,
+  DEFAULT_CONSENT,
+  type ConsentState,
+} from '@/lib/consentContext';
+import {
+  LEGACY_REFERRAL_STORAGE_KEY,
+  REFERRAL_STORAGE_KEY,
+  syncReferralAttribution,
+} from '@/lib/monetization';
 
 function loadInitialConsent(): ConsentState {
   if (typeof window === 'undefined') return DEFAULT_CONSENT;
@@ -50,18 +31,6 @@ function loadInitialConsent(): ConsentState {
   }
   return DEFAULT_CONSENT;
 }
-
-const ConsentContext = createContext<ConsentContextValue>({
-  consent: DEFAULT_CONSENT,
-  showBanner: true,
-  preferencesOpen: false,
-  openPreferences: () => {},
-  closePreferences: () => {},
-  acceptAll: () => {},
-  acceptEssentialOnly: () => {},
-  savePreferences: () => {},
-  purgeAllLocalData: () => {},
-});
 
 export function ConsentProvider({ children }: { children: ReactNode }) {
   const [consent, setConsent] = useState<ConsentState>(loadInitialConsent);
@@ -121,7 +90,9 @@ export function ConsentProvider({ children }: { children: ReactNode }) {
     try {
       localStorage.removeItem(CONSENT_STORAGE_KEY);
       localStorage.removeItem(REFERRAL_STORAGE_KEY);
+      localStorage.removeItem(LEGACY_REFERRAL_STORAGE_KEY);
       localStorage.removeItem('pinflow-theme');
+      localStorage.removeItem('pinflow-lang');
       sessionStorage.removeItem('pinflow-intro-seen');
       sessionStorage.removeItem('pinflow-install-banner-dismissed');
     } catch {
@@ -148,8 +119,4 @@ export function ConsentProvider({ children }: { children: ReactNode }) {
       {children}
     </ConsentContext.Provider>
   );
-}
-
-export function useConsent() {
-  return useContext(ConsentContext);
 }

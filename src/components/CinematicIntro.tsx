@@ -4,7 +4,7 @@ import { PinFlowBrushWord, PinFlowIcon } from '@/components/PinFlowLogo';
 const SESSION_KEY = 'pinflow-intro-seen';
 
 /**
- * Short (~1.8s) foggy intro revealing the large PinFlow brush wordmark ("TO SAVE ALL") & tilted raspberry pin.
+ * Short (~1.8s) foggy intro revealing the large PinFlow brush wordmark ("SAVE ALL") & tilted raspberry pin.
  * Plays once per session, skippable, never loops, never blocks input after fade.
  */
 export default function CinematicIntro() {
@@ -87,7 +87,7 @@ export default function CinematicIntro() {
           <PinFlowIcon className="h-24 w-24 sm:h-28 sm:w-28 drop-shadow-[0_12px_28px_rgba(var(--color-brand-primary-rgb),0.36)]" />
           <PinFlowBrushWord size="lg" className="items-center" />
           <p className="mt-1 text-[11px] font-semibold tracking-[0.28em] text-brand dark:text-brand-soft uppercase">
-            TO SAVE ALL
+            SAVE ALL
           </p>
         </div>
         <p className="text-xs font-semibold tracking-widest text-ink-muted uppercase">

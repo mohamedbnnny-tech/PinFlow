@@ -1,28 +1,24 @@
 import { ClipboardPaste, Copy, Download } from 'lucide-react';
-import { useSpecularPointer } from '@/components/LiquidGlass';
+import { useSpecularPointer } from '@/hooks/useSpecularPointer';
+import { useI18n } from '@/hooks/useI18n';
 
-const STEPS = [
-  {
-    num: '01',
-    icon: Copy,
-    title: 'Copy Pinterest video link',
-    desc: 'Open any Pinterest video or Idea Pin, tap Share, and choose Copy Link.',
-  },
-  {
-    num: '02',
-    icon: ClipboardPaste,
-    title: 'Paste into PinFlow',
-    desc: 'Tap Paste in the input bar above and let PinFlow resolve the HD MP4 stream.',
-  },
-  {
-    num: '03',
-    icon: Download,
-    title: 'Save directly to device',
-    desc: 'Tap Download Pinterest Video in the glass sheet to keep the file offline.',
-  },
-];
+const STEP_META = [
+  { num: '01', icon: Copy },
+  { num: '02', icon: ClipboardPaste },
+  { num: '03', icon: Download },
+] as const;
 
-function StepCard({ num, icon: Icon, title, desc }: (typeof STEPS)[number]) {
+function StepCard({
+  num,
+  icon: Icon,
+  title,
+  desc,
+}: {
+  num: string;
+  icon: typeof Copy;
+  title: string;
+  desc: string;
+}) {
   const { ref, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLDivElement>();
   return (
     <div
@@ -37,32 +33,39 @@ function StepCard({ num, icon: Icon, title, desc }: (typeof STEPS)[number]) {
         </span>
         <Icon className="h-4 w-4 text-ink-muted" />
       </div>
-      <h3 className="mt-4 text-base font-bold tracking-tight text-ink">
-        {title}
-      </h3>
-      <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-        {desc}
-      </p>
+      <h3 className="mt-4 text-base font-bold tracking-tight text-ink">{title}</h3>
+      <p className="mt-2 text-sm leading-relaxed text-ink-muted">{desc}</p>
     </div>
   );
 }
 
 export default function HowItWorks() {
+  const { t } = useI18n();
+
   return (
     <section id="how-it-works" className="mx-auto mt-20 max-w-6xl px-4 sm:px-6">
       <div className="max-w-xl">
         <h2 className="text-2xl font-extrabold tracking-tighter text-ink sm:text-3xl">
-          How PinFlow works
+          {t.howItWorks.heading}
         </h2>
         <p className="mt-2 text-sm leading-relaxed text-ink-muted sm:text-base">
-          Three fast steps from any Pinterest pin to an offline MP4 video.
+          {t.howItWorks.subheading}
         </p>
       </div>
 
       <div className="mt-8 grid gap-4 md:grid-cols-3">
-        {STEPS.map((step) => (
-          <StepCard key={step.num} {...step} />
-        ))}
+        {t.howItWorks.steps.map((step, idx) => {
+          const meta = STEP_META[idx % STEP_META.length];
+          return (
+            <StepCard
+              key={meta.num}
+              num={meta.num}
+              icon={meta.icon}
+              title={step.title}
+              desc={step.desc}
+            />
+          );
+        })}
       </div>
     </section>
   );

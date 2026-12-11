@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Compass } from 'lucide-react';
-import { useTheme } from '@/lib/theme';
+import { useTheme } from '@/hooks/useTheme';
 
 interface MasonryCard {
   xRatio: number; // normalized horizontal anchor across columns

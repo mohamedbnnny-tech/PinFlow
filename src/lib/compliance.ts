@@ -11,8 +11,8 @@ export const BUSINESS_IDENTITY = {
   networkName: 'SaveAll Network',
   productName: 'PinFlow',
   supportEmail: 'support@savealltools.com',
-  dmcaEmail: 'dmca@savealltools.com',
-  effectiveDate: 'December 10, 2026',
+  dmcaEmail: 'dmca@savealltools.network',
+  effectiveDate: 'December 11, 2026',
 } as const;
 
 export const LEGAL_ROUTES: Record<LegalRouteId, { path: string; label: string }> = {

@@ -14,8 +14,11 @@ import { HeaderInstallButton, InstallAppBanner, InstallGuideDialog } from '@/com
 import { AdsterraDisplayBanner, AdsterraNativeBanner, SystemeAffiliateCard } from '@/components/MonetizationSlots';
 import CookieConsentBanner from '@/components/CookieConsentBanner';
 import LegalModalRouter from '@/components/LegalPages';
+import { useI18n } from '@/hooks/useI18n';
 
 export default function App() {
+  const { t } = useI18n();
+
   return (
     <div id="top" className="relative flex min-h-screen flex-col overflow-x-clip">
       <ChromiumRefractionFilter />
@@ -27,7 +30,6 @@ export default function App() {
       <main className="relative z-10 flex-1">
         {/* Cinematic Hero Section */}
         <section className="mx-auto max-w-4xl px-4 pt-10 pb-6 text-center sm:px-6 sm:pt-16 sm:pb-8">
-          {/* Large brush-script wordmark lockup ("PinFlow — TO SAVE ALL") in the hero where it has room */}
           <div className="relative mx-auto mb-5 flex justify-center">
             <div
               aria-hidden="true"
@@ -44,16 +46,16 @@ export default function App() {
           </div>
 
           <p className="text-xs font-semibold tracking-widest text-brand dark:text-brand-soft uppercase">
-            Pinterest Video Downloader · 100% Free Forever
+            {t.hero.eyebrow}
           </p>
 
           <h1 className="mx-auto mt-3 max-w-3xl text-balance text-3xl font-extrabold leading-[1.08] tracking-tightest text-ink sm:text-6xl">
-            Download Pinterest videos in{' '}
-            <span className="text-brand dark:text-brand-soft">pure HD &amp; 4K</span>
+            {t.hero.titlePrefix}{' '}
+            <span className="text-brand dark:text-brand-soft">{t.hero.titleAccent}</span>
           </h1>
 
           <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-ink-muted sm:text-lg">
-            Paste any public Pinterest video or Idea Pin link below to save clean, watermark-free MP4 files directly to your device.
+            {t.hero.subtitle}
           </p>
         </section>
 

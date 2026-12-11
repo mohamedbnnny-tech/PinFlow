@@ -1,19 +1,24 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { GUIDES, type GuideMeta } from '@/data/guides';
 import SegmentedControl, { type SegmentOption } from '@/components/SegmentedControl';
+import { useI18n } from '@/hooks/useI18n';
 
 type CategoryFilter = 'All' | GuideMeta['category'];
 
-const FILTER_OPTIONS: SegmentOption<CategoryFilter>[] = [
-  { value: 'All', label: 'All' },
-  { value: 'Video & HD', label: 'Video' },
-  { value: 'Mobile & Desktop', label: 'Devices' },
-  { value: 'Formats & Tips', label: 'Tips' },
-];
-
 export default function GuidesSection() {
+  const { t } = useI18n();
   const [filter, setFilter] = useState<CategoryFilter>('All');
+
+  const filterOptions: SegmentOption<CategoryFilter>[] = useMemo(
+    () => [
+      { value: 'All', label: t.guides.all },
+      { value: 'Video & HD', label: t.guides.video },
+      { value: 'Mobile & Desktop', label: t.guides.devices },
+      { value: 'Formats & Tips', label: t.guides.tips },
+    ],
+    [t.guides.all, t.guides.devices, t.guides.tips, t.guides.video]
+  );
 
   const visibleGuides =
     filter === 'All' ? GUIDES : GUIDES.filter((g) => g.category === filter);
@@ -23,17 +28,17 @@ export default function GuidesSection() {
       <div className="flex flex-col gap-4 border-b border-black/10 dark:border-white/10 pb-6 md:flex-row md:items-end md:justify-between">
         <div>
           <h2 className="text-2xl font-extrabold tracking-tighter text-ink sm:text-3xl">
-            Popular Guides &amp; Tutorials
+            {t.guides.heading}
           </h2>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-muted sm:text-base">
-            Step-by-step walkthroughs for downloading Pinterest videos on iPhone, Android, Mac, and Windows.
+            {t.guides.subheading}
           </p>
         </div>
 
         <div className="shrink-0 overflow-x-auto max-w-full">
           <SegmentedControl
             ariaLabel="Filter PinFlow guides by topic"
-            options={FILTER_OPTIONS}
+            options={filterOptions}
             value={filter}
             onChange={setFilter}
           />
@@ -51,9 +56,7 @@ export default function GuidesSection() {
                 <p className="text-sm font-semibold tracking-tight text-ink group-hover:text-brand dark:group-hover:text-brand-soft transition-colors">
                   {guide.title}
                 </p>
-                <p className="mt-1 text-xs leading-relaxed text-ink-muted">
-                  {guide.summary}
-                </p>
+                <p className="mt-1 text-xs leading-relaxed text-ink-muted">{guide.summary}</p>
               </div>
               <ArrowUpRight className="mt-0.5 h-4 w-4 shrink-0 text-ink-muted transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-brand dark:group-hover:text-brand-soft" />
             </a>

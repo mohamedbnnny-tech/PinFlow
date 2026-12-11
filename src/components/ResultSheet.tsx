@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type TouchEvent, type PointerEvent } from 'react';
 import { Check, CheckCircle2, Copy, Download, ExternalLink, X } from 'lucide-react';
-import { useSpecularPointer } from '@/components/LiquidGlass';
+import { useSpecularPointer } from '@/hooks/useSpecularPointer';
+import { useI18n } from '@/hooks/useI18n';
 import { GoldVipUnlockButton } from '@/components/MonetizationSlots';
 
 interface ResultSheetProps {
@@ -21,6 +22,7 @@ export default function ResultSheet({
   onClose,
   onDownload,
 }: ResultSheetProps) {
+  const { t } = useI18n();
   const { ref: glassRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLDivElement>();
   const [dragY, setDragY] = useState(0);
   const [dragging, setDragging] = useState(false);
@@ -130,16 +132,16 @@ export default function ResultSheet({
             <div>
               <span className="status-success-badge mb-1 inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold">
                 <Check className="h-3 w-3" aria-hidden="true" />
-                Ready to Save
+                {t.resultSheet.badge}
               </span>
               <h2
                 id="pinflow-sheet-title"
                 className="text-base font-bold tracking-tight text-ink sm:text-lg"
               >
-                Pinterest Video Ready
+                {t.resultSheet.title}
               </h2>
               <p className="text-xs text-ink-muted">
-                {mediaType === 'video' ? 'Original HD / 4K MP4 · No watermark' : 'Original quality media · No watermark'}
+                {mediaType === 'video' ? t.resultSheet.subtitleVideo : t.resultSheet.subtitleImage}
               </p>
             </div>
           </div>
@@ -161,7 +163,7 @@ export default function ResultSheet({
             className="btn-pin-primary w-full px-6 text-sm sm:text-base"
           >
             <Download className="h-4 w-4" />
-            Download Pinterest Video
+            {t.resultSheet.downloadBtn}
           </button>
 
           <GoldVipUnlockButton className="w-full" />
@@ -174,7 +176,7 @@ export default function ResultSheet({
               className="glass-pill-btn w-full px-4 text-xs sm:text-sm font-semibold text-ink"
             >
               <ExternalLink className="h-4 w-4" />
-              Open Stream
+              {t.resultSheet.openStream}
             </a>
 
             <button
@@ -185,12 +187,12 @@ export default function ResultSheet({
               {copied ? (
                 <>
                   <Check className="h-4 w-4 text-status-success" aria-hidden="true" />
-                  <span>Copied</span>
+                  <span>{t.resultSheet.copied}</span>
                 </>
               ) : (
                 <>
                   <Copy className="h-4 w-4" aria-hidden="true" />
-                  <span>Copy Link</span>
+                  <span>{t.resultSheet.copyLink}</span>
                 </>
               )}
             </button>

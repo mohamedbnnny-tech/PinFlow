@@ -1,10 +1,13 @@
 import { useEffect, useState, type MouseEvent } from 'react';
 import { Moon, Sun } from 'lucide-react';
 import { PinFlowBrushWord, PinFlowIcon } from '@/components/PinFlowLogo';
-import { useTheme } from '@/lib/theme';
+import LanguageSwitcher from '@/components/LanguageSwitcher';
+import { useTheme } from '@/hooks/useTheme';
+import { useI18n } from '@/hooks/useI18n';
 
 export default function Header({ installSlot }: { installSlot?: React.ReactNode }) {
   const { theme, toggle } = useTheme();
+  const { t } = useI18n();
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -52,30 +55,31 @@ export default function Header({ installSlot }: { installSlot?: React.ReactNode 
             href="#downloader"
             className="inline-flex min-h-[44px] items-center whitespace-nowrap shrink-0 transition-colors hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-soft rounded-full px-2"
           >
-            Downloader
+            {t.nav.downloader}
           </a>
           <a
             href="#how-it-works"
             className="inline-flex min-h-[44px] items-center whitespace-nowrap shrink-0 transition-colors hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-soft rounded-full px-2"
           >
-            How It Works
+            {t.nav.howItWorks}
           </a>
           <a
             href="#faq"
             className="inline-flex min-h-[44px] items-center whitespace-nowrap shrink-0 transition-colors hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-soft rounded-full px-2"
           >
-            FAQ
+            {t.nav.faq}
           </a>
           <a
             href="#guides"
             className="inline-flex min-h-[44px] items-center whitespace-nowrap shrink-0 transition-colors hover:text-ink focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-soft rounded-full px-2"
           >
-            Guides
+            {t.nav.guides}
           </a>
         </nav>
 
         <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
           {installSlot}
+          <LanguageSwitcher />
           <button
             type="button"
             onClick={handleToggle}
@@ -94,7 +98,7 @@ export default function Header({ installSlot }: { installSlot?: React.ReactNode 
                 }`}
               />
             </span>
-            <span className="hidden sm:inline">{isDark ? 'Light' : 'Dark'}</span>
+            <span className="hidden sm:inline">{isDark ? t.nav.light : t.nav.dark}</span>
           </button>
         </div>
       </div>

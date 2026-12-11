@@ -1,19 +1,8 @@
-import { createContext, useCallback, useContext, useEffect, useState, type MouseEvent, type ReactNode } from 'react';
+import { useCallback, useEffect, useState, type MouseEvent, type ReactNode } from 'react';
 import { flushSync } from 'react-dom';
-
-export type Theme = 'dark' | 'light';
-
-interface ThemeContextValue {
-  theme: Theme;
-  toggle: (event?: MouseEvent<HTMLElement>) => void;
-}
+import { ThemeContext, type Theme } from '@/lib/themeContext';
 
 const STORAGE_KEY = 'pinflow-theme';
-
-const ThemeContext = createContext<ThemeContextValue>({
-  theme: 'dark',
-  toggle: () => {},
-});
 
 function getInitialTheme(): Theme {
   try {
@@ -139,7 +128,6 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
         return;
       }
 
-      // Fallback cross-fade disabling heavy blurs for 2 frames
       root.classList.add('theme-switching');
       applyThemeClass(next);
       setTheme(next);
@@ -157,8 +145,4 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
       {children}
     </ThemeContext.Provider>
   );
-}
-
-export function useTheme() {
-  return useContext(ThemeContext);
 }

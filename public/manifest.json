@@ -1,8 +1,8 @@
 {
-  "id": "/",
+  "id": "https://pinflow-85o.pages.dev/",
   "name": "PinFlow – Pinterest Video Downloader",
   "short_name": "PinFlow",
-  "description": "To Save All – Download Pinterest videos and Idea Pins in crisp HD & 4K MP4 with zero watermarks.",
+  "description": "SaveAll Network – Download Pinterest videos and Idea Pins in crisp HD & 4K MP4 with zero watermarks.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

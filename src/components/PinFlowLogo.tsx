@@ -1,4 +1,4 @@
-import { useTheme } from '@/lib/theme';
+import { useTheme } from '@/hooks/useTheme';
 
 /**
  * Simplified flat raspberry pushpin mark for small UI sizes (header, footer, buttons, intro).
@@ -51,17 +51,10 @@ export function PinFlowBrushWord({
 
   return (
     <span className={`inline-flex flex-col items-start leading-none select-none ${className}`}>
-      <span
-        className={`font-brush font-normal tracking-normal text-ink ${sizeClasses}`}
-      >
+      <span className={`font-brush font-normal tracking-normal text-ink ${sizeClasses}`}>
         PinFlow
       </span>
-      <svg
-        viewBox="0 0 120 10"
-        fill="none"
-        aria-hidden="true"
-        className={swooshClasses}
-      >
+      <svg viewBox="0 0 120 10" fill="none" aria-hidden="true" className={swooshClasses}>
         <path
           d="M3 6.5C34 1.5 82 1.2 117 5.2c1.2.1 1.4 1.6.1 1.9C82 4.5 34 5.2 4 8.6 1.8 8.9 1.2 6.8 3 6.5z"
           className="fill-brand dark:fill-brand-soft"
@@ -72,7 +65,7 @@ export function PinFlowBrushWord({
 }
 
 /**
- * Large transparent brush-script wordmark lockup ("PinFlow — TO SAVE ALL")
+ * Large transparent brush-script wordmark lockup ("PinFlow — SAVE ALL")
  * for the landing hero where it has generous room.
  */
 export function PinFlowWordmarkLockup({
@@ -88,7 +81,7 @@ export function PinFlowWordmarkLockup({
   return (
     <img
       src={src}
-      alt="PinFlow — To Save All"
+      alt="PinFlow — Save All"
       decoding={priority ? 'sync' : 'async'}
       className={`select-none object-contain ${className}`}
     />

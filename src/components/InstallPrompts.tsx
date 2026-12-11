@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
 import { CheckCircle2, Download, MoreVertical, PlusSquare, Share, Smartphone, X } from 'lucide-react';
 import { OPEN_INSTALL_GUIDE_EVENT, usePwaInstall } from '@/hooks/usePwaInstall';
+import { useI18n } from '@/hooks/useI18n';
 
 export function HeaderInstallButton() {
   const { showInstallButton, triggerInstall } = usePwaInstall();
+  const { t } = useI18n();
 
   if (!showInstallButton) return null;
 
@@ -11,11 +13,11 @@ export function HeaderInstallButton() {
     <button
       type="button"
       onClick={() => void triggerInstall()}
-      aria-label="Install PinFlow app"
+      aria-label={t.nav.installApp}
       className="glass-pill-btn border-brand/35 dark:border-brand-soft/35 bg-brand/10 dark:bg-brand/20 px-3 sm:px-3.5 text-[11px] sm:text-xs font-bold text-brand dark:text-brand-soft whitespace-nowrap shrink-0"
     >
       <Download className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-      <span>Install App</span>
+      <span>{t.nav.installApp}</span>
     </button>
   );
 }

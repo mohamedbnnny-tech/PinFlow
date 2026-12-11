@@ -1,9 +1,12 @@
 import { useEffect, useState } from 'react';
 import { Cookie, ShieldCheck, SlidersHorizontal, X } from 'lucide-react';
-import { useConsent } from '@/lib/consent';
+import { useConsent } from '@/hooks/useConsent';
+import { useI18n } from '@/hooks/useI18n';
 import { navigateToLegalPage } from '@/lib/compliance';
+import { REFERRAL_STORAGE_KEY } from '@/lib/monetization';
 
 export default function CookieConsentBanner() {
+  const { t } = useI18n();
   const {
     consent,
     showBanner,
@@ -48,7 +51,7 @@ export default function CookieConsentBanner() {
                   <SlidersHorizontal className="h-4 w-4" aria-hidden="true" />
                 </span>
                 <div>
-                  <h2 className="text-sm font-bold text-ink">Manage Cookie &amp; Storage Preferences</h2>
+                  <h2 className="text-sm font-bold text-ink">{t.cookie.managePrefs}</h2>
                   <p className="text-xs text-ink-muted">
                     Choose which optional browser storage categories PinFlow may use.
                   </p>
@@ -73,13 +76,16 @@ export default function CookieConsentBanner() {
                   </span>
                 </div>
                 <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
-                  Saves your dark/light theme and stores your consent choice cleanly.
+                  Saves your dark/light theme, language choice, and consent record cleanly.
                 </p>
               </div>
 
               <div className="rounded-2xl border border-black/10 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.04] p-3">
                 <div className="flex items-center justify-between gap-2">
-                  <label htmlFor="consent-attr-switch" className="text-xs font-bold text-ink cursor-pointer">
+                  <label
+                    htmlFor="consent-attr-switch"
+                    className="text-xs font-bold text-ink cursor-pointer"
+                  >
                     30-Day Referral Attribution
                   </label>
                   <button
@@ -103,13 +109,17 @@ export default function CookieConsentBanner() {
                   </button>
                 </div>
                 <p className="mt-1.5 text-xs leading-relaxed text-ink-muted">
-                  Keeps promoter <code className="font-mono text-[11px]">?ref=</code> credit in localStorage for 30 days.
+                  Keeps promoter <code className="font-mono text-[11px]">?ref=</code> credit under{' '}
+                  <code className="font-mono text-[11px]">{REFERRAL_STORAGE_KEY}</code> for 30 days.
                 </p>
               </div>
 
               <div className="rounded-2xl border border-black/10 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.04] p-3">
                 <div className="flex items-center justify-between gap-2">
-                  <label htmlFor="consent-ads-switch" className="text-xs font-bold text-ink cursor-pointer">
+                  <label
+                    htmlFor="consent-ads-switch"
+                    className="text-xs font-bold text-ink cursor-pointer"
+                  >
                     Advertising Partners
                   </label>
                   <button
@@ -162,7 +172,7 @@ export default function CookieConsentBanner() {
                   onClick={acceptEssentialOnly}
                   className="glass-pill-btn px-4 text-xs font-semibold text-ink"
                 >
-                  Essential Only
+                  {t.cookie.essentialOnly}
                 </button>
                 <button
                   type="button"
@@ -170,7 +180,7 @@ export default function CookieConsentBanner() {
                   className="btn-pin-primary min-h-[44px] px-5 text-xs"
                 >
                   <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-                  <span>Save Preferences</span>
+                  <span>{t.cookie.savePrefs}</span>
                 </button>
               </div>
             </div>
@@ -182,9 +192,9 @@ export default function CookieConsentBanner() {
                 <Cookie className="h-4 w-4" aria-hidden="true" />
               </span>
               <div className="text-xs leading-relaxed text-ink-muted">
-                <p className="font-semibold text-ink">Your privacy &amp; cookie choices</p>
+                <p className="font-semibold text-ink">{t.cookie.title}</p>
                 <p className="mt-0.5">
-                  PinFlow uses essential storage for theme settings, plus optional 30-day referral attribution and Adsterra sponsored slots. We never sell personal data.{' '}
+                  {t.cookie.desc}{' '}
                   <button
                     type="button"
                     onClick={() => navigateToLegalPage('cookies')}
@@ -202,21 +212,21 @@ export default function CookieConsentBanner() {
                 onClick={openPreferences}
                 className="glass-pill-btn px-3.5 text-xs font-semibold text-ink"
               >
-                Manage Preferences
+                {t.cookie.managePrefs}
               </button>
               <button
                 type="button"
                 onClick={acceptEssentialOnly}
                 className="glass-pill-btn px-3.5 text-xs font-semibold text-ink"
               >
-                Essential Only
+                {t.cookie.essentialOnly}
               </button>
               <button
                 type="button"
                 onClick={acceptAll}
                 className="btn-pin-primary min-h-[44px] px-5 text-xs"
               >
-                Accept All
+                {t.cookie.acceptAll}
               </button>
             </div>
           </div>

@@ -15,7 +15,8 @@ import {
   resolveLegalRouteFromPath,
   type LegalRouteId,
 } from '@/lib/compliance';
-import { useConsent } from '@/lib/consent';
+import { useConsent } from '@/hooks/useConsent';
+import { REFERRAL_STORAGE_KEY } from '@/lib/monetization';
 
 const ROUTE_ORDER: LegalRouteId[] = [
   'privacy',
@@ -469,23 +470,23 @@ export default function LegalModalRouter() {
             <>
               <p>
                 <strong className="text-ink">{BUSINESS_IDENTITY.productName}</strong>, operated by{' '}
-                <strong className="text-ink">{BUSINESS_IDENTITY.networkName}</strong>, is built around strict data minimization. We do not sell, rent, or trade personal information to third parties.
+                <strong className="text-ink">{BUSINESS_IDENTITY.networkName}</strong>, is built around strict data minimization. We do not store user videos on our servers and never sell, rent, or trade personal information to third parties.
               </p>
               <h3 className="text-sm font-bold text-ink">1. Information We Process</h3>
               <ul className="list-disc pl-5 space-y-1.5 text-xs sm:text-sm">
                 <li>
-                  <strong className="text-ink">Public Pin URLs:</strong> Submitted URLs are transmitted statelessly to resolve publicly accessible media streams and are not stored in user download histories.
+                  <strong className="text-ink">Zero Server Video Storage:</strong> Public Pin URLs are resolved statelessly to locate publicly accessible CDN streams. PinFlow never caches, archives, or stores downloaded videos or user download histories on its servers.
                 </li>
                 <li>
-                  <strong className="text-ink">Essential Browser Preferences:</strong> Theme mode (<code className="font-mono text-xs">pinflow-theme</code>) and cookie consent status (<code className="font-mono text-xs">pinflow-cookie-consent</code>).
+                  <strong className="text-ink">Essential Browser Preferences:</strong> Theme mode (<code className="font-mono text-xs">pinflow-theme</code>), language (<code className="font-mono text-xs">pinflow-lang</code>), and cookie consent status (<code className="font-mono text-xs">pinflow-cookie-consent</code>).
                 </li>
                 <li>
-                  <strong className="text-ink">Optional Referral Attribution:</strong> When consented, an incoming <code className="font-mono text-xs">?ref=</code> code is saved in <code className="font-mono text-xs">localStorage</code> for 30 days to credit promoters accurately.
+                  <strong className="text-ink">Optional Referral Attribution:</strong> When consented, an incoming <code className="font-mono text-xs">?ref=</code> code is saved in <code className="font-mono text-xs">localStorage</code> under <code className="font-mono text-xs">{REFERRAL_STORAGE_KEY}</code> for 30 days to credit promoters accurately across SaveAll Network utilities.
                 </li>
               </ul>
-              <h3 className="text-sm font-bold text-ink">2. Third-Party Disclosures</h3>
+              <h3 className="text-sm font-bold text-ink">2. Third-Party Advertising &amp; Partner Disclosures (Adsterra / OGAds)</h3>
               <p className="text-xs sm:text-sm">
-                Non-essential third-party advertising scripts (Adsterra display &amp; native units) only load when you grant advertising consent in the Cookie Banner. Outbound partner links (such as optional offers or Systeme.io) apply the destination site&apos;s privacy policy once visited.
+                Non-essential third-party advertising scripts (Adsterra display &amp; native units) only load when you grant advertising consent in the Cookie Banner. Optional outbound partner links (such as the Gold VIP 4K unlock via OGAds or Systeme.io) apply the destination provider&apos;s privacy policy once visited.
               </p>
               <h3 className="text-sm font-bold text-ink">3. GDPR &amp; CCPA / CPRA User Rights</h3>
               <p className="text-xs sm:text-sm">
@@ -511,9 +512,9 @@ export default function LegalModalRouter() {
               <p>
                 By accessing <strong className="text-ink">{BUSINESS_IDENTITY.productName}</strong> ({BUSINESS_IDENTITY.networkName}), you agree to these Terms of Service.
               </p>
-              <h3 className="text-sm font-bold text-ink">1. Acceptable Use &amp; Intellectual Property</h3>
+              <h3 className="text-sm font-bold text-ink">1. Acceptable Use &amp; Prohibited Downloads</h3>
               <p className="text-xs sm:text-sm">
-                PinFlow is an independent utility intended solely for personal, non-commercial offline archiving of publicly available Pinterest media where permitted by law. Users are solely responsible for respecting original content creators&apos; copyrights, trademarks, and Pinterest&apos;s Terms of Service. PinFlow is not affiliated with Pinterest, Inc.
+                PinFlow is an independent utility intended solely for personal, non-commercial archiving of publicly available Pinterest media where permitted by law. Users are strictly prohibited from downloading unauthorized copyrighted works, private or restricted content, or media they do not own or lack explicit permission to save. Users remain solely responsible for respecting creators&apos; copyrights and applicable platform terms. PinFlow is not affiliated with, endorsed, or sponsored by any social media platform.
               </p>
               <h3 className="text-sm font-bold text-ink">2. Service Availability</h3>
               <p className="text-xs sm:text-sm">
@@ -533,10 +534,10 @@ export default function LegalModalRouter() {
               </p>
               <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm">
                 <li>
-                  <strong className="text-ink">Essential Functional Storage:</strong> Stores your light/dark theme (<code className="font-mono text-xs">pinflow-theme</code>), consent status (<code className="font-mono text-xs">pinflow-cookie-consent</code>), and session UI states. Always active.
+                  <strong className="text-ink">Essential Functional Storage:</strong> Stores your light/dark theme (<code className="font-mono text-xs">pinflow-theme</code>), language preference (<code className="font-mono text-xs">pinflow-lang</code>), consent status (<code className="font-mono text-xs">pinflow-cookie-consent</code>), and session UI states. Always active.
                 </li>
                 <li>
-                  <strong className="text-ink">Referral Attribution (30-Day localStorage):</strong> Stores promoter referral identifiers (<code className="font-mono text-xs">pinflow-referral</code>) for 30 days only when enabled in your consent preferences.
+                  <strong className="text-ink">Referral Attribution (30-Day localStorage):</strong> Stores promoter referral identifiers (<code className="font-mono text-xs">{REFERRAL_STORAGE_KEY}</code>) for 30 days only when enabled in your consent preferences.
                 </li>
                 <li>
                   <strong className="text-ink">Advertising Partner Cookies:</strong> Adsterra display and native ad slots load strictly after you select &ldquo;Accept All&rdquo; or enable Advertising in preferences.

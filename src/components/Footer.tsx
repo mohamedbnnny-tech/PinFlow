@@ -1,6 +1,14 @@
 import { PinFlowBrushWord, PinFlowIcon } from '@/components/PinFlowLogo';
-import { BUSINESS_IDENTITY, LEGAL_ROUTES, navigateToLegalPage, type LegalRouteId } from '@/lib/compliance';
-import { useConsent } from '@/lib/consent';
+import { SAVEALL_TOOLS } from '@/data/saveAllNetwork';
+import {
+  BUSINESS_IDENTITY,
+  LEGAL_ROUTES,
+  navigateToLegalPage,
+  type LegalRouteId,
+} from '@/lib/compliance';
+import { useConsent } from '@/hooks/useConsent';
+import { useI18n } from '@/hooks/useI18n';
+import { appendReferralParam } from '@/lib/monetization';
 
 declare const __BUILD_VERSION__: string;
 
@@ -16,7 +24,8 @@ const FOOTER_LEGAL_LINKS: LegalRouteId[] = [
 
 export default function Footer() {
   const buildVersion = typeof __BUILD_VERSION__ !== 'undefined' ? __BUILD_VERSION__ : 'v1.0.0';
-  const { openPreferences } = useConsent();
+  const { consent, openPreferences } = useConsent();
+  const { t } = useI18n();
 
   return (
     <footer className="relative z-10 mt-24 border-t border-black/10 dark:border-white/10 pb-24 md:pb-10">
@@ -34,16 +43,16 @@ export default function Footer() {
             className="flex flex-wrap items-center justify-center gap-5 text-xs font-medium text-ink-muted"
           >
             <a href="#downloader" className="hover:text-ink transition-colors">
-              Downloader
+              {t.nav.downloader}
             </a>
             <a href="#how-it-works" className="hover:text-ink transition-colors">
-              How It Works
+              {t.nav.howItWorks}
             </a>
             <a href="#faq" className="hover:text-ink transition-colors">
-              FAQ
+              {t.nav.faq}
             </a>
             <a href="#guides" className="hover:text-ink transition-colors">
-              Guides
+              {t.nav.guides}
             </a>
             <a href="/sitemap.xml" className="hover:text-ink transition-colors">
               Sitemap
@@ -51,10 +60,35 @@ export default function Footer() {
           </nav>
         </div>
 
+        {/* Cross-Linked SaveAll Network Tools */}
+        <nav
+          aria-label={t.footer.siblingLabel}
+          className="mt-6 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 border-t border-black/5 dark:border-white/5 pt-6 text-xs text-ink-muted"
+        >
+          <span className="font-bold tracking-wider uppercase text-[11px] text-ink">
+            {t.footer.siblingLabel}:
+          </span>
+          {SAVEALL_TOOLS.map((tool) => (
+            <a
+              key={tool.id}
+              href={tool.current ? '#top' : appendReferralParam(tool.baseUrl, consent.attribution)}
+              target={tool.current ? undefined : '_blank'}
+              rel={tool.current ? undefined : 'noopener noreferrer'}
+              className={`rounded-full px-2.5 py-1 transition-colors ${
+                tool.current
+                  ? 'bg-brand/12 font-semibold text-brand dark:bg-brand/25 dark:text-brand-soft'
+                  : 'hover:text-ink'
+              }`}
+            >
+              {tool.name}
+            </a>
+          ))}
+        </nav>
+
         {/* Legal, Compliance, Contact & Privacy Controls */}
         <nav
           aria-label="Legal and compliance navigation"
-          className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-black/5 dark:border-white/5 pt-6 text-xs font-medium text-ink-muted"
+          className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 border-t border-black/5 dark:border-white/5 pt-5 text-xs font-medium text-ink-muted"
         >
           {FOOTER_LEGAL_LINKS.map((id) => (
             <a
@@ -74,23 +108,36 @@ export default function Footer() {
             onClick={openPreferences}
             className="hover:text-ink transition-colors py-1 underline underline-offset-2"
           >
-            Cookie Settings
+            {t.footer.cookieSettings}
           </button>
         </nav>
 
-        <div className="mt-5 flex flex-col items-center justify-between gap-2 border-t border-black/5 dark:border-white/5 pt-5 text-center text-xs text-ink-muted sm:flex-row sm:text-left">
+        <p
+          data-testid="footer-disclaimer"
+          className="mx-auto mt-5 max-w-4xl border-t border-black/5 dark:border-white/5 pt-5 text-center text-[11px] leading-relaxed text-ink-muted"
+        >
+          {t.footer.disclaimer}
+        </p>
+
+        <div className="mt-4 flex flex-col items-center justify-between gap-2 text-center text-xs text-ink-muted sm:flex-row sm:text-left">
           <p>
-            &copy; {new Date().getFullYear()} {BUSINESS_IDENTITY.networkName} ({BUSINESS_IDENTITY.productName}) · 100% Free Forever · 13+ Service / 18+ Payouts · Not affiliated with Pinterest.
+            &copy; {new Date().getFullYear()} {BUSINESS_IDENTITY.networkName} ({BUSINESS_IDENTITY.productName}) · {t.footer.legalSummary}
           </p>
           <p className="tabular-nums">
-            Support:{' '}
             <a
               href={`mailto:${BUSINESS_IDENTITY.supportEmail}`}
               className="hover:text-ink underline underline-offset-2"
             >
               {BUSINESS_IDENTITY.supportEmail}
             </a>{' '}
-            · Build {buildVersion}
+            · DMCA:{' '}
+            <a
+              href={`mailto:${BUSINESS_IDENTITY.dmcaEmail}`}
+              className="hover:text-ink underline underline-offset-2"
+            >
+              {BUSINESS_IDENTITY.dmcaEmail}
+            </a>{' '}
+            · {buildVersion}
           </p>
         </div>
       </div>
