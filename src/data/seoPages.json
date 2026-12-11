@@ -2730,5 +2730,49 @@
       }
     ],
     "createdAt": "2026-12-11T15:02:54.099Z"
+  },
+  {
+    "slug": "download-pinterest-music-and-audio-clips",
+    "title": "Download Pinterest Music & Audio Clips | PinFlow",
+    "h1": "Save Pinterest Music and Audio Clips Instantly",
+    "description": "Easily download your favorite Pinterest music tracks, audio clips, and sound bytes with PinFlow. Fast, free, and high quality.",
+    "steps": [
+      "Copy the URL of the Pinterest music or audio pin.",
+      "Paste the link into the search box on PinFlow.",
+      "Click the download button to save your audio file."
+    ],
+    "faq": [
+      {
+        "q": "Can I download audio clips from Pinterest videos using PinFlow?",
+        "a": "Yes, PinFlow allows you to extract and save audio from video pins effortlessly."
+      },
+      {
+        "q": "Is it free to use PinFlow for downloading audio?",
+        "a": "Yes, PinFlow is 100% free with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-11T16:55:38.250Z"
+  },
+  {
+    "slug": "download-pinterest-gaming-clips-and-highlights",
+    "title": "Download Pinterest Gaming Clips & Highlights | PinFlow",
+    "h1": "Save Pinterest Gaming Videos and Highlights Free",
+    "description": "Download epic gaming moments, setup tours, and esports highlights from Pinterest in HD with PinFlow. Quick, safe, and free.",
+    "steps": [
+      "Find the gaming clip pin on Pinterest and copy its link.",
+      "Paste the copied link into PinFlow's downloader.",
+      "Hit download to save the HD gaming video to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I save high-definition gaming clips?",
+        "a": "Yes, PinFlow lets you download videos in the highest available quality."
+      },
+      {
+        "q": "Do I need to install any app to download gaming videos?",
+        "a": "No installation is required. PinFlow works directly in your web browser."
+      }
+    ],
+    "createdAt": "2026-12-11T16:55:38.251Z"
   }
 ]
