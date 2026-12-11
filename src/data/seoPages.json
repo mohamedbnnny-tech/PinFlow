@@ -2906,5 +2906,27 @@
       }
     ],
     "createdAt": "2026-12-11T20:57:42.398Z"
+  },
+  {
+    "slug": "download-pinterest-travel-destinations-media",
+    "title": "Download Pinterest Travel Videos & Itineraries | PinFlow",
+    "h1": "Save Pinterest Travel Destination Clips and Itineraries Instantly",
+    "description": "Easily download travel videos, bucket list reels, and itinerary infographics from Pinterest in high definition using PinFlow for free.",
+    "steps": [
+      "Copy the URL of your favorite Pinterest travel pin or video.",
+      "Paste the copied link directly into the PinFlow search input box.",
+      "Click download to save the travel media instantly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download full travel video reels from Pinterest?",
+        "a": "Yes! PinFlow allows you to save high-definition travel videos, reels, and stories quickly and for free."
+      },
+      {
+        "q": "Does PinFlow work on mobile devices for travel planning?",
+        "a": "Absolutely, PinFlow is fully responsive and works directly within mobile browsers on iOS and Android devices."
+      }
+    ],
+    "createdAt": "2026-12-11T21:59:02.575Z"
   }
 ]
