@@ -2510,5 +2510,49 @@
       }
     ],
     "createdAt": "2026-12-11T06:00:37.785Z"
+  },
+  {
+    "slug": "download-pinterest-gardening-and-plant-care-clips",
+    "title": "Download Pinterest Gardening Clips & Guides | PinFlow",
+    "h1": "Download Pinterest Gardening and Plant Care Clips Online",
+    "description": "Save Pinterest gardening videos, plant care guides, and landscaping tips in full HD with PinFlow. Fast, free, and no software required.",
+    "steps": [
+      "Copy the URL of the gardening video or plant guide from Pinterest.",
+      "Paste the link into the PinFlow input field on your browser.",
+      "Select your preferred video resolution and click Download."
+    ],
+    "faq": [
+      {
+        "q": "Can I download Pinterest plant care guides on my smartphone?",
+        "a": "Yes, PinFlow works seamlessly in Safari, Chrome, and all mobile browsers without apps."
+      },
+      {
+        "q": "Does PinFlow preserve full HD resolution for gardening clips?",
+        "a": "Yes, PinFlow extracts the original video source quality up to 1080p HD."
+      }
+    ],
+    "createdAt": "2026-12-11T08:19:40.758Z"
+  },
+  {
+    "slug": "download-pinterest-woodworking-project-videos",
+    "title": "Download Pinterest Woodworking Videos Free | PinFlow",
+    "h1": "Download Pinterest Woodworking Project Videos & Plans",
+    "description": "Save DIY woodworking guides, carpentry clips, and shop ideas from Pinterest with PinFlow. Fast, free, and watermark-free downloads.",
+    "steps": [
+      "Find the woodworking pin or carpentry video you want and copy its link.",
+      "Paste the copied URL into the PinFlow download bar.",
+      "Choose your desired MP4 quality and tap Download to save."
+    ],
+    "faq": [
+      {
+        "q": "Are woodworking videos saved with original audio?",
+        "a": "Yes, all Pinterest videos downloaded via PinFlow retain their original audio and soundtrack."
+      },
+      {
+        "q": "Is it completely free to download Pinterest carpentry clips?",
+        "a": "Yes, PinFlow is 100% free with unlimited downloads and no registration required."
+      }
+    ],
+    "createdAt": "2026-12-11T08:19:40.758Z"
   }
 ]
