@@ -2862,5 +2862,49 @@
       }
     ],
     "createdAt": "2026-12-11T19:51:32.199Z"
+  },
+  {
+    "slug": "download-pinterest-fitness-and-workout-videos",
+    "title": "Download Pinterest Fitness Videos Free | PinFlow",
+    "h1": "Save Pinterest Fitness and Workout Videos Instantly",
+    "description": "Download Pinterest fitness routines, workout clips, and exercise guides in HD quality for free using PinFlow. Fast, secure, and no sign-up required.",
+    "steps": [
+      "Copy the URL of the Pinterest fitness video or workout pin.",
+      "Paste the link into the search box on PinFlow.",
+      "Click Download to save your HD workout video."
+    ],
+    "faq": [
+      {
+        "q": "Can I download workout videos from Pinterest to my phone?",
+        "a": "Yes, PinFlow works smoothly on mobile browsers so you can save fitness clips directly to your phone."
+      },
+      {
+        "q": "Is it completely free to use PinFlow?",
+        "a": "Yes, PinFlow is 100% free with no hidden charges or required subscriptions."
+      }
+    ],
+    "createdAt": "2026-12-11T20:57:42.397Z"
+  },
+  {
+    "slug": "download-pinterest-language-learning-infographics",
+    "title": "Download Pinterest Language Infographics | PinFlow",
+    "h1": "Save Pinterest Language Learning Images and Guides",
+    "description": "Easily download high-resolution language learning infographics, vocabulary sheets, and study tips from Pinterest with PinFlow. Fast and free.",
+    "steps": [
+      "Copy the link to the Pinterest language infographic pin.",
+      "Paste the link into the PinFlow downloader tool.",
+      "Click download to save the high-definition image to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download multiple images at once?",
+        "a": "Currently, PinFlow processes pins individually to ensure the highest possible download speed and quality."
+      },
+      {
+        "q": "What image formats are supported?",
+        "a": "PinFlow saves images in their original high-definition formats, typically PNG or JPG."
+      }
+    ],
+    "createdAt": "2026-12-11T20:57:42.398Z"
   }
 ]
