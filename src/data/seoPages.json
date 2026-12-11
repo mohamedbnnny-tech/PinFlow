@@ -2422,5 +2422,49 @@
       }
     ],
     "createdAt": "2026-12-11T02:30:56.166Z"
+  },
+  {
+    "slug": "download-pinterest-educational-infographics-pinflow",
+    "title": "Download Pinterest Educational Infographics | PinFlow",
+    "h1": "Save Pinterest Educational Infographics & Guides Instantly",
+    "description": "Download educational infographics, study charts, and learning guides from Pinterest in high quality using PinFlow. Fast and 100% free.",
+    "steps": [
+      "Copy the link of the educational Pinterest pin or infographic.",
+      "Paste the URL into the PinFlow downloader box.",
+      "Click download to save the high-resolution image to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I save long infographic images in full quality?",
+        "a": "Yes, PinFlow preserves the original high resolution of educational infographics so all text remains readable."
+      },
+      {
+        "q": "Is this tool free for teachers and students?",
+        "a": "PinFlow is completely free to use with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-11T04:21:41.567Z"
+  },
+  {
+    "slug": "save-pinterest-event-styling-videos-pinflow",
+    "title": "Save Pinterest Event Styling Videos | PinFlow",
+    "h1": "Download Pinterest Event Styling & Party Videos",
+    "description": "Easily download event styling clips, celebration ideas, and decoration videos from Pinterest with PinFlow. Free, fast, and secure.",
+    "steps": [
+      "Find the event styling or party video pin you want to keep.",
+      "Copy the pin URL from your browser or Pinterest app.",
+      "Paste it into PinFlow and download the video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download videos on my phone?",
+        "a": "Yes, PinFlow works directly in mobile web browsers on both iOS and Android devices."
+      },
+      {
+        "q": "What video formats are supported?",
+        "a": "PinFlow primarily downloads videos in widely compatible MP4 format for easy playback and sharing."
+      }
+    ],
+    "createdAt": "2026-12-11T04:21:41.567Z"
   }
 ]
