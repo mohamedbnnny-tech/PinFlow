@@ -2378,5 +2378,49 @@
       }
     ],
     "createdAt": "2026-12-11T00:29:55.192Z"
+  },
+  {
+    "slug": "download-pinterest-wedding-planning-media-pinflow",
+    "title": "Save Pinterest Wedding Videos & Ideas | PinFlow",
+    "h1": "Download Pinterest Wedding Planning Media Free with PinFlow",
+    "description": "Save wedding decor videos, bridal lookbooks, and DIY flower tutorials from Pinterest directly to your device with PinFlow.",
+    "steps": [
+      "Copy the URL of the Pinterest wedding video or pin.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click download to save your wedding inspiration media instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save Pinterest wedding boards all at once?",
+        "a": "Currently, PinFlow downloads media files individually by pasting each pin link to ensure the highest HD quality."
+      },
+      {
+        "q": "Is PinFlow free to use for saving wedding ideas?",
+        "a": "Yes, PinFlow is 100% free with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-11T02:30:56.166Z"
+  },
+  {
+    "slug": "download-pinterest-healthy-recipe-videos-pinflow",
+    "title": "Download Pinterest Healthy Recipe Videos | PinFlow",
+    "h1": "Save Pinterest Meal Prep & Healthy Recipe Videos Free",
+    "description": "Quickly download step-by-step cooking tutorials and clean eating video pins from Pinterest to your phone or PC using PinFlow.",
+    "steps": [
+      "Copy the recipe video link from Pinterest.",
+      "Paste it into the search bar on PinFlow.",
+      "Download and watch your cooking videos offline anytime."
+    ],
+    "faq": [
+      {
+        "q": "What formats can I save Pinterest recipe videos in?",
+        "a": "PinFlow typically saves videos in standard MP4 format for universal playback on any device."
+      },
+      {
+        "q": "Do I need to install an app to use PinFlow?",
+        "a": "No, PinFlow is a web-based tool that works directly in your browser without any downloads."
+      }
+    ],
+    "createdAt": "2026-12-11T02:30:56.166Z"
   }
 ]
