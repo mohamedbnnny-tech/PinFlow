@@ -3478,5 +3478,27 @@
       }
     ],
     "createdAt": "2026-12-12T16:45:35.231Z"
+  },
+  {
+    "slug": "download-pinterest-interior-design-boards-pinflow",
+    "title": "Download Pinterest Interior Design Media Free | PinFlow",
+    "h1": "Save Pinterest Interior Design & Room Tour Videos",
+    "description": "Easily download high-definition interior design videos, home decor clips, and architecture inspiration from Pinterest using PinFlow.",
+    "steps": [
+      "Copy the link to the interior design pin.",
+      "Paste the copied URL into the PinFlow tool.",
+      "Hit download to get your HD media file right away."
+    ],
+    "faq": [
+      {
+        "q": "What quality are the downloaded home decor videos?",
+        "a": "PinFlow downloads videos in their original uploaded quality, including HD when available."
+      },
+      {
+        "q": "Do I need to create an account to use PinFlow?",
+        "a": "No registration or login is required to start downloading your favorite Pinterest pins."
+      }
+    ],
+    "createdAt": "2026-12-12T17:45:05.675Z"
   }
 ]
