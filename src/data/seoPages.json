@@ -3236,5 +3236,49 @@
       }
     ],
     "createdAt": "2026-12-12T08:33:48.024Z"
+  },
+  {
+    "slug": "download-pinterest-recipe-and-meal-prep-videos-pinflow",
+    "title": "Download Pinterest Recipe & Meal Prep Videos | PinFlow",
+    "h1": "Save Pinterest Cooking & Meal Prep Videos Instantly",
+    "description": "Easily download cooking tutorials, healthy meal prep videos, and recipe idea pins from Pinterest in HD with PinFlow. 100% free and fast.",
+    "steps": [
+      "Copy the URL of the Pinterest recipe video or meal prep pin.",
+      "Paste the link into the PinFlow downloader input box.",
+      "Click download and save your favorite cooking videos to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download long cooking videos from Pinterest?",
+        "a": "Yes, PinFlow supports downloading all standard Pinterest video formats, Idea Pins, and multi-clip tutorials without any duration limits."
+      },
+      {
+        "q": "Is this Pinterest recipe downloader free to use?",
+        "a": "Absolutely! PinFlow is completely free with no hidden fees, registration requirements, or software downloads necessary."
+      }
+    ],
+    "createdAt": "2026-12-12T10:00:51.348Z"
+  },
+  {
+    "slug": "download-pinterest-graphic-design-moodboards-pinflow",
+    "title": "Download Pinterest Graphic Design Moodboards | PinFlow",
+    "h1": "Save Pinterest Graphic Design & Moodboard Media",
+    "description": "Download high-resolution graphic design inspiration, color palettes, and creative moodboards from Pinterest quickly and easily with PinFlow.",
+    "steps": [
+      "Find the graphic design pin or moodboard image you want to save.",
+      "Copy the share link of the Pinterest post.",
+      "Paste it into PinFlow to instantly download the high-definition media file."
+    ],
+    "faq": [
+      {
+        "q": "Are the downloaded images in full resolution?",
+        "a": "Yes, PinFlow extracts and delivers Pinterest images and media in their original high-definition quality for your design projects."
+      },
+      {
+        "q": "Do I need to install an extension to save Pinterest boards?",
+        "a": "No extensions needed. PinFlow works entirely in your web browser across desktop, tablet, and mobile devices."
+      }
+    ],
+    "createdAt": "2026-12-12T10:00:51.348Z"
   }
 ]
