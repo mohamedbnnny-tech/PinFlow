@@ -3544,5 +3544,49 @@
       }
     ],
     "createdAt": "2026-12-12T18:38:58.849Z"
+  },
+  {
+    "slug": "download-pinterest-bullet-journal-spreads",
+    "title": "Download Pinterest Bullet Journal Spreads | PinFlow",
+    "h1": "Save Pinterest Bullet Journal & Planner Ideas",
+    "description": "Download Pinterest bullet journal spreads, layout designs, and planning inspiration in high resolution instantly with PinFlow. 100% free.",
+    "steps": [
+      "Copy the URL of your favorite Pinterest bullet journal pin.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click download to save high-res planner inspiration instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save bullet journal videos and images?",
+        "a": "Yes, PinFlow allows you to download both static design pins and video tutorials for free."
+      },
+      {
+        "q": "Is this Pinterest downloader free to use?",
+        "a": "Yes, PinFlow is completely free with no registration or subscriptions required."
+      }
+    ],
+    "createdAt": "2026-12-12T20:01:02.168Z"
+  },
+  {
+    "slug": "download-pinterest-mindfulness-and-meditation-clips",
+    "title": "Download Pinterest Mindfulness Clips | PinFlow",
+    "h1": "Save Pinterest Mindfulness & Meditation Videos",
+    "description": "Download relaxing Pinterest meditation clips, mental health reminders, and wellness videos effortlessly using PinFlow. Fast, free, and secure.",
+    "steps": [
+      "Copy the link to the mindfulness or meditation pin.",
+      "Paste the copied link into PinFlow's search bar.",
+      "Hit the download button to save the video directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "What video formats does PinFlow support?",
+        "a": "PinFlow saves videos in standard MP4 format for maximum compatibility across all devices."
+      },
+      {
+        "q": "Do I need to install any app to download?",
+        "a": "No, PinFlow works entirely online through your web browser without requiring any software installation."
+      }
+    ],
+    "createdAt": "2026-12-12T20:01:02.168Z"
   }
 ]
