@@ -3148,5 +3148,49 @@
       }
     ],
     "createdAt": "2026-12-12T05:09:37.544Z"
+  },
+  {
+    "slug": "download-pinterest-baking-and-dessert-videos",
+    "title": "Download Pinterest Baking & Dessert Videos | PinFlow",
+    "h1": "Save Pinterest Baking and Dessert Videos Instantly",
+    "description": "Quickly download mouthwatering baking tutorials, cake decorating reels, and pastry recipes from Pinterest using PinFlow for free.",
+    "steps": [
+      "Copy the link of the Pinterest baking or dessert pin.",
+      "Paste the URL into the search box on PinFlow.",
+      "Click download to save your video recipe offline."
+    ],
+    "faq": [
+      {
+        "q": "Can I download baking videos in HD quality?",
+        "a": "Yes, PinFlow allows you to save Pinterest videos and recipe clips in high definition."
+      },
+      {
+        "q": "Is this Pinterest downloader completely free?",
+        "a": "Yes, PinFlow is 100% free with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-12T06:48:02.263Z"
+  },
+  {
+    "slug": "download-pinterest-event-planning-media",
+    "title": "Download Pinterest Event Planning Media | PinFlow",
+    "h1": "Save Pinterest Event Planning Ideas and Videos",
+    "description": "Easily download party themes, decor inspiration videos, and event checklists from Pinterest with PinFlow's free online downloader.",
+    "steps": [
+      "Find your favorite event planning pin on Pinterest and copy its link.",
+      "Paste the copied link into PinFlow's download field.",
+      "Hit the download button to keep your party inspiration handy."
+    ],
+    "faq": [
+      {
+        "q": "Can I save Pinterest Story Pins for event ideas?",
+        "a": "Yes, PinFlow supports downloading standard videos, Story Pins, GIFs, and images."
+      },
+      {
+        "q": "Do I need to install an app to use PinFlow?",
+        "a": "No installation is needed. PinFlow works directly in your web browser on any device."
+      }
+    ],
+    "createdAt": "2026-12-12T06:48:02.263Z"
   }
 ]
