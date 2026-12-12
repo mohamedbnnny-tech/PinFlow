@@ -1,81 +1,89 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { ArrowUpRight, Crown, Sparkles } from 'lucide-react';
 import { useSpecularPointer } from '@/hooks/useSpecularPointer';
 import { buildCpaLockerUrl, monetizationConfig } from '@/lib/monetization';
 import { useConsent } from '@/hooks/useConsent';
 import { useI18n } from '@/hooks/useI18n';
 
-const BANNER_WIDTH = 728;
-const BANNER_HEIGHT = 90;
+const LEADERBOARD_WIDTH = 728;
+const LEADERBOARD_HEIGHT = 90;
+const MREC_WIDTH = 300;
+const MREC_HEIGHT = 250;
 
-/**
- * Dedicated Liquid Glass "SPONSORED" display banner below the downloader box.
- * Always requests 728x90 in atOptions (never 320x50), scales proportionally
- * inside an overflow-hidden wrapper for edge-to-edge mobile rendering, and
- * loads third-party ad scripts only when advertising consent is granted.
- */
-export function AdsterraDisplayBanner() {
-  const { consent, openPreferences } = useConsent();
-  const { t } = useI18n();
-  const { ref: cardRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLElement>();
-  const measureRef = useRef<HTMLDivElement>(null);
-  const [containerWidth, setContainerWidth] = useState<number>(BANNER_WIDTH);
-
-  const bannerKey = monetizationConfig.ADSTERRA_BANNER_KEY.trim();
-  const canLoadAds = consent.advertising && Boolean(bannerKey);
-
-  useEffect(() => {
-    const el = measureRef.current;
-    if (!el) return;
-
-    const updateWidth = () => {
-      const nextWidth = el.clientWidth;
-      if (nextWidth > 0) setContainerWidth(nextWidth);
-    };
-
-    updateWidth();
-
-    if (typeof ResizeObserver !== 'undefined') {
-      const ro = new ResizeObserver(updateWidth);
-      ro.observe(el);
-      return () => ro.disconnect();
-    }
-
-    window.addEventListener('resize', updateWidth);
-    return () => window.removeEventListener('resize', updateWidth);
-  }, []);
-
-  const scale = useMemo(() => {
-    if (containerWidth <= 0) return 1;
-    return Math.min(1, containerWidth / BANNER_WIDTH);
-  }, [containerWidth]);
-
-  const scaledHeight = Math.max(1, Math.round(BANNER_HEIGHT * scale));
-  const scaledWidth = Math.min(BANNER_WIDTH, Math.max(1, Math.round(BANNER_WIDTH * scale)));
-
-  const bannerSrcDoc = useMemo(() => {
-    if (!canLoadAds) return '';
-    const safeKey = bannerKey.replace(/[^a-zA-Z0-9_-]/g, '');
-    return `<!doctype html>
+function buildHighPerfSrcDoc(key: string, width: number, height: number): string {
+  const safeKey = key.replace(/[^a-zA-Z0-9_-]/g, '');
+  return `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <style>html,body{margin:0;padding:0;width:728px;height:90px;overflow:hidden;background:transparent;}</style>
+    <style>html,body{margin:0;padding:0;width:${width}px;height:${height}px;overflow:hidden;background:transparent;}</style>
   </head>
   <body>
     <script type="text/javascript">
       atOptions = {
         'key': '${safeKey}',
         'format': 'iframe',
-        'height': 90,
-        'width': 728,
+        'height': ${height},
+        'width': ${width},
         'params': {}
       };
     </script>
     <script type="text/javascript" src="https://www.highperformanceformat.com/${safeKey}/invoke.js"></script>
   </body>
 </html>`;
-  }, [bannerKey, canLoadAds]);
+}
+
+/**
+ * Slot 1 & Slot 5: Responsive 728x90 Adsterra Leaderboard.
+ * Always requests 728x90 inside an isolated iframe, wrapped in a fixed-height
+ * responsive scaling container with zero horizontal scroll on mobile.
+ */
+export function AdsterraLeaderboardSlot({
+  slotId,
+  className = '',
+}: {
+  slotId: 'hero-top' | 'bottom';
+  className?: string;
+}) {
+  const { consent, openPreferences } = useConsent();
+  const { t } = useI18n();
+  const { ref: cardRef, onPointerMove, onPointerLeave } = useSpecularPointer<HTMLElement>();
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  const bannerKey = monetizationConfig.ADSTERRA_BANNER_KEY.trim();
+  const canLoadAds = consent.advertising && Boolean(bannerKey);
+
+  const bannerSrcDoc = useMemo(
+    () => (canLoadAds ? buildHighPerfSrcDoc(bannerKey, LEADERBOARD_WIDTH, LEADERBOARD_HEIGHT) : ''),
+    [bannerKey, canLoadAds]
+  );
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    // Clear previous DOM nodes inside useEffect for React StrictMode safety
+    container.innerHTML = '';
+    if (!canLoadAds) return;
+
+    const iframe = document.createElement('iframe');
+    iframe.title = `Sponsored 728x90 Banner (${slotId})`;
+    iframe.width = String(LEADERBOARD_WIDTH);
+    iframe.height = String(LEADERBOARD_HEIGHT);
+    iframe.scrolling = 'no';
+    iframe.setAttribute(
+      'sandbox',
+      'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation'
+    );
+    iframe.className = 'block h-[90px] w-[728px] border-0';
+    iframe.srcdoc = bannerSrcDoc;
+
+    container.appendChild(iframe);
+
+    return () => {
+      container.innerHTML = '';
+    };
+  }, [bannerSrcDoc, canLoadAds, slotId]);
 
   return (
     <aside
@@ -83,40 +91,23 @@ export function AdsterraDisplayBanner() {
       onPointerMove={onPointerMove}
       onPointerLeave={onPointerLeave}
       aria-label="Sponsored display banner"
-      className="liquid-glass liquid-specular mx-auto mt-6 w-full max-w-[784px] rounded-3xl px-3 py-3 sm:px-6 sm:py-3.5 text-center"
+      data-ad-slot={slotId}
+      className={`my-4 mx-auto w-full max-w-[784px] text-center ${className}`}
     >
-      <span className="mb-2 block text-[10px] font-bold tracking-[0.22em] text-ink-muted uppercase">
-        {t.monetization.sponsored}
-      </span>
+      <div className="liquid-glass liquid-specular rounded-3xl px-2 py-2.5 sm:px-5 sm:py-3">
+        <span className="mb-1.5 block text-[10px] font-bold tracking-[0.22em] text-ink-muted uppercase">
+          {t.monetization.sponsored}
+        </span>
 
-      <div ref={measureRef} className="mx-auto w-full max-w-[728px]">
-        <div
-          className="relative mx-auto overflow-hidden rounded-2xl border border-black/5 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.03]"
-          style={{
-            width: `${scaledWidth}px`,
-            height: `${scaledHeight}px`,
-          }}
-        >
-          <div
-            style={{
-              width: `${BANNER_WIDTH}px`,
-              height: `${BANNER_HEIGHT}px`,
-              transform: `scale(${scale})`,
-              transformOrigin: 'top left',
-            }}
-          >
+        <div className="w-full overflow-hidden flex justify-center items-center h-[46px] sm:h-[70px] md:h-[96px]">
+          <div className="scale-[0.44] sm:scale-[0.75] md:scale-100 origin-center shrink-0">
             {canLoadAds ? (
-              <iframe
-                title="Sponsored Banner"
-                srcDoc={bannerSrcDoc}
-                width={BANNER_WIDTH}
-                height={BANNER_HEIGHT}
-                scrolling="no"
-                sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation"
-                className="block h-[90px] w-[728px] border-0"
+              <div
+                ref={containerRef}
+                className="w-[728px] h-[90px] overflow-hidden rounded-2xl border border-black/5 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.03]"
               />
             ) : (
-              <div className="flex h-[90px] w-[728px] items-center justify-center gap-3 px-4 text-xs font-medium text-ink-muted">
+              <div className="flex h-[90px] w-[728px] items-center justify-center gap-3 rounded-2xl border border-black/5 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.03] px-4 text-sm font-medium text-ink-muted">
                 <span>{t.monetization.bannerPaused}</span>
                 <button
                   type="button"
@@ -135,8 +126,8 @@ export function AdsterraDisplayBanner() {
 }
 
 /**
- * Gold VIP 4K · Original Quality Unlock CTA wired to CPA_LOCKER_BASE_URL,
- * forwarding any ?ref= query parameter (or consented attribution) as &aff_sub4=.
+ * Slot 2: Gold VIP 4K · Original Quality Unlock CTA wired to CPA_LOCKER_BASE_URL,
+ * forwarding any ?ref= query parameter or stored saveall_ref_code as &aff_sub4=.
  */
 export function GoldVipUnlockButton({ className = '' }: { className?: string }) {
   const { consent } = useConsent();
@@ -179,9 +170,78 @@ export function GoldVipUnlockButton({ className = '' }: { className?: string }) 
 }
 
 /**
- * Adsterra Native Banner container (#container-${ADSTERRA_NATIVE_KEY})
- * rendered cleanly below the instructions section and gated by advertising consent.
- * Clears previous DOM nodes on unmount/re-mount for React StrictMode safety.
+ * Slot 3: Result Card Medium Rectangle (300x250).
+ * Centered immediately below the Gold VIP button inside the download result card.
+ */
+export function AdsterraMediumRectangle() {
+  const { consent, openPreferences } = useConsent();
+  const { t } = useI18n();
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  const bannerKey = monetizationConfig.ADSTERRA_BANNER_KEY.trim();
+  const canLoadAds = consent.advertising && Boolean(bannerKey);
+
+  const rectSrcDoc = useMemo(
+    () => (canLoadAds ? buildHighPerfSrcDoc(bannerKey, MREC_WIDTH, MREC_HEIGHT) : ''),
+    [bannerKey, canLoadAds]
+  );
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    container.innerHTML = '';
+    if (!canLoadAds) return;
+
+    const iframe = document.createElement('iframe');
+    iframe.title = 'Sponsored 300x250 Banner';
+    iframe.width = String(MREC_WIDTH);
+    iframe.height = String(MREC_HEIGHT);
+    iframe.scrolling = 'no';
+    iframe.setAttribute(
+      'sandbox',
+      'allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation'
+    );
+    iframe.className = 'block h-[250px] w-[300px] border-0';
+    iframe.srcdoc = rectSrcDoc;
+
+    container.appendChild(iframe);
+
+    return () => {
+      container.innerHTML = '';
+    };
+  }, [rectSrcDoc, canLoadAds]);
+
+  return (
+    <div
+      data-ad-slot="result-mrec"
+      aria-label="Sponsored recommendation"
+      className="w-[300px] min-h-[250px] mx-auto mt-4 flex flex-col items-center justify-center rounded-2xl border border-black/5 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.03] overflow-hidden text-center"
+    >
+      {canLoadAds ? (
+        <div ref={containerRef} className="w-[300px] h-[250px]" />
+      ) : (
+        <div className="flex h-[250px] w-[300px] flex-col items-center justify-center gap-2 px-4 text-xs text-ink-muted">
+          <span className="text-[10px] font-bold tracking-[0.22em] uppercase">
+            {t.monetization.sponsored}
+          </span>
+          <p>{t.monetization.nativePaused}</p>
+          <button
+            type="button"
+            onClick={openPreferences}
+            className="font-semibold text-brand dark:text-brand-soft underline underline-offset-2"
+          >
+            {t.monetization.managePrefs}
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/**
+ * Slot 4: Mid-Page Adsterra Native Banner container (#container-${ADSTERRA_NATIVE_KEY})
+ * placed directly between the main download tool and the Features / How to Use / FAQ sections.
  */
 export function AdsterraNativeBanner() {
   const { consent, openPreferences } = useConsent();
@@ -200,7 +260,7 @@ export function AdsterraNativeBanner() {
     if (!host || !containerEl) return;
 
     // StrictMode-safe cleanup of previous hydrated ad nodes before injecting script
-    containerEl.replaceChildren();
+    containerEl.innerHTML = '';
     if (!canLoadAds) return;
 
     const existingScripts = host.querySelectorAll<HTMLScriptElement>(
@@ -218,25 +278,26 @@ export function AdsterraNativeBanner() {
 
     return () => {
       script.remove();
-      containerEl.replaceChildren();
+      containerEl.innerHTML = '';
     };
   }, [nativeKey, canLoadAds]);
 
   return (
     <aside
       aria-label="Sponsored recommendations"
-      className="mx-auto mt-10 max-w-6xl px-4 sm:px-6"
+      data-ad-slot="mid-native"
+      className="mx-auto my-6 max-w-6xl px-4 sm:px-6"
     >
       <div
         ref={cardRef}
         onPointerMove={onPointerMove}
         onPointerLeave={onPointerLeave}
-        className="liquid-glass liquid-specular rounded-3xl p-4 sm:p-6"
+        className="liquid-glass liquid-specular rounded-3xl p-4 sm:p-5"
       >
-        <span className="mb-3 block text-center text-[10px] font-bold tracking-[0.22em] text-ink-muted uppercase">
+        <span className="mb-2 block text-center text-[10px] font-bold tracking-[0.22em] text-ink-muted uppercase">
           {t.monetization.sponsored}
         </span>
-        <div ref={hostRef} className="min-h-[68px] w-full">
+        <div ref={hostRef} className="min-h-[90px] w-full flex flex-col justify-center">
           <div ref={containerRef} id={containerId} className="w-full" />
           {!canLoadAds && (
             <p className="py-4 text-center text-xs text-ink-muted">
@@ -257,7 +318,7 @@ export function AdsterraNativeBanner() {
 }
 
 /**
- * Sleek bottom affiliate card linked to SYSTEME_REFERRAL_URL.
+ * Slot 5 Partner Card: Compact single-row Systeme.io card linked to SYSTEME_REFERRAL_URL.
  */
 export function SystemeAffiliateCard() {
   const { t } = useI18n();
@@ -267,24 +328,27 @@ export function SystemeAffiliateCard() {
   return (
     <section
       aria-label="Creator automation toolkit"
-      className="mx-auto mt-20 max-w-6xl px-4 sm:px-6"
+      data-ad-slot="systeme-partner"
+      className="mx-auto mt-4 max-w-6xl px-4 sm:px-6"
     >
       <div
         ref={cardRef}
         onPointerMove={onPointerMove}
         onPointerLeave={onPointerLeave}
-        className="liquid-glass liquid-specular liquid-glass-refract glass-hover-lift rounded-4xl p-6 sm:p-8"
+        className="liquid-glass liquid-specular liquid-glass-refract glass-hover-lift rounded-3xl px-5 py-4 sm:px-6"
       >
-        <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
-          <div className="max-w-2xl">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-brand/25 dark:border-brand-soft/30 bg-brand/10 dark:bg-brand/20 px-3 py-1 text-[11px] font-bold tracking-wide text-brand dark:text-brand-soft uppercase">
-              <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-              {t.monetization.partnerBadge}
-            </span>
-            <h2 className="mt-3 text-xl font-extrabold tracking-tighter text-ink sm:text-2xl">
-              {t.monetization.systemeTitle}
-            </h2>
-            <p className="mt-2 text-sm leading-relaxed text-ink-muted">
+        <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col gap-1 min-w-0">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-flex items-center gap-1 rounded-full border border-brand/25 dark:border-brand-soft/30 bg-brand/10 dark:bg-brand/20 px-2.5 py-0.5 text-[10px] font-bold tracking-wide text-brand dark:text-brand-soft uppercase">
+                <Sparkles className="h-3 w-3" aria-hidden="true" />
+                {t.monetization.partnerBadge}
+              </span>
+              <h2 className="text-sm sm:text-base font-extrabold tracking-tight text-ink">
+                {t.monetization.systemeTitle}
+              </h2>
+            </div>
+            <p className="text-xs text-ink-muted truncate sm:whitespace-normal">
               {t.monetization.systemeDesc}
             </p>
           </div>
@@ -294,7 +358,7 @@ export function SystemeAffiliateCard() {
               href={referralUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-pin-primary w-full px-6 text-sm whitespace-nowrap md:w-auto"
+              className="btn-pin-primary min-h-[42px] w-full px-5 text-xs sm:text-sm whitespace-nowrap sm:w-auto"
             >
               <span>{t.monetization.systemeCta}</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />

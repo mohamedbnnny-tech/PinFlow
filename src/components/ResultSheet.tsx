@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type TouchEvent, type PointerEvent } from 
 import { Check, CheckCircle2, Copy, Download, ExternalLink, X } from 'lucide-react';
 import { useSpecularPointer } from '@/hooks/useSpecularPointer';
 import { useI18n } from '@/hooks/useI18n';
-import { GoldVipUnlockButton } from '@/components/MonetizationSlots';
+import { AdsterraMediumRectangle, GoldVipUnlockButton } from '@/components/MonetizationSlots';
 
 interface ResultSheetProps {
   open: boolean;
@@ -13,7 +13,8 @@ interface ResultSheetProps {
 }
 
 /**
- * Draggable iOS Liquid Glass bottom sheet for PinFlow download results and options.
+ * Draggable iOS Liquid Glass download result card for PinFlow:
+ * Standard MP4/HD buttons -> Slot 2 (Gold VIP 4K) -> Slot 3 (300x250 Medium Rectangle).
  */
 export default function ResultSheet({
   open,
@@ -108,7 +109,7 @@ export default function ResultSheet({
           transform: `translateY(${dragY}px)`,
           transition: dragging ? 'none' : 'transform 0.32s cubic-bezier(0.22, 1, 0.36, 1)',
         }}
-        className="liquid-glass liquid-specular liquid-glass-refract relative z-10 w-full max-w-lg rounded-t-4xl sm:rounded-4xl px-5 pt-3 pb-safe sm:p-7"
+        className="liquid-glass liquid-specular liquid-glass-refract relative z-10 max-h-[92vh] w-full max-w-lg overflow-y-auto rounded-t-4xl sm:rounded-4xl px-5 pt-3 pb-safe sm:p-7"
       >
         {/* Draggable grab handle */}
         <div
@@ -157,6 +158,7 @@ export default function ResultSheet({
         </div>
 
         <div className="mt-6 flex flex-col gap-3">
+          {/* Standard MP4 / HD Download Buttons */}
           <button
             type="button"
             onClick={onDownload}
@@ -165,8 +167,6 @@ export default function ResultSheet({
             <Download className="h-4 w-4" />
             {t.resultSheet.downloadBtn}
           </button>
-
-          <GoldVipUnlockButton className="w-full" />
 
           <div className="grid grid-cols-2 gap-3">
             <a
@@ -197,6 +197,12 @@ export default function ResultSheet({
               )}
             </button>
           </div>
+
+          {/* Slot 2: Gold VIP 4K Unlock directly beneath standard MP4/HD buttons */}
+          <GoldVipUnlockButton className="w-full" />
+
+          {/* Slot 3: Medium Rectangle (300x250) centered immediately below Gold VIP button */}
+          <AdsterraMediumRectangle />
         </div>
       </div>
     </div>

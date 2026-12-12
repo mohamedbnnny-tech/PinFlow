@@ -87,6 +87,8 @@ export interface Translations {
     video: string;
     devices: string;
     tips: string;
+    viewAllGuides: string;
+    showLessGuides: string;
   };
   monetization: {
     sponsored: string;
@@ -256,6 +258,8 @@ export const TRANSLATIONS: Record<LocaleCode, Translations> = {
       video: 'Video',
       devices: 'Devices',
       tips: 'Tips',
+      viewAllGuides: 'View All Guides (+)',
+      showLessGuides: 'Show Less',
     },
     monetization: {
       sponsored: 'SPONSORED',
@@ -424,6 +428,8 @@ export const TRANSLATIONS: Record<LocaleCode, Translations> = {
       video: 'Vidéo',
       devices: 'Appareils',
       tips: 'Astuces',
+      viewAllGuides: 'Voir tous les guides (+)',
+      showLessGuides: 'Afficher moins',
     },
     monetization: {
       sponsored: 'SPONSORISÉ',
@@ -592,6 +598,8 @@ export const TRANSLATIONS: Record<LocaleCode, Translations> = {
       video: 'Video',
       devices: 'Dispositivos',
       tips: 'Consejos',
+      viewAllGuides: 'Ver todas las guías (+)',
+      showLessGuides: 'Mostrar menos',
     },
     monetization: {
       sponsored: 'PATROCINADO',
@@ -759,6 +767,8 @@ export const TRANSLATIONS: Record<LocaleCode, Translations> = {
       video: 'فيديو',
       devices: 'الأجهزة',
       tips: 'نصائح',
+      viewAllGuides: 'عرض كل الشروحات (+)',
+      showLessGuides: 'عرض أقل',
     },
     monetization: {
       sponsored: 'إعلان ممول',
@@ -926,6 +936,8 @@ export const TRANSLATIONS: Record<LocaleCode, Translations> = {
       video: 'Vídeo',
       devices: 'Dispositivos',
       tips: 'Dicas',
+      viewAllGuides: 'Ver todos os guias (+)',
+      showLessGuides: 'Mostrar menos',
     },
     monetization: {
       sponsored: 'PATROCINADO',

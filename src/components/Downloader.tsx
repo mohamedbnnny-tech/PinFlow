@@ -11,7 +11,7 @@ import { useSpecularPointer } from '@/hooks/useSpecularPointer';
 import { useI18n } from '@/hooks/useI18n';
 import SegmentedControl, { type SegmentOption } from '@/components/SegmentedControl';
 import ResultSheet from '@/components/ResultSheet';
-import { GoldVipUnlockButton } from '@/components/MonetizationSlots';
+import { AdsterraMediumRectangle, GoldVipUnlockButton } from '@/components/MonetizationSlots';
 import { sanitizeAndValidatePinUrl } from '@/lib/urlUtils';
 
 type Status = 'idle' | 'loading' | 'success' | 'error';
@@ -260,45 +260,52 @@ export default function Downloader() {
           </p>
         )}
 
-        {/* Clear Inline Success State (green semantic status + icon + text; pairs with ResultSheet) */}
+        {/* Clear Inline Result Card (standard MP4/HD buttons + Slot 2 Gold VIP + Slot 3 300x250) */}
         {status === 'success' && (
-          <div className="mt-5 flex flex-col gap-3 rounded-3xl border border-black/10 dark:border-white/15 bg-black/[0.03] dark:bg-white/[0.04] p-4 sm:flex-row sm:items-center sm:justify-between">
-            <div className="flex items-center gap-3 min-w-0">
-              <span className="status-success-badge flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl">
-                <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
-              </span>
-              <div className="min-w-0">
-                <p className="truncate text-sm font-bold text-ink">{t.downloader.readyTitle}</p>
-                <p className="truncate text-xs text-ink-muted">{t.downloader.readySubtitle}</p>
+          <div
+            data-testid="download-result-card"
+            className="mt-5 flex flex-col gap-4 rounded-3xl border border-black/10 dark:border-white/15 bg-black/[0.03] dark:bg-white/[0.04] p-4 sm:p-5"
+          >
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-center gap-3 min-w-0">
+                <span className="status-success-badge flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl">
+                  <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <p className="truncate text-sm font-bold text-ink">{t.downloader.readyTitle}</p>
+                  <p className="truncate text-xs text-ink-muted">{t.downloader.readySubtitle}</p>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={handleDownload}
+                  className="btn-pin-primary px-5 text-xs sm:text-sm whitespace-nowrap"
+                >
+                  <Download className="h-4 w-4" />
+                  {t.downloader.saveVideo}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSheetOpen(true)}
+                  aria-label={t.downloader.options}
+                  className="glass-pill-btn px-3.5 text-xs font-semibold text-ink"
+                >
+                  <SlidersHorizontal className="h-4 w-4" />
+                  <span className="hidden sm:inline">{t.downloader.options}</span>
+                </button>
               </div>
             </div>
 
-            <div className="flex items-center gap-2 shrink-0">
-              <button
-                type="button"
-                onClick={handleDownload}
-                className="btn-pin-primary px-5 text-xs sm:text-sm whitespace-nowrap"
-              >
-                <Download className="h-4 w-4" />
-                {t.downloader.saveVideo}
-              </button>
-              <button
-                type="button"
-                onClick={() => setSheetOpen(true)}
-                aria-label={t.downloader.options}
-                className="glass-pill-btn px-3.5 text-xs font-semibold text-ink"
-              >
-                <SlidersHorizontal className="h-4 w-4" />
-                <span className="hidden sm:inline">{t.downloader.options}</span>
-              </button>
+            {/* Slot 2: Gold VIP 4K Unlock directly beneath standard download buttons */}
+            <div className="border-t border-black/5 dark:border-white/10 pt-3">
+              <GoldVipUnlockButton className="w-full" />
+              {/* Slot 3: Result Card Medium Rectangle (300x250) centered below Gold VIP */}
+              {!sheetOpen && <AdsterraMediumRectangle />}
             </div>
           </div>
         )}
-
-        <div className="mt-4 flex flex-col items-center justify-between gap-2.5 border-t border-black/5 dark:border-white/10 pt-4 sm:flex-row">
-          <p className="text-xs text-ink-muted">{t.downloader.vipCaption}</p>
-          <GoldVipUnlockButton className="w-full sm:w-auto" />
-        </div>
       </form>
 
       {/* Non-Affiliation & Fair-Use Disclaimer directly below the download box */}

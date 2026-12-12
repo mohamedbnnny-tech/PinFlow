@@ -37,7 +37,15 @@ export function readStoredReferral(): string {
       localStorage.getItem(REFERRAL_STORAGE_KEY) ||
       localStorage.getItem(LEGACY_REFERRAL_STORAGE_KEY);
     if (!raw) return '';
-    const parsed = JSON.parse(raw) as Partial<StoredReferral>;
+
+    const trimmed = raw.trim();
+    if (!trimmed) return '';
+
+    if (!trimmed.startsWith('{')) {
+      return trimmed;
+    }
+
+    const parsed = JSON.parse(trimmed) as Partial<StoredReferral>;
     if (!parsed.ref || typeof parsed.expiresAt !== 'number' || Date.now() > parsed.expiresAt) {
       localStorage.removeItem(REFERRAL_STORAGE_KEY);
       localStorage.removeItem(LEGACY_REFERRAL_STORAGE_KEY);

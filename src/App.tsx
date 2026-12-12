@@ -11,7 +11,11 @@ import MobileTabBar from '@/components/MobileTabBar';
 import { PinFlowWordmarkLockup } from '@/components/PinFlowLogo';
 import { ChromiumRefractionFilter } from '@/components/LiquidGlass';
 import { HeaderInstallButton, InstallAppBanner, InstallGuideDialog } from '@/components/InstallPrompts';
-import { AdsterraDisplayBanner, AdsterraNativeBanner, SystemeAffiliateCard } from '@/components/MonetizationSlots';
+import {
+  AdsterraLeaderboardSlot,
+  AdsterraNativeBanner,
+  SystemeAffiliateCard,
+} from '@/components/MonetizationSlots';
 import CookieConsentBanner from '@/components/CookieConsentBanner';
 import LegalModalRouter from '@/components/LegalPages';
 import { useI18n } from '@/hooks/useI18n';
@@ -29,7 +33,7 @@ export default function App() {
 
       <main className="relative z-10 flex-1">
         {/* Cinematic Hero Section */}
-        <section className="mx-auto max-w-4xl px-4 pt-10 pb-6 text-center sm:px-6 sm:pt-16 sm:pb-8">
+        <section className="mx-auto max-w-4xl px-4 pt-10 pb-2 text-center sm:px-6 sm:pt-16 sm:pb-3">
           <div className="relative mx-auto mb-5 flex justify-center">
             <div
               aria-hidden="true"
@@ -59,22 +63,30 @@ export default function App() {
           </p>
         </section>
 
-        {/* Primary Action: URL Input + Download Button */}
+        {/* Slot 1: Top Hero Leaderboard (728x90) strictly below hero subtitle and above URL input box */}
+        <div className="mx-auto max-w-4xl px-4 sm:px-6">
+          <AdsterraLeaderboardSlot slotId="hero-top" />
+        </div>
+
+        {/* Primary Action: URL Input + Download Button (includes Slot 2 & Slot 3 inside result card) */}
         <section className="mx-auto max-w-3xl px-4 sm:px-6">
           <Downloader />
         </section>
 
-        <div className="mx-auto max-w-4xl px-4 sm:px-6">
-          <AdsterraDisplayBanner />
-        </div>
-
         <InstallAppBanner />
+
+        {/* Slot 4: Mid-Page Native Ad Container between download tool and How to Use / FAQ */}
+        <AdsterraNativeBanner />
 
         <Features />
         <HowItWorks />
-        <AdsterraNativeBanner />
         <FaqSection />
         <GuidesSection />
+
+        {/* Slot 5: Bottom Leaderboard (728x90) immediately above Footer + compact Systeme.io Card */}
+        <div className="mx-auto mt-16 max-w-4xl px-4 sm:px-6">
+          <AdsterraLeaderboardSlot slotId="bottom" />
+        </div>
         <SystemeAffiliateCard />
       </main>
 
