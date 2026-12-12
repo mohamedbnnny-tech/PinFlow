@@ -3632,5 +3632,49 @@
       }
     ],
     "createdAt": "2026-12-12T22:43:14.749Z"
+  },
+  {
+    "slug": "download-pinterest-fashion-lookbook-videos-pinflow",
+    "title": "Download Pinterest Fashion Lookbook Videos | PinFlow",
+    "h1": "Save Pinterest Fashion Lookbooks & Outfit Videos Instantly",
+    "description": "Download trendy fashion lookbooks, outfit reels, and style clips from Pinterest for free with PinFlow. Fast, high-definition, and watermark-free.",
+    "steps": [
+      "Copy the URL of the Pinterest fashion video or lookbook pin.",
+      "Paste the link into the PinFlow input box above.",
+      "Click download to save the HD video directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download outfit videos from Pinterest in HD?",
+        "a": "Yes! PinFlow lets you save high-definition fashion clips and styling reels directly to your device without quality loss."
+      },
+      {
+        "q": "Is PinFlow free to use for saving fashion moodboards?",
+        "a": "Completely free. You can download as many fashion lookbooks, videos, and images as you need without hidden fees."
+      }
+    ],
+    "createdAt": "2026-12-12T23:44:04.246Z"
+  },
+  {
+    "slug": "download-pinterest-quick-dinner-recipes-pinflow",
+    "title": "Download Pinterest Quick Dinner Recipes | PinFlow",
+    "h1": "Save Pinterest Quick Dinner Recipes & Cooking Videos",
+    "description": "Quickly download step-by-step cooking videos and easy dinner recipe pins from Pinterest with PinFlow. Save your favorite culinary ideas offline.",
+    "steps": [
+      "Copy the link of the Pinterest dinner recipe video.",
+      "Paste the copied URL into the PinFlow downloader field.",
+      "Hit the download button to keep the recipe video handy offline."
+    ],
+    "faq": [
+      {
+        "q": "Can I save meal prep and cooking videos to my phone?",
+        "a": "Yes, PinFlow is fully optimized for mobile and desktop, making it easy to save recipes to your phone for kitchen use."
+      },
+      {
+        "q": "Do I need to install any software to use PinFlow?",
+        "a": "No installation is required. PinFlow runs entirely in your web browser for quick and safe media downloads."
+      }
+    ],
+    "createdAt": "2026-12-12T23:44:04.246Z"
   }
 ]
