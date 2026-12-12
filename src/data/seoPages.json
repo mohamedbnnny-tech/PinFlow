@@ -3368,5 +3368,49 @@
       }
     ],
     "createdAt": "2026-12-12T12:41:12.085Z"
+  },
+  {
+    "slug": "download-pinterest-pottery-and-ceramics-videos",
+    "title": "Download Pottery Videos from Pinterest | PinFlow",
+    "h1": "Free Pinterest Pottery & Ceramic Art Video Downloader",
+    "description": "Save Pinterest pottery tutorials, ceramic throwing clips, and glazing guides in full HD with PinFlow. Fast, free, and no sign-up needed.",
+    "steps": [
+      "Copy the link to your favorite Pinterest pottery video or pin.",
+      "Paste the link into the PinFlow search field.",
+      "Click Download to save the MP4 or HD image directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download ceramic trimming and glazing videos in 1080p?",
+        "a": "Yes, PinFlow retrieves the highest available quality from Pinterest, including 1080p MP4 formats."
+      },
+      {
+        "q": "Does PinFlow require an account to download pottery pins?",
+        "a": "No account or registration is required. PinFlow is 100% free and works straight from your browser."
+      }
+    ],
+    "createdAt": "2026-12-12T14:07:37.784Z"
+  },
+  {
+    "slug": "download-pinterest-calligraphy-and-lettering-clips",
+    "title": "Download Pinterest Calligraphy Videos | PinFlow",
+    "h1": "Download Pinterest Hand Lettering & Calligraphy Clips",
+    "description": "Save hand lettering practice sheets, brush calligraphy videos, and typography ideas from Pinterest instantly with PinFlow in high definition.",
+    "steps": [
+      "Find and copy the URL of the calligraphy pin or video on Pinterest.",
+      "Paste the link into PinFlow's search box.",
+      "Select your preferred resolution and tap Download to save."
+    ],
+    "faq": [
+      {
+        "q": "Can I save lettering guides as high-resolution images?",
+        "a": "Yes, PinFlow lets you save both high-resolution images and HD video tutorials seamlessly."
+      },
+      {
+        "q": "Will saved Pinterest calligraphy videos contain watermarks?",
+        "a": "No, PinFlow extracts the original media file without adding any watermarks or extra compression."
+      }
+    ],
+    "createdAt": "2026-12-12T14:07:37.784Z"
   }
 ]
