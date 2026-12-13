@@ -3764,5 +3764,49 @@
       }
     ],
     "createdAt": "2026-12-13T02:39:25.110Z"
+  },
+  {
+    "slug": "download-pinterest-workout-and-stretching-clips",
+    "title": "Download Pinterest Workout Clips Free | PinFlow",
+    "h1": "Save Pinterest Fitness and Exercise Videos Instantly",
+    "description": "Download your favorite Pinterest workout routines, stretching guides, and fitness motivation clips for offline viewing with PinFlow.",
+    "steps": [
+      "Copy the URL of the Pinterest workout video or Pin.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click download to save your exercise clip instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download fitness videos from Pinterest to my phone?",
+        "a": "Yes, PinFlow works directly in your mobile browser so you can save workout clips to any smartphone or tablet."
+      },
+      {
+        "q": "Is it completely free to use PinFlow?",
+        "a": "Yes, PinFlow is a 100% free online tool with no hidden subscription fees or download limits."
+      }
+    ],
+    "createdAt": "2026-12-13T04:31:12.380Z"
+  },
+  {
+    "slug": "download-pinterest-pet-and-animal-videos",
+    "title": "Download Pinterest Cute Pet Videos | PinFlow",
+    "h1": "Save Funny Animal and Pet Pins from Pinterest",
+    "description": "Easily download heartwarming pet videos, animal care tips, and cute puppy clips from Pinterest using PinFlow's free online downloader.",
+    "steps": [
+      "Find the animal video or pet pin you want to save on Pinterest.",
+      "Copy the official link of the Pin.",
+      "Paste it into PinFlow and download your video in high definition."
+    ],
+    "faq": [
+      {
+        "q": "What video formats does PinFlow support?",
+        "a": "PinFlow primarily downloads videos in high-quality MP4 format, ensuring compatibility across all your devices."
+      },
+      {
+        "q": "Do I need to install any software to download pins?",
+        "a": "No installation is required. PinFlow runs entirely in your web browser for quick and easy saves."
+      }
+    ],
+    "createdAt": "2026-12-13T04:31:12.380Z"
   }
 ]
