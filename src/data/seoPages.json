@@ -4050,5 +4050,49 @@
       }
     ],
     "createdAt": "2026-12-13T14:09:44.162Z"
+  },
+  {
+    "slug": "download-pinterest-animation-and-motion-graphics-clips",
+    "title": "Download Pinterest Animation Clips | PinFlow",
+    "h1": "Save Motion Design & Animation Pins with PinFlow",
+    "description": "Download your favorite Pinterest animation and motion graphics clips in HD for free. Fast, high-quality video saver by PinFlow.",
+    "steps": [
+      "Copy the link of the Pinterest animation Pin",
+      "Paste the URL into the PinFlow downloader box",
+      "Click Download to save the video file instantly"
+    ],
+    "faq": [
+      {
+        "q": "Can I download motion graphics in HD?",
+        "a": "Yes, PinFlow lets you save high-definition video clips directly from Pinterest pins."
+      },
+      {
+        "q": "Is this downloader completely free?",
+        "a": "Yes, PinFlow is 100% free with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-13T15:33:57.777Z"
+  },
+  {
+    "slug": "download-pinterest-bujo-and-stationery-videos",
+    "title": "Download Pinterest Stationery Videos | PinFlow",
+    "h1": "Save Bullet Journal & Stationery Pins with PinFlow",
+    "description": "Quickly download Pinterest bullet journal setups, stationery reviews, and pen test videos using PinFlow's free online saver.",
+    "steps": [
+      "Copy the target Pinterest stationery Pin URL",
+      "Paste the copied link into PinFlow",
+      "Hit the download button to grab your MP4 video"
+    ],
+    "faq": [
+      {
+        "q": "Can I save Idea Pins with multiple pages?",
+        "a": "Yes, PinFlow supports downloading multi-page Story Pins and video formats seamlessly."
+      },
+      {
+        "q": "Do I need to install any app to download?",
+        "a": "No installation is required; PinFlow works directly in your web browser."
+      }
+    ],
+    "createdAt": "2026-12-13T15:33:57.777Z"
   }
 ]
