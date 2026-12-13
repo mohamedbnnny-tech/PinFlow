@@ -4006,5 +4006,49 @@
       }
     ],
     "createdAt": "2026-12-13T12:46:05.976Z"
+  },
+  {
+    "slug": "download-pinterest-baking-recipes-and-dessert-pins",
+    "title": "Download Pinterest Baking & Dessert Pins | PinFlow",
+    "h1": "Save Pinterest Baking Videos and Dessert Inspiration",
+    "description": "Quickly download Pinterest baking recipes, pastry tutorials, and dessert videos in HD with PinFlow. Free, fast, and no registration required.",
+    "steps": [
+      "Copy the URL of your favorite Pinterest baking or dessert pin.",
+      "Paste the link into the PinFlow input box above.",
+      "Click download to save the HD video or image instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download baking tutorial videos from Pinterest?",
+        "a": "Yes! PinFlow allows you to save any Pinterest video or Story Pin directly to your device in high definition."
+      },
+      {
+        "q": "Is this Pinterest downloader free to use?",
+        "a": "Completely free with no hidden fees, subscriptions, or account sign-ups required."
+      }
+    ],
+    "createdAt": "2026-12-13T14:09:44.162Z"
+  },
+  {
+    "slug": "download-pinterest-gardening-and-landscape-pins",
+    "title": "Download Pinterest Gardening & Landscape Pins | PinFlow",
+    "h1": "Save Pinterest Gardening Videos and Landscape Ideas",
+    "description": "Easily download Pinterest gardening guides, landscape design reels, and plant care clips in HD with PinFlow. Free online downloader.",
+    "steps": [
+      "Copy the link of the Pinterest gardening or landscape pin.",
+      "Paste the copied link into PinFlow's search field.",
+      "Hit the download button to save your media file immediately."
+    ],
+    "faq": [
+      {
+        "q": "What types of Pinterest files can I download?",
+        "a": "PinFlow supports downloading standard images, high-definition videos, GIFs, and multi-page Story Pins."
+      },
+      {
+        "q": "Does PinFlow work on mobile phones?",
+        "a": "Yes, PinFlow is fully optimized for smartphones, tablets, and desktop computers without installing any app."
+      }
+    ],
+    "createdAt": "2026-12-13T14:09:44.162Z"
   }
 ]
