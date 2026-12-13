@@ -3896,5 +3896,27 @@
       }
     ],
     "createdAt": "2026-12-13T08:53:11.114Z"
+  },
+  {
+    "slug": "download-pinterest-wedding-planning-and-decor-videos-pinflow",
+    "title": "Save Pinterest Wedding Videos & Ideas - PinFlow",
+    "h1": "Download Pinterest Wedding Inspiration Videos & Reels",
+    "description": "Download Pinterest wedding planning videos, decor reels, and dress inspirations in original HD quality using PinFlow. Free, instant, and secure.",
+    "steps": [
+      "Copy the URL of the Pinterest wedding video or idea pin.",
+      "Paste the link into the PinFlow input bar and tap Download.",
+      "Choose the video or image resolution and save to your device."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow download Pinterest wedding pins with audio?",
+        "a": "Yes, all Pinterest video pins are saved in MP4 format with their original audio track included."
+      },
+      {
+        "q": "Can I save wedding moodboard GIFs and photos too?",
+        "a": "PinFlow fully supports downloading videos, Story Pins, animated GIFs, and full-resolution images."
+      }
+    ],
+    "createdAt": "2026-12-13T10:18:18.185Z"
   }
 ]
