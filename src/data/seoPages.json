@@ -3720,5 +3720,49 @@
       }
     ],
     "createdAt": "2026-12-13T00:57:37.976Z"
+  },
+  {
+    "slug": "download-pinterest-home-organization-videos-pinflow",
+    "title": "Download Pinterest Home Organization Videos Free | PinFlow",
+    "h1": "Save Pinterest Home Organization & Storage Videos",
+    "description": "Easily download home organization and closet makeover videos from Pinterest in HD with PinFlow. Free, fast, and no registration required.",
+    "steps": [
+      "Copy the link to the Pinterest home organization video or pin.",
+      "Paste the URL into the search box on PinFlow.",
+      "Click the download button to save your HD video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow free to use for saving Pinterest videos?",
+        "a": "Yes, PinFlow is 100% free with unlimited downloads for all public Pinterest media."
+      },
+      {
+        "q": "Can I download organization clips on my phone?",
+        "a": "Yes, PinFlow works directly in the browser on iOS, Android, Mac, and Windows devices."
+      }
+    ],
+    "createdAt": "2026-12-13T02:39:25.110Z"
+  },
+  {
+    "slug": "download-pinterest-fitness-and-yoga-clips-pinflow",
+    "title": "Download Pinterest Fitness & Yoga Clips Free | PinFlow",
+    "h1": "Download Pinterest Yoga and Workout Clips Instantly",
+    "description": "Save your favorite fitness routines, yoga flows, and exercise clips from Pinterest to any device using PinFlow. Fast and 100% free.",
+    "steps": [
+      "Copy the URL of the Pinterest fitness or yoga video.",
+      "Paste the copied link into PinFlow's downloader bar.",
+      "Select your preferred resolution and download the clip."
+    ],
+    "faq": [
+      {
+        "q": "What formats are supported for downloads?",
+        "a": "PinFlow supports high-definition MP4 videos, GIFs, and high-resolution images from Pinterest."
+      },
+      {
+        "q": "Do I need to install an app to download yoga clips?",
+        "a": "No installation is required. PinFlow is an online web tool accessible from any browser."
+      }
+    ],
+    "createdAt": "2026-12-13T02:39:25.110Z"
   }
 ]
