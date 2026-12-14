@@ -4886,5 +4886,49 @@
       }
     ],
     "createdAt": "2026-12-14T19:49:16.767Z"
+  },
+  {
+    "slug": "download-pinterest-baking-and-pastry-videos",
+    "title": "Download Pinterest Baking Videos Free | PinFlow",
+    "h1": "Save Pinterest Baking & Pastry Videos Instantly",
+    "description": "Quickly download step-by-step baking videos, pastry tutorials, and dessert clips from Pinterest in HD with PinFlow's free online saver.",
+    "steps": [
+      "Copy the URL of your favorite Pinterest baking video or pastry tutorial.",
+      "Paste the copied link into the PinFlow downloader input box.",
+      "Click the download button to save the video file directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download baking videos from Pinterest to my phone?",
+        "a": "Yes, PinFlow works directly in your mobile browser without requiring any app installation."
+      },
+      {
+        "q": "Is it completely free to save Pinterest videos?",
+        "a": "Yes, PinFlow is 100% free with unlimited downloads for all your favorite recipe and baking clips."
+      }
+    ],
+    "createdAt": "2026-12-14T21:00:18.816Z"
+  },
+  {
+    "slug": "download-pinterest-makeup-and-cosmetic-pins",
+    "title": "Download Pinterest Makeup Videos & GIFs | PinFlow",
+    "h1": "Save Pinterest Makeup Tutorials and Cosmetic Clips",
+    "description": "Easily download makeup tutorials, beauty hacks, and cosmetic demonstration clips from Pinterest in high definition using PinFlow.",
+    "steps": [
+      "Find the Pinterest makeup tutorial or beauty GIF you want to keep.",
+      "Copy the pin's direct link from your browser or the Pinterest app.",
+      "Paste the link into PinFlow and download your video instantly."
+    ],
+    "faq": [
+      {
+        "q": "What formats can I download using PinFlow?",
+        "a": "PinFlow supports downloading MP4 videos, GIFs, Story Pins, and HD images from Pinterest."
+      },
+      {
+        "q": "Do I need an account to use PinFlow?",
+        "a": "No registration or login is required to download your favorite beauty and makeup pins."
+      }
+    ],
+    "createdAt": "2026-12-14T21:00:18.816Z"
   }
 ]
