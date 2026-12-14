@@ -4930,5 +4930,29 @@
       }
     ],
     "createdAt": "2026-12-14T21:00:18.816Z"
+  },
+  {
+    "slug": "download-pinterest-diy-craft-tutorials",
+    "title": "Download Pinterest DIY Craft Tutorials | PinFlow",
+    "h1": "Save Pinterest DIY Craft Videos and Maker Tutorials",
+    "description": "Easily download Pinterest DIY craft tutorials, handmade guides, and creative process videos with PinFlow. Fast, secure, and completely free.",
+    "steps": [
+      "Find the DIY craft video or tutorial pin you want to keep.",
+      "Copy the share link from Pinterest.",
+      "Paste it into PinFlow and download your video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save DIY video pins on my smartphone?",
+        "h": "",
+        "a": "Yes, PinFlow works directly in the mobile browser on both iOS and Android devices."
+      },
+      {
+        "q": "Do I need an account to download craft tutorials?",
+        "h": "",
+        "a": "No registration or login is needed. Just paste your link and download."
+      }
+    ],
+    "createdAt": "2026-12-14T21:59:33.420Z"
   }
 ]
