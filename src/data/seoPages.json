@@ -4446,5 +4446,49 @@
       }
     ],
     "createdAt": "2026-12-14T00:54:10.982Z"
+  },
+  {
+    "slug": "download-pinterest-yoga-and-mindfulness-clips",
+    "title": "Download Pinterest Yoga & Mindfulness Clips | PinFlow",
+    "h1": "Save Pinterest Yoga & Mindfulness Videos Instantly",
+    "description": "Download Pinterest yoga routines, meditation guides, and mindfulness clips for offline practice with PinFlow's free online downloader.",
+    "steps": [
+      "Copy the link to the Pinterest yoga or mindfulness pin.",
+      "Paste the URL into the PinFlow input box above.",
+      "Click download to save your favorite relaxation clip."
+    ],
+    "faq": [
+      {
+        "q": "Can I save yoga videos to my phone?",
+        "a": "Yes, PinFlow works on all mobile and desktop browsers without installing extra apps."
+      },
+      {
+        "q": "Is this Pinterest downloader free?",
+        "a": "Completely free with no hidden charges or limits on downloads."
+      }
+    ],
+    "createdAt": "2026-12-14T02:48:23.378Z"
+  },
+  {
+    "slug": "download-pinterest-modern-architecture-videos",
+    "title": "Download Pinterest Modern Architecture Videos | PinFlow",
+    "h1": "Save Pinterest Modern Architecture & House Tours",
+    "description": "Easily download stunning modern architecture videos, home tours, and exterior design clips from Pinterest using PinFlow.",
+    "steps": [
+      "Copy the Pinterest architecture pin link.",
+      "Paste it into the PinFlow downloader field.",
+      "Hit download to save the high-definition video."
+    ],
+    "faq": [
+      {
+        "q": "What video formats are supported?",
+        "a": "PinFlow saves videos in high-quality MP4 format for universal playback."
+      },
+      {
+        "q": "Do I need to create an account?",
+        "a": "No registration or login is required to use PinFlow."
+      }
+    ],
+    "createdAt": "2026-12-14T02:48:23.378Z"
   }
 ]
