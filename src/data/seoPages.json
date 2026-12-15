@@ -5440,5 +5440,49 @@
       }
     ],
     "createdAt": "2026-12-15T21:39:41.021Z"
+  },
+  {
+    "slug": "download-pinterest-houseplant-care-videos",
+    "title": "Download Houseplant Care Videos via PinFlow",
+    "h1": "Download Pinterest Houseplant Care Videos in HD",
+    "description": "Save houseplant care guides, watering routines, and repotting tutorials from Pinterest in high definition using PinFlow for free.",
+    "steps": [
+      "Copy the link of the Pinterest houseplant care video or pin.",
+      "Paste the URL into the PinFlow input bar.",
+      "Select your preferred HD quality and click download."
+    ],
+    "faq": [
+      {
+        "q": "Can I download Pinterest plant care clips with audio?",
+        "a": "Yes, PinFlow downloads full original audio alongside the MP4 video whenever available."
+      },
+      {
+        "q": "Is PinFlow free to use for saving gardening pins?",
+        "a": "PinFlow is completely free with no registration or download caps required."
+      }
+    ],
+    "createdAt": "2026-12-15T22:57:43.787Z"
+  },
+  {
+    "slug": "download-pinterest-calligraphy-tutorials",
+    "title": "Download Calligraphy Tutorials with PinFlow",
+    "h1": "Download Pinterest Calligraphy & Lettering Videos",
+    "description": "Easily save Pinterest calligraphy drills, brush lettering clips, and hand-lettering guides in crisp 1080p MP4 quality with PinFlow.",
+    "steps": [
+      "Copy the link of your favorite calligraphy pin or Idea Pin.",
+      "Paste the link directly into the PinFlow search box.",
+      "Choose MP4 or HD image format and hit download."
+    ],
+    "faq": [
+      {
+        "q": "Can I download slow-motion calligraphy stroke clips?",
+        "a": "Yes, PinFlow preserves the source frame rate and resolution for clear stroke study."
+      },
+      {
+        "q": "Does PinFlow work on mobile devices like iPad and iPhone?",
+        "a": "PinFlow runs directly in any modern mobile browser with zero app installation needed."
+      }
+    ],
+    "createdAt": "2026-12-15T22:57:43.787Z"
   }
 ]
