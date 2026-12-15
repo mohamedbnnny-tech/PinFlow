@@ -5242,5 +5242,27 @@
       }
     ],
     "createdAt": "2026-12-15T11:22:48.538Z"
+  },
+  {
+    "slug": "download-pinterest-recipe-and-cooking-pins-pinflow",
+    "title": "Download Pinterest Recipe & Cooking Pins | PinFlow",
+    "h1": "Save Pinterest Cooking Videos and Food Pins Easily",
+    "description": "Quickly download Pinterest recipe videos, meal ideas, and cooking clips to your device. Enjoy free and fast HD downloads with PinFlow.",
+    "steps": [
+      "Copy the link of your favorite Pinterest recipe video or pin.",
+      "Paste the link into the search bar on the PinFlow homepage.",
+      "Hit the download button to save the cooking video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save recipes to my smartphone?",
+        "a": "Yes, PinFlow works smoothly on mobile phones, tablets, and desktop computers."
+      },
+      {
+        "q": "What video formats are provided?",
+        "a": "PinFlow saves videos in standard MP4 formats for maximum compatibility."
+      }
+    ],
+    "createdAt": "2026-12-15T12:54:14.839Z"
   }
 ]
