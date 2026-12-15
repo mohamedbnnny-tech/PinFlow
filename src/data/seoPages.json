@@ -5264,5 +5264,49 @@
       }
     ],
     "createdAt": "2026-12-15T12:54:14.839Z"
+  },
+  {
+    "slug": "download-pinterest-resin-art-tutorials",
+    "title": "Download Pinterest Resin Art Tutorials - PinFlow",
+    "h1": "Download Pinterest Resin Art & Epoxy Craft Videos",
+    "description": "Save high-resolution Pinterest resin art guides, epoxy tutorials, and DIY crafts directly to your device with PinFlow downloader.",
+    "steps": [
+      "Copy the link of the Pinterest resin art video or photo.",
+      "Paste the URL into PinFlow's search box.",
+      "Click Download to save the media in crisp HD quality."
+    ],
+    "faq": [
+      {
+        "q": "Can I download resin pouring tutorials in Full HD using PinFlow?",
+        "a": "Yes, PinFlow fetches the highest resolution available directly from Pinterest servers."
+      },
+      {
+        "q": "Do I need an account to save resin art pins?",
+        "a": "No registration is needed; PinFlow is completely free and browser-based."
+      }
+    ],
+    "createdAt": "2026-12-15T16:27:46.723Z"
+  },
+  {
+    "slug": "download-pinterest-woodworking-projects-pinflow",
+    "title": "Download Woodworking Pins & Plans | PinFlow",
+    "h1": "Download Pinterest Woodworking & Carpentry Clips",
+    "description": "Easily download Pinterest woodworking tutorials, DIY carpentry videos, and build plans in full HD with the free PinFlow downloader.",
+    "steps": [
+      "Find the woodworking clip or blueprint pin on Pinterest and copy its URL.",
+      "Paste the link into PinFlow.",
+      "Hit Download to save the video or image directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow support saving Pinterest Idea Pins for woodworking?",
+        "a": "Yes, PinFlow easily downloads Story and Idea Pins, MP4 videos, and HD photos."
+      },
+      {
+        "q": "Can I use PinFlow on mobile devices?",
+        "a": "Yes, PinFlow works seamlessly across iOS, Android, macOS, and Windows browsers."
+      }
+    ],
+    "createdAt": "2026-12-15T16:27:46.724Z"
   }
 ]
