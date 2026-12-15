@@ -5330,5 +5330,49 @@
       }
     ],
     "createdAt": "2026-12-15T17:52:38.960Z"
+  },
+  {
+    "slug": "download-pinterest-fitness-and-workout-pins",
+    "title": "Download Pinterest Fitness Videos & Gym Clips | PinFlow",
+    "h1": "Save Pinterest Fitness and Workout Pins Instantly",
+    "description": "Download Pinterest fitness routines, gym clips, and exercise guides in HD quality for free with PinFlow. No sign-up required.",
+    "steps": [
+      "Copy the URL of your favorite Pinterest fitness pin or workout video.",
+      "Paste the link into the download box on PinFlow.",
+      "Click the download button to save your high-definition video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download fitness videos to my phone?",
+        "a": "Yes, PinFlow works smoothly on all mobile devices, tablets, and desktop computers without installing extra apps."
+      },
+      {
+        "q": "Is it completely free to use PinFlow?",
+        "a": "Yes! PinFlow is 100% free with no hidden fees or subscription requirements."
+      }
+    ],
+    "createdAt": "2026-12-15T18:57:58.988Z"
+  },
+  {
+    "slug": "download-pinterest-paper-craft-and-origami-clips",
+    "title": "Download Pinterest Origami & Paper Craft Pins | PinFlow",
+    "h1": "Save Pinterest Paper Craft and Origami Videos",
+    "description": "Quickly save paper craft tutorials and origami step-by-step videos from Pinterest to your device using PinFlow's free downloader.",
+    "steps": [
+      "Copy the link of the Pinterest origami or paper craft pin.",
+      "Paste the copied URL into the PinFlow search input field.",
+      "Hit download to save the tutorial video directly to your storage."
+    ],
+    "faq": [
+      {
+        "q": "What video formats are supported?",
+        "a": "PinFlow downloads videos in standard MP4 format for maximum compatibility across all media players."
+      },
+      {
+        "q": "Do I need an account to download Pinterest pins?",
+        "a": "No registration or login is needed. Just paste your link and download right away."
+      }
+    ],
+    "createdAt": "2026-12-15T18:57:58.989Z"
   }
 ]
