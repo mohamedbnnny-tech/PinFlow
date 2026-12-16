@@ -5946,5 +5946,27 @@
       }
     ],
     "createdAt": "2026-12-16T13:39:48.878Z"
+  },
+  {
+    "slug": "download-pinterest-latte-art-and-coffee-clips",
+    "title": "Download Pinterest Latte Art Clips - PinFlow",
+    "h1": "Save Pinterest Coffee Brewing & Latte Art Clips with PinFlow",
+    "description": "Easily download Pinterest coffee brewing guides, barista tutorials, and latte art videos in 1080p MP4. Free and instant with PinFlow.",
+    "steps": [
+      "Open Pinterest and copy the link to the latte art or espresso video.",
+      "Go to PinFlow and paste the video link into the search box.",
+      "Select your preferred resolution and click Download to save the MP4."
+    ],
+    "faq": [
+      {
+        "q": "Do I need an account to download coffee videos with PinFlow?",
+        "a": "No registration is required. PinFlow is 100% free to use immediately in any mobile or desktop browser."
+      },
+      {
+        "q": "Can I save coffee recipe GIFs or photos with this tool?",
+        "a": "Yes, PinFlow supports high-resolution Pinterest images, looping GIFs, and MP4 video downloads."
+      }
+    ],
+    "createdAt": "2026-12-16T15:31:44.844Z"
   }
 ]
