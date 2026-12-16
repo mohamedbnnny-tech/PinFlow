@@ -5902,5 +5902,49 @@
       }
     ],
     "createdAt": "2026-12-16T12:28:28.079Z"
+  },
+  {
+    "slug": "download-pinterest-travel-photography-pins",
+    "title": "Download Pinterest Travel Photography Pins | PinFlow",
+    "h1": "Save Stunning Pinterest Travel Photography & Reels",
+    "description": "Easily download high-definition travel photography and scenic video pins from Pinterest with PinFlow's free online tool. Fast, secure, and no registration.",
+    "steps": [
+      "Copy the URL of the travel photography pin from Pinterest.",
+      "Paste the copied link into the PinFlow downloader box.",
+      "Click download to save the HD image or video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download travel videos and photos?",
+        "a": "Yes! PinFlow supports downloading both high-resolution images and video clips from Pinterest travel boards."
+      },
+      {
+        "q": "Is this downloader completely free to use?",
+        "a": "Absolutely. PinFlow is 100% free with no hidden fees or subscriptions required."
+      }
+    ],
+    "createdAt": "2026-12-16T13:39:48.878Z"
+  },
+  {
+    "slug": "download-pinterest-makeup-tutorial-clips",
+    "title": "Download Pinterest Makeup Tutorial Clips | PinFlow",
+    "h1": "Save Pinterest Makeup & Beauty Video Tutorials Free",
+    "description": "Quickly download step-by-step beauty and makeup tutorial videos from Pinterest using PinFlow. Save your favorite looks in HD quality for offline viewing.",
+    "steps": [
+      "Copy the link of the makeup tutorial pin you want to save.",
+      "Paste the link into the input field on PinFlow.",
+      "Hit the download button to grab your video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save Pinterest Story Pins featuring makeup tips?",
+        "a": "Yes, PinFlow allows you to download standard video pins, Story Pins, and GIFs with ease."
+      },
+      {
+        "q": "Do I need to install any app to use PinFlow?",
+        "a": "No installation is needed. PinFlow works directly in your web browser on mobile and desktop devices."
+      }
+    ],
+    "createdAt": "2026-12-16T13:39:48.878Z"
   }
 ]
