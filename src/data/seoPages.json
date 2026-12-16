@@ -6100,5 +6100,49 @@
       }
     ],
     "createdAt": "2026-12-16T17:55:11.427Z"
+  },
+  {
+    "slug": "download-pinterest-nail-art-design-clips",
+    "title": "Download Pinterest Nail Art Design Clips | PinFlow",
+    "h1": "Save Pinterest Nail Art Design Videos & Photos",
+    "description": "Easily download stunning nail art design videos and HD images from Pinterest with PinFlow. Free, fast, and no registration required.",
+    "steps": [
+      "Copy the link of your favorite Pinterest nail art video or image pin.",
+      "Paste the URL into the PinFlow input box above.",
+      "Click the download button to save the media directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download Pinterest Story Pins with nail tutorials?",
+        "a": "Yes! PinFlow supports downloading standard videos, Story Pins, GIFs, and high-definition images."
+      },
+      {
+        "q": "Is it free to use PinFlow?",
+        "a": "Completely free with no hidden fees, subscriptions, or software installations needed."
+      }
+    ],
+    "createdAt": "2026-12-16T18:28:21.042Z"
+  },
+  {
+    "slug": "download-pinterest-fitness-stretching-routines",
+    "title": "Download Pinterest Fitness Stretching Routines | PinFlow",
+    "h1": "Save Pinterest Fitness & Stretching Video Clips",
+    "description": "Download fitness and stretching video guides from Pinterest instantly using PinFlow. Keep your workout motivation offline in high quality.",
+    "steps": [
+      "Find the stretching routine pin you want to keep and copy its link.",
+      "Paste the copied Pinterest link into the search field on PinFlow.",
+      "Hit download to get your video file instantly saved."
+    ],
+    "faq": [
+      {
+        "q": "What devices are compatible with PinFlow?",
+        "a": "PinFlow works on all modern browsers across Windows, Mac, Android, and iOS devices."
+      },
+      {
+        "q": "Do I need to install any app to download videos?",
+        "a": "No, PinFlow is a web-based tool so you can download everything directly through your browser."
+      }
+    ],
+    "createdAt": "2026-12-16T18:28:21.042Z"
   }
 ]
