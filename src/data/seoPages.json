@@ -5660,5 +5660,49 @@
       }
     ],
     "createdAt": "2026-12-16T05:25:56.037Z"
+  },
+  {
+    "slug": "download-pinterest-embroidery-and-stitch-clips",
+    "title": "Download Pinterest Embroidery & Stitch Clips | PinFlow",
+    "h1": "Save Embroidery and Cross-Stitch Clips Instantly",
+    "description": "Easily download Pinterest embroidery, stitching tutorials, and sewing idea videos for offline viewing in HD with PinFlow. 100% free.",
+    "steps": [
+      "Copy the URL of the Pinterest embroidery video or image pin.",
+      "Paste the link into the PinFlow search box above.",
+      "Click the download button to save your file instantly in HD."
+    ],
+    "faq": [
+      {
+        "q": "Can I download embroidery tutorial videos?",
+        "a": "Yes, PinFlow lets you save both video pins and standard idea pins in high definition."
+      },
+      {
+        "q": "Is this Pinterest downloader completely free?",
+        "a": "Yes, PinFlow is 100% free with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-16T06:25:23.857Z"
+  },
+  {
+    "slug": "download-pinterest-watercolor-painting-videos",
+    "title": "Download Watercolor Painting Pinterest Videos | PinFlow",
+    "h1": "Save Watercolor Painting and Art Pins Easily",
+    "description": "Download watercolor painting tutorials, art process videos, and creative inspiration from Pinterest to your device using PinFlow.",
+    "steps": [
+      "Find your favorite watercolor tutorial or art pin on Pinterest.",
+      "Copy the pin link from your browser or app.",
+      "Paste it into PinFlow to download the media file instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save idea pins with multiple watercolor tips?",
+        "a": "Yes, PinFlow supports downloading multi-image and video idea pins seamlessly."
+      },
+      {
+        "q": "Do I need to install any software?",
+        "a": "No, PinFlow works directly in your web browser on mobile and desktop devices."
+      }
+    ],
+    "createdAt": "2026-12-16T06:25:23.857Z"
   }
 ]
