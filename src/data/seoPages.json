@@ -5506,5 +5506,49 @@
       }
     ],
     "createdAt": "2026-12-16T00:02:56.757Z"
+  },
+  {
+    "slug": "download-pinterest-workout-routine-clips",
+    "title": "Download Pinterest Workout Routine Clips | PinFlow",
+    "h1": "Save Pinterest Workout & Exercise Clips Instantly",
+    "description": "Download fitness routines, workout tips, and exercise videos from Pinterest for offline viewing with PinFlow. Fast, free, and high-definition.",
+    "steps": [
+      "Copy the URL of the Pinterest workout clip.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click Download to save your video instantly in HD."
+    ],
+    "faq": [
+      {
+        "q": "Can I save workout clips to my mobile device?",
+        "a": "Yes, PinFlow works directly in your smartphone browser so you can save fitness clips to your camera roll."
+      },
+      {
+        "q": "Is it free to download Pinterest exercise videos?",
+        "a": "PinFlow is 100% free with no registration or hidden fees required."
+      }
+    ],
+    "createdAt": "2026-12-16T01:33:37.894Z"
+  },
+  {
+    "slug": "download-pinterest-healthy-smoothie-recipes",
+    "title": "Download Pinterest Healthy Smoothie Recipes | PinFlow",
+    "h1": "Save Pinterest Smoothie & Drink Pins Instantly",
+    "description": "Quickly download delicious smoothie recipes, drink ideas, and kitchen videos from Pinterest with PinFlow. 100% free and easy to use.",
+    "steps": [
+      "Copy the Pinterest smoothie recipe video or image link.",
+      "Paste the copied link into PinFlow.",
+      "Hit the download button to save it to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download high-resolution images of recipes?",
+        "a": "Yes, PinFlow supports downloading HD images alongside video pins and Story Pins."
+      },
+      {
+        "q": "Do I need to install any software to use PinFlow?",
+        "a": "No installation is required. PinFlow runs entirely in your web browser."
+      }
+    ],
+    "createdAt": "2026-12-16T01:33:37.894Z"
   }
 ]
