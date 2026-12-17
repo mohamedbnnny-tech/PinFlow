@@ -6650,5 +6650,49 @@
       }
     ],
     "createdAt": "2026-12-17T05:05:35.293Z"
+  },
+  {
+    "slug": "download-pinterest-calligraphy-lettering-clips",
+    "title": "Download Pinterest Calligraphy Clips | PinFlow",
+    "h1": "Download Pinterest Calligraphy & Lettering Clips",
+    "description": "Save lettering tutorials and modern calligraphy videos from Pinterest in HD with PinFlow. Free, fast MP4 downloads with no watermark.",
+    "steps": [
+      "Copy the link of the Pinterest calligraphy or lettering video.",
+      "Paste the URL into PinFlow's input field above.",
+      "Click Download to save the HD MP4 clip directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download calligraphy videos without watermarks?",
+        "a": "Yes, PinFlow downloads the original high-resolution Pinterest video stream cleanly without adding watermarks."
+      },
+      {
+        "q": "Does PinFlow work on mobile devices?",
+        "a": "PinFlow works in any mobile web browser on iOS and Android without requiring app installations."
+      }
+    ],
+    "createdAt": "2026-12-17T06:01:12.094Z"
+  },
+  {
+    "slug": "download-pinterest-coffee-latte-art-videos",
+    "title": "Download Pinterest Latte Art Videos | PinFlow",
+    "h1": "Download Pinterest Coffee Latte Art Videos",
+    "description": "Save inspiring coffee brewing clips and latte art tutorials from Pinterest in HD. Free online MP4 downloads with PinFlow, no app needed.",
+    "steps": [
+      "Copy the link of your favorite Pinterest latte art pin.",
+      "Paste the copied URL into the PinFlow downloader bar.",
+      "Select your preferred video resolution and press Download."
+    ],
+    "faq": [
+      {
+        "q": "Can I save Pinterest barista and coffee clips in 1080p?",
+        "a": "PinFlow automatically detects the highest resolution available, including 1080p and 720p HD."
+      },
+      {
+        "q": "Is there a limit to how many latte art videos I can save?",
+        "a": "No, PinFlow is 100% free with unlimited downloads and no registration required."
+      }
+    ],
+    "createdAt": "2026-12-17T06:01:12.094Z"
   }
 ]
