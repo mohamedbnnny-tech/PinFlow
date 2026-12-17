@@ -7244,5 +7244,27 @@
       }
     ],
     "createdAt": "2026-12-17T18:27:14.263Z"
+  },
+  {
+    "slug": "download-pinterest-meal-prep-videos",
+    "title": "Download Pinterest Meal Prep Videos Free | PinFlow",
+    "h1": "Save Pinterest Meal Prep Videos and Healthy Recipes",
+    "description": "Easily download Pinterest meal prep videos, quick lunch ideas, and recipe GIFs to your device for offline viewing with PinFlow.",
+    "steps": [
+      "Find the meal prep video pin you want to save.",
+      "Copy the pin link from Pinterest.",
+      "Paste it into PinFlow and download your video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install an app to download meal prep videos?",
+        "a": "No installation is required. PinFlow works entirely in your web browser."
+      },
+      {
+        "q": "Can I use PinFlow on my mobile phone?",
+        "a": "Yes, PinFlow is fully responsive and works on iPhones, Androids, tablets, and computers."
+      }
+    ],
+    "createdAt": "2026-12-17T19:27:37.244Z"
   }
 ]
