@@ -7222,5 +7222,27 @@
       }
     ],
     "createdAt": "2026-12-17T17:58:46.101Z"
+  },
+  {
+    "slug": "download-pinterest-knitting-pattern-videos",
+    "title": "Download Pinterest Knitting Pattern Videos | PinFlow",
+    "h1": "Save Pinterest Knitting & Crochet Videos Instantly",
+    "description": "Easily download Pinterest knitting tutorials, stitch guides, and yarn DIY videos in HD with PinFlow. Free, fast, and no registration required.",
+    "steps": [
+      "Copy the URL of your favorite Pinterest knitting tutorial or video pin.",
+      "Paste the copied link directly into the PinFlow search input box.",
+      "Click the download button to save the video file instantly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download knitting videos from Pinterest to my phone?",
+        "a": "Yes! PinFlow works seamlessly on all mobile devices, tablets, and desktop computers without needing an app installation."
+      },
+      {
+        "q": "Is it completely free to save Pinterest craft tutorials?",
+        "a": "Absolutely. PinFlow is a 100% free online tool with no hidden fees or download limits."
+      }
+    ],
+    "createdAt": "2026-12-17T18:27:14.263Z"
   }
 ]
