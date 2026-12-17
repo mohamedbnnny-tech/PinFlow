@@ -6694,5 +6694,49 @@
       }
     ],
     "createdAt": "2026-12-17T06:01:12.094Z"
+  },
+  {
+    "slug": "download-pinterest-bujo-layouts-pinflow",
+    "title": "Download Pinterest Bullet Journal Layouts | PinFlow",
+    "h1": "Save Pinterest Bullet Journal Layouts Instantly",
+    "description": "Easily download inspiring bullet journal layout ideas and productivity spreads from Pinterest in high quality using PinFlow. Fast, free, and no login needed.",
+    "steps": [
+      "Copy the link of your favorite bullet journal pin from Pinterest.",
+      "Paste the URL into the search box on PinFlow.",
+      "Click the download button to save your layout instantly."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow free to use for saving bullet journal layouts?",
+        "a": "Yes, PinFlow is 100% free with no hidden fees or subscriptions required."
+      },
+      {
+        "q": "Can I save high-resolution journal images to my phone?",
+        "a": "Absolutely! PinFlow allows you to download HD images and idea pins directly to any device."
+      }
+    ],
+    "createdAt": "2026-12-17T06:49:57.261Z"
+  },
+  {
+    "slug": "download-pinterest-vegan-recipes-pinflow",
+    "title": "Download Pinterest Vegan Recipe Videos | PinFlow",
+    "h1": "Save Pinterest Vegan Recipe Videos Online",
+    "description": "Download quick and easy plant-based recipe videos from Pinterest to watch offline anytime with PinFlow. Free, secure, and lightning fast.",
+    "steps": [
+      "Find the vegan recipe video pin you want to keep and copy its link.",
+      "Paste the copied Pinterest link into the PinFlow downloader field.",
+      "Hit download to save the video file directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "What video formats does PinFlow support?",
+        "a": "PinFlow saves videos in standard MP4 format for universal playback on all devices."
+      },
+      {
+        "q": "Do I need to install an app to use PinFlow?",
+        "a": "No installation is required. PinFlow works entirely in your web browser."
+      }
+    ],
+    "createdAt": "2026-12-17T06:49:57.261Z"
   }
 ]
