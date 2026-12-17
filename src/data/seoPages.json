@@ -6914,5 +6914,49 @@
       }
     ],
     "createdAt": "2026-12-17T10:32:19.745Z"
+  },
+  {
+    "slug": "download-pinterest-jewelry-making-videos",
+    "title": "Download Jewelry Making Pins with PinFlow",
+    "h1": "Download Pinterest Jewelry Making Videos & DIY Pins",
+    "description": "Save Pinterest jewelry making tutorials, wire wrapping guides, and bead craft pins in HD MP4 with PinFlow. Fast, free, and no sign-up.",
+    "steps": [
+      "Copy the link of the jewelry making pin or video tutorial.",
+      "Paste the URL into PinFlow's search box and click Download.",
+      "Select your preferred resolution to save the file to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download jewelry making videos in 1080p HD?",
+        "a": "Yes, PinFlow provides the highest available resolution, including 1080p MP4, directly from Pinterest."
+      },
+      {
+        "q": "Is PinFlow free to use for saving DIY craft pins?",
+        "a": "PinFlow is 100% free with unlimited downloads and no registration required."
+      }
+    ],
+    "createdAt": "2026-12-17T11:20:50.632Z"
+  },
+  {
+    "slug": "download-pinterest-home-workout-videos",
+    "title": "Download Home Workout Pins with PinFlow",
+    "h1": "Download Pinterest Home Workout Videos & Fitness Routines",
+    "description": "Download Pinterest home workout videos, yoga flows, and fitness clips in HD with PinFlow. Free, instant MP4 downloads to train offline.",
+    "steps": [
+      "Find and copy the link to any fitness or workout video on Pinterest.",
+      "Paste the URL into the PinFlow input bar and tap Download.",
+      "Choose your preferred video quality and save it for offline workouts."
+    ],
+    "faq": [
+      {
+        "q": "Can I watch saved workout videos offline during exercise sessions?",
+        "a": "Yes, downloaded MP4 files are stored locally on your device for convenient offline playback anytime."
+      },
+      {
+        "q": "Do I need to install any app to download Pinterest fitness clips?",
+        "a": "No installation is needed. PinFlow runs entirely in your mobile or desktop web browser."
+      }
+    ],
+    "createdAt": "2026-12-17T11:20:50.632Z"
   }
 ]
