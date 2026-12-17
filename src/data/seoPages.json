@@ -7178,5 +7178,49 @@
       }
     ],
     "createdAt": "2026-12-17T17:04:36.803Z"
+  },
+  {
+    "slug": "download-pinterest-resin-art-videos",
+    "title": "Download Pinterest Resin Art Videos | PinFlow",
+    "h1": "Download Pinterest Resin Art Videos & Tutorials",
+    "description": "Save high-resolution Pinterest resin art videos, coaster tutorials, and epoxy crafts in MP4 HD format effortlessly with PinFlow.",
+    "steps": [
+      "Copy the URL of the Pinterest resin art video or pin.",
+      "Paste the link into the PinFlow input field and click Download.",
+      "Select your preferred MP4 resolution and save the file to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I save resin art process clips in full 1080p HD?",
+        "a": "Yes, PinFlow fetches and delivers videos in the highest quality provided by Pinterest, up to 1080p HD."
+      },
+      {
+        "q": "Is PinFlow free to use for downloading DIY resin crafting videos?",
+        "a": "Yes, PinFlow is 100% free to use with no account registration or software installation required."
+      }
+    ],
+    "createdAt": "2026-12-17T17:58:46.100Z"
+  },
+  {
+    "slug": "download-pinterest-embroidery-stitch-clips",
+    "title": "Download Pinterest Embroidery Stitch Clips | PinFlow",
+    "h1": "Download Pinterest Embroidery & Needlework Video Clips",
+    "description": "Download Pinterest embroidery tutorials, hand stitch patterns, and needlecraft clips in crisp HD MP4 with PinFlow's fast online tool.",
+    "steps": [
+      "Copy the link of the Pinterest embroidery pin you want to save.",
+      "Paste the copied link into PinFlow's search box and hit Download.",
+      "Choose your desired video quality to download the clip instantly."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow add watermarks to downloaded embroidery videos?",
+        "a": "No, PinFlow downloads original files without adding any watermarks or overlays."
+      },
+      {
+        "q": "Can I download embroidery tutorials directly to my mobile device?",
+        "a": "Yes, PinFlow runs directly in any modern mobile browser on iOS and Android devices."
+      }
+    ],
+    "createdAt": "2026-12-17T17:58:46.101Z"
   }
 ]
