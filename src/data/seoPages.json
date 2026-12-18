@@ -7796,5 +7796,27 @@
       }
     ],
     "createdAt": "2026-12-18T08:30:44.195Z"
+  },
+  {
+    "slug": "download-pinterest-photography-inspiration-images",
+    "title": "Download Pinterest Photography Inspiration Images | PinFlow",
+    "h1": "Save High-Resolution Pinterest Photography Pins",
+    "description": "Easily download stunning photography inspiration, portrait ideas, and landscape HD images from Pinterest using PinFlow.",
+    "steps": [
+      "Copy the link to the Pinterest photography pin you love.",
+      "Paste the link into the PinFlow downloader tool.",
+      "Hit download to save the high-res image instantly."
+    ],
+    "faq": [
+      {
+        "q": "What image formats can I download from Pinterest?",
+        "a": "PinFlow downloads images in their original high-resolution formats like JPG and PNG."
+      },
+      {
+        "q": "Do I need an account to download Pinterest photos?",
+        "a": "No account or login is needed to use PinFlow's fast download service."
+      }
+    ],
+    "createdAt": "2026-12-18T09:29:15.471Z"
   }
 ]
