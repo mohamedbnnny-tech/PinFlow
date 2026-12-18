@@ -7928,5 +7928,27 @@
       }
     ],
     "createdAt": "2026-12-18T12:41:35.773Z"
+  },
+  {
+    "slug": "download-pinterest-cake-decorating-videos",
+    "title": "Download Pinterest Cake Decorating Videos - PinFlow",
+    "h1": "Download Pinterest Cake Decorating & Frosting Videos",
+    "description": "Download HD cake decorating, piping techniques, and baking tutorials from Pinterest for free with PinFlow. Save MP4 videos directly to your device.",
+    "steps": [
+      "Find your favorite cake decorating video on Pinterest and copy its link.",
+      "Paste the video link into the PinFlow input field.",
+      "Press \"Download\" to retrieve and save your HD baking video."
+    ],
+    "faq": [
+      {
+        "q": "Are cake decorating videos downloaded in original HD quality?",
+        "a": "Absolutely. PinFlow extracts the highest available resolution directly from Pinterest servers."
+      },
+      {
+        "q": "Does PinFlow add any watermark to the downloaded Pinterest video?",
+        "a": "No, PinFlow never adds watermarks or branding to your downloaded videos."
+      }
+    ],
+    "createdAt": "2026-12-18T14:32:12.964Z"
   }
 ]
