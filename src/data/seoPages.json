@@ -8698,5 +8698,27 @@
       }
     ],
     "createdAt": "2026-12-19T08:58:47.970Z"
+  },
+  {
+    "slug": "download-pinterest-polymer-clay-tutorial-videos",
+    "title": "Download Pinterest Polymer Clay Videos | PinFlow",
+    "h1": "Download Pinterest Polymer Clay Tutorial Videos",
+    "description": "Easily save Pinterest polymer clay sculpting tutorials and DIY jewelry clips in full HD with PinFlow's free video downloader.",
+    "steps": [
+      "Copy the pin URL of the polymer clay tutorial.",
+      "Paste the link directly into PinFlow.",
+      "Select your preferred resolution and hit Download."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to sign up to download clay craft videos?",
+        "a": "No registration is required. PinFlow is 100% free and accessible instantly online."
+      },
+      {
+        "q": "Can I download Pinterest Story Pins for clay tutorials?",
+        "a": "Yes, PinFlow fully supports multi-page Story Pins, standard video Pins, and animated GIFs."
+      }
+    ],
+    "createdAt": "2026-12-19T09:31:14.217Z"
   }
 ]
