@@ -9116,5 +9116,27 @@
       }
     ],
     "createdAt": "2026-12-19T16:58:32.826Z"
+  },
+  {
+    "slug": "download-pinterest-custom-keycap-crafting-clips",
+    "title": "Download Pinterest Custom Keycap Crafting Clips | PinFlow",
+    "h1": "Save Custom Keycap Crafting Clips from Pinterest",
+    "description": "Easily download resin keycap making videos and mechanical keyboard DIY clips from Pinterest with PinFlow. Free, secure, and instant HD downloads.",
+    "steps": [
+      "Find the custom keycap crafting video on Pinterest and copy its link.",
+      "Paste the copied URL into the PinFlow downloader tool.",
+      "Hit the download button to get your video file instantly."
+    ],
+    "faq": [
+      {
+        "q": "What formats can I download from Pinterest using PinFlow?",
+        "a": "PinFlow supports downloading high-definition MP4 videos, animated GIFs, Story Pins, and high-resolution images."
+      },
+      {
+        "q": "Do I need to install an app to download Pinterest clips?",
+        "a": "No, PinFlow is a web-based tool that works directly in your browser on any smartphone, tablet, or desktop computer."
+      }
+    ],
+    "createdAt": "2026-12-19T17:24:24.441Z"
   }
 ]
