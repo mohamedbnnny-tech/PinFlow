@@ -9006,5 +9006,49 @@
       }
     ],
     "createdAt": "2026-12-19T14:25:42.982Z"
+  },
+  {
+    "slug": "download-pinterest-sourdough-scoring-videos",
+    "title": "Download Pinterest Sourdough Scoring Videos | PinFlow",
+    "h1": "Download Pinterest Sourdough Scoring Videos in HD",
+    "description": "Save sourdough scoring clips and bread baking tutorials from Pinterest for free with PinFlow. Download crisp MP4 videos instantly to any device.",
+    "steps": [
+      "Copy the link of the sourdough scoring video or pin from Pinterest.",
+      "Paste the URL into the PinFlow input bar and click Download.",
+      "Select your preferred MP4 video resolution to save the file."
+    ],
+    "faq": [
+      {
+        "q": "Can I download sourdough scoring videos in 1080p with PinFlow?",
+        "a": "Yes, PinFlow fetches the highest available resolution uploaded to Pinterest, including full HD 1080p."
+      },
+      {
+        "q": "Do I need to create an account to save baking videos?",
+        "a": "No, PinFlow is completely free and requires no registration or software installation."
+      }
+    ],
+    "createdAt": "2026-12-19T15:15:37.036Z"
+  },
+  {
+    "slug": "download-pinterest-woodworking-joinery-clips",
+    "title": "Download Woodworking Joinery Pins with PinFlow",
+    "h1": "Download Pinterest Woodworking Joinery Clips & Videos",
+    "description": "Save high-quality Pinterest woodworking joinery tutorials, timber crafting GIFs, and guides directly to your device with PinFlow downloader.",
+    "steps": [
+      "Copy the URL of the woodworking joinery clip from Pinterest.",
+      "Paste the pin link into the PinFlow search box.",
+      "Click Download to save the HD woodworking video or GIF to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download woodworking joinery GIFs and loop clips?",
+        "a": "Yes, PinFlow supports downloading animated GIFs, Story Pins, and standard MP4 woodworking videos."
+      },
+      {
+        "q": "Does PinFlow add watermarks to downloaded woodworking clips?",
+        "a": "No, PinFlow downloads the clean source media without adding any watermarks or overlays."
+      }
+    ],
+    "createdAt": "2026-12-19T15:15:37.036Z"
   }
 ]
