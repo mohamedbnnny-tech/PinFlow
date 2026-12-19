@@ -9182,5 +9182,27 @@
       }
     ],
     "createdAt": "2026-12-19T18:22:46.069Z"
+  },
+  {
+    "slug": "download-pinterest-digital-illustration-timelapses",
+    "title": "Download Pinterest Digital Illustration Timelapses | PinFlow",
+    "h1": "Save Procreate & Digital Art Process Videos from Pinterest",
+    "description": "Easily download digital illustration timelapses, Procreate speedpaints, and art tutorials from Pinterest with PinFlow. Fast, free, and HD quality.",
+    "steps": [
+      "Copy the link to the digital art timelapse pin.",
+      "Paste the copied URL into the PinFlow downloader tool.",
+      "Hit download to save the high-definition video instantly."
+    ],
+    "faq": [
+      {
+        "q": "What formats can I download digital art videos in?",
+        "a": "PinFlow typically saves videos in standard MP4 format for maximum compatibility across devices."
+      },
+      {
+        "q": "Do I need to install an app to download art timelapses?",
+        "a": "No, PinFlow is a web-based tool that runs right in your browser without any downloads."
+      }
+    ],
+    "createdAt": "2026-12-19T19:01:52.521Z"
   }
 ]
