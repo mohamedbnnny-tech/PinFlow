@@ -9138,5 +9138,27 @@
       }
     ],
     "createdAt": "2026-12-19T17:24:24.441Z"
+  },
+  {
+    "slug": "download-pinterest-bullet-journal-setup-clips",
+    "title": "Download Pinterest Bullet Journal Setup Clips | PinFlow",
+    "h1": "Save Bullet Journal Setup Videos From Pinterest",
+    "description": "Quickly download aesthetic bullet journal flip-throughs and planning inspiration videos from Pinterest with PinFlow.",
+    "steps": [
+      "Copy the URL of the bullet journal Pinterest clip.",
+      "Paste the copied link into PinFlow's downloader.",
+      "Hit the download button to get your video file."
+    ],
+    "faq": [
+      {
+        "q": "Can I download journal setup videos on mobile?",
+        "a": "Yes, PinFlow works smoothly on mobile browsers including iOS and Android."
+      },
+      {
+        "q": "Do I need an account to save these videos?",
+        "a": "No registration or login is required to use PinFlow's downloader."
+      }
+    ],
+    "createdAt": "2026-12-19T17:51:22.229Z"
   }
 ]
