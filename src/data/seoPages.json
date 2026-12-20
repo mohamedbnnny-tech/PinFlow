@@ -10150,5 +10150,49 @@
       }
     ],
     "createdAt": "2026-12-20T23:01:00.089Z"
+  },
+  {
+    "slug": "download-pinterest-resin-art-clips-pinflow",
+    "title": "Download Pinterest Resin Art Clips Free | PinFlow",
+    "h1": "Save Pinterest Resin Art & Epoxy Craft Videos Instantly",
+    "description": "Download mesmerizing resin art and epoxy crafting clips from Pinterest in HD with PinFlow. Free, fast, and no registration required.",
+    "steps": [
+      "Copy the URL of the Pinterest resin art video or pin.",
+      "Paste the link into the PinFlow downloader box.",
+      "Click download to save your HD video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Is PinFlow free to use for resin art videos?",
+        "a": "Yes, PinFlow is 100% free with unlimited downloads for all public Pinterest content."
+      },
+      {
+        "q": "What video format are the downloaded resin clips saved in?",
+        "a": "Videos are typically downloaded in universal MP4 format for easy playback on any device."
+      }
+    ],
+    "createdAt": "2026-12-20T23:58:07.325Z"
+  },
+  {
+    "slug": "download-pinterest-baking-decoration-videos-pinflow",
+    "title": "Download Pinterest Baking & Cake Decorating Videos | PinFlow",
+    "h1": "Save Pinterest Cake Decorating & Baking Videos Free",
+    "description": "Quickly download mouthwatering baking and cake decorating videos from Pinterest using PinFlow. High quality, free, and super fast.",
+    "steps": [
+      "Copy the link to your favorite Pinterest baking video.",
+      "Paste the copied URL into the PinFlow search field.",
+      "Hit the download button to save the MP4 video to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download Pinterest Story Pins with recipes?",
+        "a": "Yes, PinFlow supports downloading standard pins, video pins, GIFs, and Story Pins."
+      },
+      {
+        "q": "Do I need to install an app to use PinFlow?",
+        "a": "No installation is required. PinFlow works directly in your web browser on mobile and desktop."
+      }
+    ],
+    "createdAt": "2026-12-20T23:58:07.326Z"
   }
 ]
