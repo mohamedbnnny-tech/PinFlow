@@ -10062,5 +10062,27 @@
       }
     ],
     "createdAt": "2026-12-20T19:26:22.205Z"
+  },
+  {
+    "slug": "download-pinterest-leathercraft-diy-clips-pinflow",
+    "title": "Download Pinterest Leathercraft DIY Clips | PinFlow",
+    "h1": "Save Leatherworking & Handcraft Videos from Pinterest",
+    "description": "Easily download leathercraft DIY videos, stitching guides, and wallet-making tutorials from Pinterest in high definition using PinFlow.",
+    "steps": [
+      "Copy the share link of the Pinterest leathercraft video.",
+      "Paste the copied link into PinFlow's download field.",
+      "Hit download to get your MP4 file immediately."
+    ],
+    "faq": [
+      {
+        "q": "What video formats are supported for leathercraft clips?",
+        "a": "PinFlow saves videos in standard MP4 format for universal offline playback."
+      },
+      {
+        "q": "Do I need to install any software to use PinFlow?",
+        "a": "No installation is required; PinFlow runs completely inside your web browser."
+      }
+    ],
+    "createdAt": "2026-12-20T21:15:50.391Z"
   }
 ]
