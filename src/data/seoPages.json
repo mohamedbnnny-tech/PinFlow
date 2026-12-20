@@ -9754,5 +9754,49 @@
       }
     ],
     "createdAt": "2026-12-20T09:17:17.126Z"
+  },
+  {
+    "slug": "download-pinterest-woodworking-joinery-videos",
+    "title": "Download Pinterest Woodworking Videos | PinFlow",
+    "h1": "Download Pinterest Woodworking & Joinery Videos in HD",
+    "description": "Save Pinterest woodworking clips, carpentry tutorials, and joinery videos in high resolution with PinFlow. Fast, 100% free, and no watermark.",
+    "steps": [
+      "Copy the link of the Pinterest woodworking or joinery pin.",
+      "Paste the URL into the PinFlow downloader bar.",
+      "Click Download to save the HD video or image to your device."
+    ],
+    "faq": [
+      {
+        "q": "Can I download woodworking videos in 1080p full HD?",
+        "a": "Yes, PinFlow automatically fetches the highest available resolution directly from Pinterest servers with original audio intact."
+      },
+      {
+        "q": "Do I need to create an account to use PinFlow?",
+        "a": "No registration or login is required. PinFlow is completely free to use directly in any desktop or mobile browser."
+      }
+    ],
+    "createdAt": "2026-12-20T09:57:04.522Z"
+  },
+  {
+    "slug": "download-pinterest-origami-folding-tutorial-clips",
+    "title": "Download Pinterest Origami Tutorials | PinFlow",
+    "h1": "Download Pinterest Origami & Paper Craft Clips",
+    "description": "Download Pinterest origami folding tutorials and paper craft videos in full HD with PinFlow. Save step-by-step paper folding guides for offline view.",
+    "steps": [
+      "Copy the URL of the Pinterest origami tutorial or craft pin.",
+      "Paste the link into the search box on PinFlow.",
+      "Choose your preferred video or image quality and click Download."
+    ],
+    "faq": [
+      {
+        "q": "Can I save Pinterest origami GIFs and Story Pins?",
+        "a": "Yes, PinFlow fully supports MP4 videos, animated GIFs, multi-page Story Pins, and high-resolution images."
+      },
+      {
+        "q": "Does PinFlow add watermarks to downloaded craft videos?",
+        "a": "No, PinFlow never adds watermarks, logos, or compresses your media during the download process."
+      }
+    ],
+    "createdAt": "2026-12-20T09:57:04.522Z"
   }
 ]
