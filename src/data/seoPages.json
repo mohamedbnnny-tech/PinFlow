@@ -10018,5 +10018,27 @@
       }
     ],
     "createdAt": "2026-12-20T15:57:45.508Z"
+  },
+  {
+    "slug": "download-pinterest-bullet-journal-timelapses",
+    "title": "Download Pinterest Bullet Journal Timelapses | PinFlow",
+    "h1": "Free Pinterest Bullet Journal Timelapse Downloader - PinFlow",
+    "description": "Save inspiring bullet journal and planner setup timelapses from Pinterest to your device using PinFlow. Quick, free, and high-definition.",
+    "steps": [
+      "Copy the Pinterest bullet journal video link.",
+      "Paste the link into the PinFlow search field.",
+      "Hit download to save the timelapse to your device."
+    ],
+    "faq": [
+      {
+        "q": "Does PinFlow work on mobile devices?",
+        "a": "Yes, PinFlow works seamlessly on smartphones, tablets, and desktop browsers."
+      },
+      {
+        "q": "Are GIFs and images supported too?",
+        "a": "Yes, you can download videos, Story Pins, GIFs, and HD images using PinFlow."
+      }
+    ],
+    "createdAt": "2026-12-20T16:47:20.717Z"
   }
 ]
