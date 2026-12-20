@@ -9512,5 +9512,27 @@
       }
     ],
     "createdAt": "2026-12-20T03:20:18.348Z"
+  },
+  {
+    "slug": "download-pinterest-embroidery-stitch-tutorial-clips",
+    "title": "Download Pinterest Embroidery Stitch Tutorials | PinFlow",
+    "h1": "Save Pinterest Embroidery Stitch & Hoop Art Videos",
+    "description": "Quickly download Pinterest embroidery stitch tutorials, pattern inspiration loops, and HD craft images for offline viewing with PinFlow.",
+    "steps": [
+      "Copy the link to the Pinterest embroidery tutorial pin.",
+      "Paste the link into the designated PinFlow input field.",
+      "Hit the download button to instantly grab your video file."
+    ],
+    "faq": [
+      {
+        "q": "What video formats are supported by PinFlow?",
+        "a": "PinFlow downloads videos in standard MP4 formats for maximum device compatibility."
+      },
+      {
+        "q": "Do I need to install any software to download pins?",
+        "a": "No, PinFlow is a completely web-based tool that runs directly in your browser."
+      }
+    ],
+    "createdAt": "2026-12-20T03:59:45.706Z"
   }
 ]
