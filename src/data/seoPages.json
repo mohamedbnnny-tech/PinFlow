@@ -10040,5 +10040,27 @@
       }
     ],
     "createdAt": "2026-12-20T16:47:20.717Z"
+  },
+  {
+    "slug": "download-pinterest-candle-making-clips-pinflow",
+    "title": "Download Pinterest Candle Making Clips | PinFlow",
+    "h1": "Save Pinterest Candle Making & Wax Craft Videos",
+    "description": "Easily download DIY candle making tutorials, wick trimming guides, and wax pouring clips from Pinterest using PinFlow. Fast, free, and high quality.",
+    "steps": [
+      "Copy the link of the candle making video or DIY pin",
+      "Paste the copied URL into the PinFlow search field",
+      "Hit the download button to save the video file instantly"
+    ],
+    "faq": [
+      {
+        "q": "What formats can I save candle making tutorials in?",
+        "a": "PinFlow saves video clips in standard MP4 format for universal compatibility across devices."
+      },
+      {
+        "q": "Do I need to install any software to use PinFlow?",
+        "a": "No installation is needed; PinFlow runs entirely in your web browser for quick access."
+      }
+    ],
+    "createdAt": "2026-12-20T19:26:22.205Z"
   }
 ]
