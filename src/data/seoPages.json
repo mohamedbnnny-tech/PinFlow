@@ -10634,5 +10634,27 @@
       }
     ],
     "createdAt": "2026-12-21T21:23:02.134Z"
+  },
+  {
+    "slug": "download-pinterest-gourmet-cooking-recipe-clips",
+    "title": "Download Pinterest Gourmet Cooking Recipe Videos | PinFlow",
+    "h1": "Save Pinterest Cooking & Recipe Videos Instantly",
+    "description": "Easily download delicious gourmet cooking tutorials, baking clips, and quick recipe videos from Pinterest to your phone or PC with PinFlow.",
+    "steps": [
+      "Find your favorite cooking or recipe video pin on Pinterest.",
+      "Copy the pin link from the share menu.",
+      "Paste it into PinFlow and download the recipe video instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I save food videos to watch offline while cooking?",
+        "a": "Yes, downloading cooking videos with PinFlow allows you to save recipe clips and watch them offline anytime."
+      },
+      {
+        "q": "Do I need to install an app to download recipe videos?",
+        "a": "No installation is required. PinFlow is a web-based tool that works directly in your browser on any device."
+      }
+    ],
+    "createdAt": "2026-12-21T21:59:07.448Z"
   }
 ]
