@@ -11140,5 +11140,27 @@
       }
     ],
     "createdAt": "2026-12-22T11:25:12.475Z"
+  },
+  {
+    "slug": "download-pinterest-macro-photography-clips-pinflow",
+    "title": "Download Pinterest Macro Photography Clips | PinFlow",
+    "h1": "Save Pinterest Macro Photography & Close-Up Video Clips",
+    "description": "Easily download stunning macro photography videos and close-up image pins from Pinterest in HD with PinFlow. Free, fast, and no registration required.",
+    "steps": [
+      "Copy the URL of the Pinterest macro photography video or image pin.",
+      "Paste the link into the search box on PinFlow.",
+      "Click the download button to save your high-resolution media instantly."
+    ],
+    "faq": [
+      {
+        "q": "Can I download macro photography GIFs and videos?",
+        "a": "Yes, PinFlow supports downloading high-definition videos, standard image pins, Story Pins, and animated GIFs effortlessly."
+      },
+      {
+        "q": "Is it free to use PinFlow?",
+        "a": "100% free with unlimited downloads and no software installation required."
+      }
+    ],
+    "createdAt": "2026-12-22T12:04:37.698Z"
   }
 ]
