@@ -11096,5 +11096,27 @@
       }
     ],
     "createdAt": "2026-12-22T09:33:40.960Z"
+  },
+  {
+    "slug": "download-pinterest-calligraphy-art-clips-pinflow",
+    "title": "Download Pinterest Calligraphy Videos | PinFlow",
+    "h1": "Download Pinterest Calligraphy & Lettering Clips",
+    "description": "Quickly save hand lettering, modern calligraphy, and brush pen tutorials from Pinterest using PinFlow. Fast, free, and high-definition.",
+    "steps": [
+      "Copy the link to the calligraphy or lettering pin you want to keep.",
+      "Paste the copied Pinterest link into PinFlow's downloader bar.",
+      "Hit download to store the high-quality video or image locally."
+    ],
+    "faq": [
+      {
+        "q": "What video quality can I expect from PinFlow?",
+        "a": "PinFlow extracts the highest possible resolution available for every Pinterest pin."
+      },
+      {
+        "q": "Do I need to install any software or extensions?",
+        "a": "No installation is required. PinFlow is a web-based tool accessible from any browser."
+      }
+    ],
+    "createdAt": "2026-12-22T10:30:39.222Z"
   }
 ]
