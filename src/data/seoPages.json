@@ -11360,5 +11360,27 @@
       }
     ],
     "createdAt": "2026-12-22T21:02:18.135Z"
+  },
+  {
+    "slug": "download-pinterest-interior-design-clips-pinflow",
+    "title": "Download Pinterest Interior Design Videos & Photos | PinFlow",
+    "h1": "Download Pinterest Interior Design & Home Decor Clips",
+    "description": "Save inspiring Pinterest interior design videos, room makeover reels, and high-resolution home decor images quickly using PinFlow.",
+    "steps": [
+      "Find the interior design Pin or home tour video you want to save.",
+      "Copy the share link from Pinterest and paste it into PinFlow.",
+      "Hit download to get your media file instantly in high quality."
+    ],
+    "faq": [
+      {
+        "q": "Do I need to install any software to use PinFlow?",
+        "a": "No installation is required. PinFlow operates entirely in your web browser for quick and easy downloads."
+      },
+      {
+        "q": "Can I save Story Pins and standard images as well as videos?",
+        "a": "Yes, PinFlow supports downloading videos, Story Pins, GIFs, and HD images from Pinterest."
+      }
+    ],
+    "createdAt": "2026-12-22T22:31:12.101Z"
   }
 ]
