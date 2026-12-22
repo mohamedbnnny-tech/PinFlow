@@ -11008,5 +11008,49 @@
       }
     ],
     "createdAt": "2026-12-22T06:32:11.117Z"
+  },
+  {
+    "slug": "download-pinterest-embroidery-pattern-clips-pinflow",
+    "title": "Download Pinterest Embroidery Pattern Clips | PinFlow",
+    "h1": "Save Embroidery & Stitching Videos from Pinterest",
+    "description": "Quickly download Pinterest embroidery pattern clips and stitching tutorials for offline viewing with PinFlow. Free, fast, and no registration needed.",
+    "steps": [
+      "Copy the URL of the Pinterest embroidery or stitching pin.",
+      "Paste the link into the PinFlow downloader input box.",
+      "Click download to save the MP4 video directly to your device."
+    ],
+    "faq": [
+      {
+        "q": "Is it free to download Pinterest embroidery videos?",
+        "a": "Yes, PinFlow is completely free to use with no hidden subscription costs."
+      },
+      {
+        "q": "Can I save videos on my mobile phone?",
+        "a": "Yes, PinFlow works smoothly on iOS, Android, tablets, and desktop browsers."
+      }
+    ],
+    "createdAt": "2026-12-22T07:51:18.303Z"
+  },
+  {
+    "slug": "download-pinterest-terrarium-build-clips-pinflow",
+    "title": "Download Pinterest Terrarium Build Clips | PinFlow",
+    "h1": "Save Terrarium & Vivarium Videos from Pinterest",
+    "description": "Easily download Pinterest terrarium building and glass garden clips in HD quality using PinFlow. Free online downloader for all your favorite ideas.",
+    "steps": [
+      "Copy the link of the Pinterest terrarium DIY video or idea pin.",
+      "Paste the copied URL into the PinFlow downloader bar.",
+      "Hit the download button to instantly save your video file."
+    ],
+    "faq": [
+      {
+        "q": "What video formats are supported?",
+        "a": "PinFlow primarily downloads videos in high-definition MP4 format for maximum compatibility."
+      },
+      {
+        "q": "Do I need to install any software?",
+        "a": "No installation is required. PinFlow runs entirely in your web browser."
+      }
+    ],
+    "createdAt": "2026-12-22T07:51:18.303Z"
   }
 ]
