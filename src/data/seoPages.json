@@ -11998,5 +11998,27 @@
       }
     ],
     "createdAt": "2026-12-24T21:56:59.406Z"
+  },
+  {
+    "slug": "download-pinterest-healthy-smoothie-videos-pinflow",
+    "title": "Download Pinterest Healthy Smoothie Videos | PinFlow",
+    "h1": "Save Pinterest Healthy Smoothie Recipe Videos",
+    "description": "Easily download Pinterest recipe clips, cooking tutorials, and smoothie videos to your device in MP4 format using PinFlow.",
+    "steps": [
+      "Copy the recipe video link from Pinterest.",
+      "Paste the copied link into PinFlow's search bar.",
+      "Hit the download button to save the video clip."
+    ],
+    "faq": [
+      {
+        "q": "What video formats are supported?",
+        "a": "PinFlow saves all video Pins in standard MP4 format for universal playback compatibility."
+      },
+      {
+        "q": "Can I use PinFlow on my smartphone?",
+        "a": "Yes, PinFlow works directly in your mobile browser without needing any app installation."
+      }
+    ],
+    "createdAt": "2026-12-24T22:29:27.340Z"
   }
 ]
