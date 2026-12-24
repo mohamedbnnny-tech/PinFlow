@@ -11668,5 +11668,27 @@
       }
     ],
     "createdAt": "2026-12-24T04:36:55.870Z"
+  },
+  {
+    "slug": "download-pinterest-embroidery-stitch-clips-pinflow",
+    "title": "Download Pinterest Embroidery Stitch Clips | PinFlow",
+    "h1": "Save Embroidery Stitch Videos & Guides from Pinterest",
+    "description": "Easily download Pinterest embroidery tutorial videos, DIY clips, and HD images for offline viewing with PinFlow. Fast, free, and secure.",
+    "steps": [
+      "Copy the URL of your favorite Pinterest embroidery pin.",
+      "Paste the link into the designated box on PinFlow.",
+      "Hit the download button to grab your HD video or image."
+    ],
+    "faq": [
+      {
+        "q": "Can I save embroidery step-by-step videos to my phone?",
+        "a": "Yes, PinFlow works seamlessly across mobile devices, tablets, and desktop computers."
+      },
+      {
+        "q": "Do I need to install an app to use PinFlow?",
+        "a": "No installation is needed. PinFlow is a web-based tool accessible directly from your browser."
+      }
+    ],
+    "createdAt": "2026-12-24T05:35:05.108Z"
   }
 ]
