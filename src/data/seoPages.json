@@ -12130,5 +12130,29 @@
       }
     ],
     "createdAt": "2026-12-27T16:23:00.506Z"
+  },
+  {
+    "slug": "download-pinterest-stain-glass-art-pinflow",
+    "title": "Download Pinterest Stained Glass Art Videos | PinFlow",
+    "h1": "Save Pinterest Stained Glass Process Clips & Photos",
+    "description": "Download stunning stained glass art creation videos, soldering tutorials, and design inspiration photos from Pinterest for free with PinFlow.",
+    "steps": [
+      "Copy the link to your favorite Pinterest stained glass pin.",
+      "Paste the copied link into PinFlow's search bar.",
+      "Hit the download button to grab your HD video or image."
+    ],
+    "faq": [
+      {
+        "q": "What video formats does PinFlow support?",
+        "q_answer": "PinFlow downloads videos in standard MP4 format and images in high-resolution JPG or PNG.",
+        "a": "PinFlow downloads videos in standard MP4 format and images in high-resolution JPG or PNG."
+      },
+      {
+        "q": "Do I need to install any software to use PinFlow?",
+        "q_answer": "No installation is required. PinFlow works entirely online in any web browser on mobile or desktop.",
+        "a": "No installation is required. PinFlow works entirely online in any web browser on mobile or desktop."
+      }
+    ],
+    "createdAt": "2026-12-27T20:49:20.415Z"
   }
 ]
