@@ -12176,5 +12176,27 @@
       }
     ],
     "createdAt": "2026-12-28T06:59:26.187Z"
+  },
+  {
+    "slug": "download-pinterest-urban-photography-hd-pinflow",
+    "title": "Download Pinterest Urban Photography HD Images | PinFlow",
+    "h1": "Save HD Urban Photography & Cityscape Pins",
+    "description": "Download stunning high-resolution urban photography and cityscape inspiration directly from Pinterest to your device using PinFlow.",
+    "steps": [
+      "Copy the link of the Pinterest photography pin.",
+      "Paste the link into the PinFlow search field.",
+      "Download your high-definition image with one click."
+    ],
+    "faq": [
+      {
+        "q": "What image qualities are available for download?",
+        "a": "PinFlow retrieves the original high-definition file uploaded by the creator on Pinterest."
+      },
+      {
+        "q": "Do I need to install any software to use PinFlow?",
+        "a": "No installation is required; PinFlow is a web-based tool accessible from any browser."
+      }
+    ],
+    "createdAt": "2026-12-28T17:36:02.772Z"
   }
 ]
